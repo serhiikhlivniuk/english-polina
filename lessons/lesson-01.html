@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="en" data-base="../">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="English lesson 1 - Nice to Meet You: level check, everyday phrases and a group-chat reading (A1+ to A2).">
+<style>html{color-scheme:light dark}img{max-width:100%}[hidden]{display:none !important}</style>
+<title>Nice to Meet You · Lesson 1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --paper:#F4F5F1; --surface:#FFFFFF; --surface-2:#EBEEE7;
+    --ink:#17233D; --ink-soft:#5B6479; --line:#D9DDD5;
+    --accent:#AD6A16; --accent-ink:#8A5310; --accent-soft:#F7E9D3;
+    --ok:#2C7A57; --ok-soft:#DEEDE4;
+    --bad:#AE372D; --bad-soft:#F7DFDB;
+    --shadow:0 1px 2px rgba(23,35,61,.06), 0 8px 24px -16px rgba(23,35,61,.28);
+    --display:"Fraunces", Georgia, "Times New Roman", serif;
+    --body:"Karla", "Helvetica Neue", Arial, sans-serif;
+    --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#141A26; --surface:#1B2231; --surface-2:#232B3C;
+      --ink:#E9EBE5; --ink-soft:#9BA4B6; --line:#313B4E;
+      --accent:#E3A052; --accent-ink:#F0BB79; --accent-soft:#3A2D1B;
+      --ok:#74C79C; --ok-soft:#1D3A2B;
+      --bad:#E68678; --bad-soft:#3C221E;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.9);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#141A26; --surface:#1B2231; --surface-2:#232B3C;
+    --ink:#E9EBE5; --ink-soft:#9BA4B6; --line:#313B4E;
+    --accent:#E3A052; --accent-ink:#F0BB79; --accent-soft:#3A2D1B;
+    --ok:#74C79C; --ok-soft:#1D3A2B;
+    --bad:#E68678; --bad-soft:#3C221E;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.9);
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--body); font-size:16px; line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding-inline:20px; padding-block:0 64px}
+
+  header.top{border-bottom:1px solid var(--line); background:var(--paper); position:sticky; top:0; z-index:20}
+  .top-inner{max-width:900px; margin:0 auto; padding-inline:20px; padding-block:20px 0}
+  .eyebrow{font-family:var(--mono); font-size:11.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin:0 0 6px}
+  h1{font-family:var(--display); font-weight:600; font-size:clamp(28px,5.4vw,40px); line-height:1.08; margin:0 0 8px; text-wrap:balance; letter-spacing:-.015em}
+  .meta{display:flex; flex-wrap:wrap; gap:6px 14px; margin:0 0 16px; font-family:var(--mono); font-size:12px; color:var(--ink-soft)}
+  .meta span::before{content:"· "; color:var(--line)}
+  .meta span:first-child::before{content:""}
+  .tabs{display:flex; gap:2px; flex-wrap:wrap}
+  .tab{appearance:none; border:1px solid var(--line); border-bottom:none; background:transparent; font-family:var(--body); font-weight:700; font-size:14px; color:var(--ink-soft); padding:9px 16px; border-radius:8px 8px 0 0; cursor:pointer; margin-bottom:-1px}
+  .tab[aria-selected="true"]{background:var(--surface); color:var(--ink); border-color:var(--line)}
+  .tab:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible, summary:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+
+  h2{font-family:var(--display); font-weight:600; font-size:22px; line-height:1.2; margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance}
+  h3{font-family:var(--body); font-weight:700; font-size:15px; margin:20px 0 6px}
+  p{margin:0 0 12px}
+  .lead{color:var(--ink-soft)}
+  .label{font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft)}
+  section.view[hidden]{display:none}
+  .intro{padding-block:28px 8px; border-bottom:1px solid var(--line); margin-bottom:8px}
+
+  .blockhead{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:34px 0 0; padding:14px 18px; background:var(--ink); color:var(--paper); border-radius:10px}
+  .blockhead h2{color:var(--paper); margin:0}
+  .blockhead .label{color:var(--paper); opacity:.7}
+
+  .stage{display:grid; grid-template-columns:96px 1fr; gap:0 24px; padding-block:24px; border-bottom:1px solid var(--line)}
+  .clock{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); padding-top:4px}
+  .clock b{display:block; font-size:15px; font-weight:600; color:var(--accent); letter-spacing:-.02em}
+  .stage-num{font-family:var(--mono); font-size:11px; letter-spacing:.12em; color:var(--ink-soft); display:block; margin-bottom:2px}
+  ul,ol{margin:0 0 12px; padding-left:20px}
+  li{margin-bottom:5px}
+  li::marker{color:var(--ink-soft)}
+  .q{color:var(--accent-ink); font-style:italic}
+  .note{background:var(--surface-2); border-left:3px solid var(--accent); padding:12px 14px; margin:14px 0; font-size:14.5px; border-radius:0 6px 6px 0}
+  .note .label{display:block; margin-bottom:4px}
+  table{width:100%; border-collapse:collapse; font-size:14.5px; margin:8px 0 14px}
+  th,td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); font-weight:500}
+  .tbl-scroll{overflow-x:auto}
+  .aims{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:20px 0}
+  .aims ul{margin-bottom:0}
+
+  .progress-bar{position:sticky; top:0; z-index:10; background:var(--paper); padding-block:14px 10px; border-bottom:1px solid var(--line); margin-bottom:4px; display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+  .track{flex:1 1 160px; height:6px; background:var(--surface-2); border-radius:99px; overflow:hidden}
+  .fill{height:100%; width:0%; background:var(--accent); transition:width .35s ease}
+  .score{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); white-space:nowrap}
+  .ex{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:18px 0; box-shadow:var(--shadow)}
+  .ex.extra{border-style:dashed; border-color:var(--accent); box-shadow:none}
+  .ex-head{display:flex; align-items:baseline; gap:10px; margin-bottom:10px; flex-wrap:wrap}
+  .pill{font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; background:var(--accent-soft); color:var(--accent-ink); border-radius:99px; padding:3px 9px; font-weight:600}
+  .task{font-size:14.5px; color:var(--ink-soft); margin-bottom:14px}
+  .sort-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:8px}
+  .sort-row{display:flex; align-items:center; gap:8px; background:var(--surface-2); border-radius:8px; padding:6px 8px 6px 12px}
+  .sort-row span{flex:1; font-size:14.5px}
+  .def-list{display:grid; gap:8px}
+  .def-row{display:flex; align-items:center; gap:10px; background:var(--surface-2); border-radius:8px; padding:8px 10px 8px 13px; flex-wrap:wrap}
+  .def-row span{flex:1 1 220px; font-size:14.5px}
+  select, input[type="text"], textarea{font-family:var(--body); font-size:15px; color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:6px 8px}
+  select{font-family:var(--mono); font-size:13px; padding:5px 6px; max-width:100%}
+  input[type="text"]{width:9.5em; background:transparent; border:none; border-bottom:2px solid var(--line); border-radius:0; padding:2px 4px}
+  input[type="text"].wide{width:13em}
+  textarea{width:100%; min-height:120px; line-height:1.6; resize:vertical}
+  .gap-list{list-style:none; padding:0; counter-reset:g}
+  .gap-list li{counter-increment:g; display:flex; gap:10px; align-items:baseline; padding:7px 0; border-bottom:1px dashed var(--line); flex-wrap:wrap}
+  .gap-list li:last-child{border-bottom:none}
+  .gap-list li::before{content:counter(g); font-family:var(--mono); font-size:12px; color:var(--ink-soft); min-width:1.2em}
+  .sentence{flex:1 1 240px}
+  .cue{font-family:var(--mono); font-size:12.5px; color:var(--accent-ink)}
+  .ok{border-color:var(--ok) !important; background:var(--ok-soft) !important}
+  .bad{border-color:var(--bad) !important; background:var(--bad-soft) !important}
+  input.ok, input.bad{background:transparent !important}
+  input.ok{border-bottom-color:var(--ok) !important; color:var(--ok)}
+  input.bad{border-bottom-color:var(--bad) !important; color:var(--bad)}
+  .choice{display:block; padding:8px 12px; border:1px solid var(--line); border-radius:8px; margin-bottom:6px; cursor:pointer; font-size:15px; background:var(--paper)}
+  .choice input{margin-right:8px; accent-color:var(--accent)}
+  .tf{display:flex; gap:8px; flex:0 0 auto}
+  .tf button{font-family:var(--mono); font-size:12px; letter-spacing:.06em; padding:5px 12px; border:1px solid var(--line); background:var(--paper); color:var(--ink-soft); border-radius:6px; cursor:pointer}
+  .tf button[aria-pressed="true"]{background:var(--accent-soft); border-color:var(--accent); color:var(--accent-ink); font-weight:600}
+  .btn{font-family:var(--body); font-weight:700; font-size:14px; cursor:pointer; background:var(--ink); color:var(--paper); border:1px solid var(--ink); border-radius:8px; padding:9px 18px}
+  .btn.ghost{background:transparent; color:var(--ink-soft); border-color:var(--line); font-weight:500}
+  .ex-foot{display:flex; gap:10px; align-items:center; margin-top:16px; flex-wrap:wrap}
+  .verdict{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft)}
+  .verdict.good{color:var(--ok)}
+  .verdict.poor{color:var(--bad)}
+
+  .reading{background:var(--surface-2); border-radius:10px; padding:18px 20px; margin-bottom:16px; font-size:16px; line-height:1.78}
+  .reading p{margin:0 0 10px}
+  .reading p:last-child{margin:0}
+  .reading .gloss{border-bottom:1px dotted var(--accent); cursor:help}
+
+  .videocard{display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; background:var(--accent-soft); border:1px solid var(--accent); border-radius:12px; padding:18px 20px; margin:16px 0}
+  .videocard div{flex:1 1 240px}
+  .videocard h3{margin-top:0}
+  a{color:var(--accent-ink); text-decoration-thickness:1px; text-underline-offset:2px}
+  .playbtn{display:inline-block; font-family:var(--body); font-weight:700; font-size:14px; background:var(--ink); color:var(--paper); text-decoration:none; border-radius:8px; padding:10px 18px; white-space:nowrap}
+  .freq-scale{display:grid; grid-template-columns:repeat(auto-fit,minmax(88px,1fr)); gap:6px; margin:10px 0 14px}
+  .freq-scale div{background:var(--surface-2); border-radius:8px; padding:8px 10px; text-align:center}
+  .freq-scale b{display:block; font-size:14.5px}
+  .freq-scale small{font-family:var(--mono); font-size:11px; color:var(--ink-soft)}
+  .rule{border:1px dashed var(--accent); border-radius:10px; padding:14px 16px; margin:12px 0; background:var(--paper)}
+  .rule code, code{font-family:var(--mono); font-size:13.5px; background:var(--surface-2); padding:1px 5px; border-radius:4px}
+  details{border-top:1px solid var(--line); padding-top:12px; margin-top:14px}
+  summary{cursor:pointer; font-family:var(--mono); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft)}
+  details[open] summary{margin-bottom:10px; color:var(--accent)}
+  footer{margin-top:40px; padding-top:20px; border-top:1px solid var(--line); font-size:13.5px; color:var(--ink-soft)}
+
+  .tense{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:18px 0; box-shadow:var(--shadow)}
+  .tense .form{font-family:var(--mono); font-size:14px; background:var(--surface-2); border-radius:8px; padding:12px 14px; margin:10px 0; line-height:1.9; overflow-x:auto}
+  .tense .form b{color:var(--accent-ink)}
+  .signals{display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 4px}
+  .signals span{font-family:var(--mono); font-size:12px; background:var(--accent-soft); color:var(--accent-ink); border-radius:99px; padding:4px 10px}
+  .vs{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0}
+  .vs div{background:var(--surface-2); border-radius:8px; padding:12px 14px; font-size:14.5px}
+  .wrong{color:var(--bad)}
+  .right{color:var(--ok)}
+  .irr{font-family:var(--mono); font-size:13px}
+
+  @media (max-width:620px){
+    .stage{grid-template-columns:1fr; gap:8px}
+    .clock{display:flex; gap:10px; align-items:baseline; padding-top:0}
+    .clock b{display:inline}
+    .ex,.tense{padding:16px 15px}
+    .vs{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion: reduce){*{transition:none !important; animation:none !important}}
+  @media print{header.top{position:static} .progress-bar{display:none} .btn{display:none} section.view[hidden]{display:block !important} details{display:block} details summary{display:none}}
+</style>
+
+<style>
+  .gref{display:grid;gap:10px;margin:12px 0 16px}
+  .gbox{border:1px solid var(--line,#D9DDD5);border-radius:14px;background:var(--surface-2,#EBEEE7);overflow:hidden}
+  .gbox>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    padding:9px 14px;font-family:var(--body,system-ui,sans-serif);font-size:13.5px;font-weight:700;
+    color:var(--accent,#AD6A16)}
+  .gbox>summary::-webkit-details-marker{display:none}
+  .gbox>summary::before{content:"\1F4D8"}
+  .gbox>summary::after{content:"show the rule";margin-left:auto;font-weight:500;opacity:.7;font-size:12.5px}
+  .gbox[open]>summary::after{content:"hide"}
+  .gbox>summary:hover{background:rgba(0,0,0,.03)}
+  .gbox-body{padding:2px 16px 16px;font-size:14.5px}
+  .gbox-body .g-rule{border-left:3px solid var(--accent,#AD6A16);padding:2px 0 2px 14px;margin:0 0 14px}
+  .gbox-body h4{margin:0 0 4px;font-size:14px}
+  .gbox-body .g-form{display:inline-block;font-family:var(--mono,monospace);font-size:13px;font-weight:600;
+    background:var(--accent-soft,#F7E9D3);color:var(--accent-ink,#8A5310);padding:4px 10px;border-radius:8px;
+    margin:2px 0 6px;white-space:pre-wrap}
+  .gbox-body .g-when{margin:0 0 6px;opacity:.78}
+  .gbox-body .g-ex{margin:3px 0}
+  .gbox-body .g-bad{color:#AE372D;text-decoration:line-through}
+  .gbox-body .g-good{color:#2C7A57;font-weight:600}
+  .gbox-body .g-mis{display:grid;gap:2px;margin:0 0 8px;font-size:13.5px}
+  .gbox-body .g-more{display:inline-block;margin-top:6px;font-size:13px;font-weight:600}
+  @media print{.gbox{break-inside:avoid} .gbox>summary::after{display:none}}
+  .ex-foot .btn{font-size:12.5px; font-weight:600; padding:5px 12px; border-radius:7px}
+  .ex-foot .btn.ghost{font-weight:500; color:var(--ink-soft); opacity:.85}
+  .ex-foot .btn.ghost:hover{opacity:1; border-color:var(--ink-soft)}
+</style>
+<style>
+  .levels{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin:4px 0 6px}
+  .lvl{border-radius:10px; padding:12px 14px 4px; background:var(--surface-2); border-top:4px solid var(--line)}
+  .lvl.l1{border-top-color:var(--ok)} .lvl.l2{border-top-color:var(--accent)} .lvl.l3{border-top-color:var(--bad)}
+  .lvl ul{margin:6px 0 8px; font-size:14.5px}
+  .qgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:4px 18px}
+  .qitem{padding-bottom:6px}
+  .qn{font-weight:700; margin:10px 0 6px; font-size:15px}
+  .qitem .choice{padding:6px 10px; font-size:14.5px; margin-bottom:5px}
+  .hint{font-family:var(--mono); font-size:12.5px; color:var(--accent-ink); margin:6px 0 10px}
+  .cards3{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px}
+  .rcard{background:var(--surface-2); border-radius:10px; padding:14px 16px}
+  .rcard p{margin:6px 0 0; font-size:14.5px}
+  /* group chat */
+  .chat{background:var(--surface-2); border-radius:14px; padding:0 14px 14px; max-width:560px; margin:6px auto 0; display:flex; flex-direction:column; gap:6px; overflow:hidden}
+  .chat-top{display:flex; gap:10px; align-items:center; margin:0 -14px 6px; padding:10px 14px; background:var(--ink); color:var(--paper)}
+  .chat-top b{display:block; font-size:15px; line-height:1.2} .chat-top small{opacity:.7; font-size:12px}
+  .chat-ava{width:34px; height:34px; border-radius:50%; display:grid; place-items:center; background:var(--accent-soft); font-size:18px}
+  .msg{max-width:82%; padding:7px 12px 8px; border-radius:14px; font-size:15px; line-height:1.45; background:var(--surface); box-shadow:var(--shadow); align-self:flex-start; border-top-left-radius:4px}
+  .msg b{display:block; font-size:11.5px; font-family:var(--mono); letter-spacing:.04em; margin-bottom:1px}
+  .msg.m{align-self:flex-end; background:var(--accent-soft); border-top-left-radius:14px; border-top-right-radius:4px}
+  .msg.m b{color:var(--accent-ink)} .msg.l b{color:#2F6FB5} .msg.k b{color:#B5376B}
+  .chat-day{align-self:center; font-family:var(--mono); font-size:11.5px; color:var(--ink-soft); background:var(--surface); border-radius:99px; padding:3px 10px; margin:8px 0 2px}
+  .gap-list li > input[type="text"]{flex:0 0 auto}
+  /* phrasebook */
+  .pb h3{font-size:16px; margin:26px 0 4px}
+  .pb td:first-child{width:38%}
+  .pb td:nth-child(2){color:var(--ink-soft)}
+  .pb .ua{display:none; color:var(--accent-ink)}
+  body.ua-on .pb .ua{display:table-cell}
+  body.ua-on .pb td:nth-child(2){display:none}
+  #ua-toggle{margin-top:4px}
+</style>
+</head>
+<body>
+<style>
+.ew-back{position:sticky;top:0;z-index:99;display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+  padding:10px 20px;background:linear-gradient(135deg,#6C4CF1,#FF4D8D);color:#fff;
+  font-family:"Inter",system-ui,sans-serif;font-size:14px;font-weight:600}
+.ew-back a{color:#fff;text-decoration:none;background:rgba(255,255,255,.2);padding:6px 13px;border-radius:999px}
+.ew-back a:hover{background:rgba(255,255,255,.34)}
+@media print{.ew-back{display:none}}
+</style>
+<div class="ew-back">
+  <a href="../index.html">← English Workspace</a>
+  <span>Lesson 1 · Nice to Meet You</span>
+  <a href="../vocabulary.html" style="margin-left:auto">Vocabulary</a>
+  <a href="../grammar.html">Grammar</a>
+  <a href="../speaking.html">Speaking</a>
+  <a href="../homework.html">Homework</a>
+</div>
+
+<header class="top">
+  <div class="top-inner">
+    <p class="eyebrow">Lesson 1 · Student worksheet</p>
+    <h1>Nice to Meet You · Friday Plans</h1>
+    <p class="meta"><span>A1+ → A2</span><span>60 min</span><span>level check</span><span>everyday phrases</span></p>
+    <div class="tabs" role="tablist">
+      <button class="tab" id="tab-s" role="tab" aria-selected="true" aria-controls="view-s">Worksheet</button>
+      <button class="tab" id="tab-p" role="tab" aria-selected="false" aria-controls="view-p">Phrasebook</button>
+      <button class="tab" id="tab-g" role="tab" aria-selected="false" aria-controls="view-g">Grammar</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section aria-labelledby="tab-s" class="view" id="view-s" role="tabpanel">
+<div class="progress-bar">
+<span class="label">Progress</span>
+<span class="track"><span class="fill" id="fill"></span></span>
+<span class="score" id="score">0 / 0</span>
+</div>
+<div class="intro">
+<h2>Lesson 1 — Nice to Meet You</h2>
+<p class="lead">Today we get to know each other and find your level. Don't worry about mistakes — this is not an exam, it just shows us where to start. Type or choose your answers, then press <b>Check</b>. Green = correct, red = not quite. Tasks with a dashed border are <b>extra</b>. Everything you type is saved.</p>
+</div>
+
+<!-- EX 0 · WARM-UP -->
+<div class="ex" data-ex="0" id="ex-0">
+<div class="ex-head"><span class="label">Warm-up · Speaking</span><span class="pill">5–7 min</span></div>
+<h2>Let's meet!</h2>
+<p class="task">Answer your teacher's questions. Then ask <b>two questions back</b> — use the same questions or your own. Start with the green ones; go on as far as you can.</p>
+<div class="levels">
+  <div class="lvl l1"><span class="label">Easy</span>
+    <ul>
+      <li>What's your name? Where are you from?</li>
+      <li>Where do you live now?</li>
+      <li>Do you work or study? What do you do?</li>
+      <li>What do you like doing in your free time?</li>
+    </ul></div>
+  <div class="lvl l2"><span class="label">A bit harder</span>
+    <ul>
+      <li>Why do you want to speak better English?</li>
+      <li>What did you do last weekend?</li>
+      <li>What's a normal day like for you?</li>
+      <li>What are you going to do this weekend?</li>
+    </ul></div>
+  <div class="lvl l3"><span class="label">Challenge</span>
+    <ul>
+      <li>Have you ever used English abroad? What happened?</li>
+      <li>If you could live in any city in the world, which one would you choose and why?</li>
+      <li>What's the best thing you've done this year?</li>
+    </ul></div>
+</div>
+<details><summary>Useful phrases for talking</summary>
+<p style="margin:0">Sorry, can you say that again? · What does … mean? · How do you say … in English? · Let me think… · Really? · Me too! · That's nice! · And you?</p>
+</details>
+</div>
+
+<!-- EX 1 · PART A -->
+<div class="ex" data-ex="1" id="ex-1">
+<div class="ex-head"><span class="label">Level check · Part A</span><span class="pill">A1</span></div>
+<h2>Choose the correct answer</h2>
+<p class="task">8 questions. Don't use a dictionary — if you don't know, just guess.</p>
+<div class="qgrid">
+<div class="qitem"><p class="qn">1. She ___ from Lviv.</p>
+<div class="rgroup" data-answer="b" data-radio="a1"><label class="choice"><input name="a1" type="radio" value="a"/>are</label><label class="choice"><input name="a1" type="radio" value="b"/>is</label><label class="choice"><input name="a1" type="radio" value="c"/>am</label></div></div>
+<div class="qitem"><p class="qn">2. ___ you have any brothers or sisters?</p>
+<div class="rgroup" data-answer="a" data-radio="a2"><label class="choice"><input name="a2" type="radio" value="a"/>Do</label><label class="choice"><input name="a2" type="radio" value="b"/>Does</label><label class="choice"><input name="a2" type="radio" value="c"/>Are</label></div></div>
+<div class="qitem"><p class="qn">3. My friend ___ in a café.</p>
+<div class="rgroup" data-answer="c" data-radio="a3"><label class="choice"><input name="a3" type="radio" value="a"/>work</label><label class="choice"><input name="a3" type="radio" value="b"/>working</label><label class="choice"><input name="a3" type="radio" value="c"/>works</label></div></div>
+<div class="qitem"><p class="qn">4. There ___ two cafés on my street.</p>
+<div class="rgroup" data-answer="b" data-radio="a4"><label class="choice"><input name="a4" type="radio" value="a"/>is</label><label class="choice"><input name="a4" type="radio" value="b"/>are</label><label class="choice"><input name="a4" type="radio" value="c"/>be</label></div></div>
+<div class="qitem"><p class="qn">5. I can't find ___ phone!</p>
+<div class="rgroup" data-answer="a" data-radio="a5"><label class="choice"><input name="a5" type="radio" value="a"/>my</label><label class="choice"><input name="a5" type="radio" value="b"/>me</label><label class="choice"><input name="a5" type="radio" value="c"/>I</label></div></div>
+<div class="qitem"><p class="qn">6. We ___ watch TV in the morning.</p>
+<div class="rgroup" data-answer="c" data-radio="a6"><label class="choice"><input name="a6" type="radio" value="a"/>doesn't</label><label class="choice"><input name="a6" type="radio" value="b"/>aren't</label><label class="choice"><input name="a6" type="radio" value="c"/>don't</label></div></div>
+<div class="qitem"><p class="qn">7. The shop opens ___ nine o'clock.</p>
+<div class="rgroup" data-answer="b" data-radio="a7"><label class="choice"><input name="a7" type="radio" value="a"/>in</label><label class="choice"><input name="a7" type="radio" value="b"/>at</label><label class="choice"><input name="a7" type="radio" value="c"/>on</label></div></div>
+<div class="qitem"><p class="qn">8. Look! It ___ outside.</p>
+<div class="rgroup" data-answer="c" data-radio="a8"><label class="choice"><input name="a8" type="radio" value="a"/>rains</label><label class="choice"><input name="a8" type="radio" value="b"/>rain</label><label class="choice"><input name="a8" type="radio" value="c"/>is raining</label></div></div>
+</div>
+<div class="ex-foot">
+<button class="btn" data-check="1">Check</button>
+<button class="btn ghost" data-reveal="1">Show answers</button>
+<button class="btn ghost" data-hide="1" hidden>Hide answers</button>
+<span class="verdict" data-verdict="1"></span>
+</div>
+</div>
+
+<!-- EX 2 · PART B -->
+<div class="ex" data-ex="2" id="ex-2">
+<div class="ex-head"><span class="label">Level check · Part B</span><span class="pill">A2</span></div>
+<h2>Choose the correct answer</h2>
+<p class="task">A little harder. Guessing is fine.</p>
+<div class="qgrid">
+<div class="qitem"><p class="qn">1. I ___ to Poland last summer.</p>
+<div class="rgroup" data-answer="b" data-radio="b1"><label class="choice"><input name="b1" type="radio" value="a"/>go</label><label class="choice"><input name="b1" type="radio" value="b"/>went</label><label class="choice"><input name="b1" type="radio" value="c"/>was go</label></div></div>
+<div class="qitem"><p class="qn">2. ___ you see the match yesterday?</p>
+<div class="rgroup" data-answer="a" data-radio="b2"><label class="choice"><input name="b2" type="radio" value="a"/>Did</label><label class="choice"><input name="b2" type="radio" value="b"/>Do</label><label class="choice"><input name="b2" type="radio" value="c"/>Were</label></div></div>
+<div class="qitem"><p class="qn">3. This café is ___ than the one near my flat.</p>
+<div class="rgroup" data-answer="c" data-radio="b3"><label class="choice"><input name="b3" type="radio" value="a"/>more cheap</label><label class="choice"><input name="b3" type="radio" value="b"/>cheapest</label><label class="choice"><input name="b3" type="radio" value="c"/>cheaper</label></div></div>
+<div class="qitem"><p class="qn">4. We're ___ visit my aunt next weekend.</p>
+<div class="rgroup" data-answer="a" data-radio="b4"><label class="choice"><input name="b4" type="radio" value="a"/>going to</label><label class="choice"><input name="b4" type="radio" value="b"/>go to</label><label class="choice"><input name="b4" type="radio" value="c"/>will</label></div></div>
+<div class="qitem"><p class="qn">5. There isn't ___ milk in the fridge.</p>
+<div class="rgroup" data-answer="b" data-radio="b5"><label class="choice"><input name="b5" type="radio" value="a"/>some</label><label class="choice"><input name="b5" type="radio" value="b"/>any</label><label class="choice"><input name="b5" type="radio" value="c"/>a</label></div></div>
+<div class="qitem"><p class="qn">6. How ___ money do you need?</p>
+<div class="rgroup" data-answer="a" data-radio="b6"><label class="choice"><input name="b6" type="radio" value="a"/>much</label><label class="choice"><input name="b6" type="radio" value="b"/>many</label><label class="choice"><input name="b6" type="radio" value="c"/>lot</label></div></div>
+<div class="qitem"><p class="qn">7. — Would you like a coffee? — ___</p>
+<div class="rgroup" data-answer="c" data-radio="b7"><label class="choice"><input name="b7" type="radio" value="a"/>Yes, I like.</label><label class="choice"><input name="b7" type="radio" value="b"/>Yes, I would like.</label><label class="choice"><input name="b7" type="radio" value="c"/>Yes, please.</label></div></div>
+<div class="qitem"><p class="qn">8. When I called, they ___ dinner.</p>
+<div class="rgroup" data-answer="a" data-radio="b8"><label class="choice"><input name="b8" type="radio" value="a"/>were having</label><label class="choice"><input name="b8" type="radio" value="b"/>have</label><label class="choice"><input name="b8" type="radio" value="c"/>are having</label></div></div>
+</div>
+<div class="ex-foot">
+<button class="btn" data-check="2">Check</button>
+<button class="btn ghost" data-reveal="2">Show answers</button>
+<button class="btn ghost" data-hide="2" hidden>Hide answers</button>
+<span class="verdict" data-verdict="2"></span>
+</div>
+</div>
+
+<!-- EX 3 · PART C -->
+<div class="ex" data-ex="3" id="ex-3">
+<div class="ex-head"><span class="label">Level check · Part C</span><span class="pill">B1</span></div>
+<h2>Choose the correct answer</h2>
+<p class="task">The hardest part. If it feels too difficult, it's OK to stop — that's useful information too.</p>
+<div class="qgrid">
+<div class="qitem"><p class="qn">1. I ___ in Kyiv since 2020.</p>
+<div class="rgroup" data-answer="b" data-radio="c1"><label class="choice"><input name="c1" type="radio" value="a"/>live</label><label class="choice"><input name="c1" type="radio" value="b"/>have lived</label><label class="choice"><input name="c1" type="radio" value="c"/>am living</label></div></div>
+<div class="qitem"><p class="qn">2. If it ___ tomorrow, we'll stay at home.</p>
+<div class="rgroup" data-answer="a" data-radio="c2"><label class="choice"><input name="c2" type="radio" value="a"/>rains</label><label class="choice"><input name="c2" type="radio" value="b"/>will rain</label><label class="choice"><input name="c2" type="radio" value="c"/>rained</label></div></div>
+<div class="qitem"><p class="qn">3. Have you ever ___ sushi?</p>
+<div class="rgroup" data-answer="c" data-radio="c3"><label class="choice"><input name="c3" type="radio" value="a"/>eat</label><label class="choice"><input name="c3" type="radio" value="b"/>ate</label><label class="choice"><input name="c3" type="radio" value="c"/>eaten</label></div></div>
+<div class="qitem"><p class="qn">4. You ___ wear a suit — it's a casual party.</p>
+<div class="rgroup" data-answer="a" data-radio="c4"><label class="choice"><input name="c4" type="radio" value="a"/>don't have to</label><label class="choice"><input name="c4" type="radio" value="b"/>mustn't</label><label class="choice"><input name="c4" type="radio" value="c"/>can't</label></div></div>
+<div class="qitem"><p class="qn">5. The film was so ___ that I fell asleep.</p>
+<div class="rgroup" data-answer="b" data-radio="c5"><label class="choice"><input name="c5" type="radio" value="a"/>bored</label><label class="choice"><input name="c5" type="radio" value="b"/>boring</label><label class="choice"><input name="c5" type="radio" value="c"/>bore</label></div></div>
+<div class="qitem"><p class="qn">6. I'm looking forward to ___ you!</p>
+<div class="rgroup" data-answer="c" data-radio="c6"><label class="choice"><input name="c6" type="radio" value="a"/>see</label><label class="choice"><input name="c6" type="radio" value="b"/>saw</label><label class="choice"><input name="c6" type="radio" value="c"/>seeing</label></div></div>
+<div class="qitem"><p class="qn">7. He said he ___ tired, so he went home.</p>
+<div class="rgroup" data-answer="a" data-radio="c7"><label class="choice"><input name="c7" type="radio" value="a"/>was</label><label class="choice"><input name="c7" type="radio" value="b"/>is being</label><label class="choice"><input name="c7" type="radio" value="c"/>be</label></div></div>
+<div class="qitem"><p class="qn">8. This is the woman ___ helped me at the station.</p>
+<div class="rgroup" data-answer="b" data-radio="c8"><label class="choice"><input name="c8" type="radio" value="a"/>which</label><label class="choice"><input name="c8" type="radio" value="b"/>who</label><label class="choice"><input name="c8" type="radio" value="c"/>what</label></div></div>
+</div>
+<div class="ex-foot">
+<button class="btn" data-check="3">Check</button>
+<button class="btn ghost" data-reveal="3">Show answers</button>
+<button class="btn ghost" data-hide="3" hidden>Hide answers</button>
+<span class="verdict" data-verdict="3"></span>
+</div>
+</div>
+
+<!-- EX 4 · WHAT WOULD YOU SAY -->
+<div class="ex" data-ex="4" id="ex-4">
+<div class="ex-head"><span class="label">Exercise 4 · Everyday English</span><span class="pill">phrase check</span></div>
+<h2>What would you say?</h2>
+<p class="task">Read the situation and choose the most <b>natural</b> answer — what a native speaker would really say.</p>
+<div class="qgrid">
+<div class="qitem"><p class="qn">1. Your friend says: <i>“Thanks so much for your help!”</i></p>
+<div class="rgroup" data-answer="a" data-radio="s1"><label class="choice"><input name="s1" type="radio" value="a"/>No worries!</label><label class="choice"><input name="s1" type="radio" value="b"/>It's not a problem of you.</label><label class="choice"><input name="s1" type="radio" value="c"/>Yes, I helped.</label></div></div>
+<div class="qitem"><p class="qn">2. A colleague asks: <i>“Hi! How's it going?”</i></p>
+<div class="rgroup" data-answer="b" data-radio="s2"><label class="choice"><input name="s2" type="radio" value="a"/>It's going to the office.</label><label class="choice"><input name="s2" type="radio" value="b"/>Not bad, thanks. And you?</label><label class="choice"><input name="s2" type="radio" value="c"/>I go normal.</label></div></div>
+<div class="qitem"><p class="qn">3. You can't hear the person on the phone.</p>
+<div class="rgroup" data-answer="a" data-radio="s3"><label class="choice"><input name="s3" type="radio" value="a"/>Sorry, could you say that again?</label><label class="choice"><input name="s3" type="radio" value="b"/>Repeat!</label><label class="choice"><input name="s3" type="radio" value="c"/>What you say?</label></div></div>
+<div class="qitem"><p class="qn">4. Your friend arrives and says: <i>“Sorry I'm late!”</i></p>
+<div class="rgroup" data-answer="c" data-radio="s4"><label class="choice"><input name="s4" type="radio" value="a"/>Yes, you are late.</label><label class="choice"><input name="s4" type="radio" value="b"/>It's nothing bad of you.</label><label class="choice"><input name="s4" type="radio" value="c"/>Don't worry about it!</label></div></div>
+<div class="qitem"><p class="qn">5. <i>“Coffee or tea?”</i> — You like both.</p>
+<div class="rgroup" data-answer="b" data-radio="s5"><label class="choice"><input name="s5" type="radio" value="a"/>I don't care of it.</label><label class="choice"><input name="s5" type="radio" value="b"/>I don't mind — either is fine.</label><label class="choice"><input name="s5" type="radio" value="c"/>Both no.</label></div></div>
+<div class="qitem"><p class="qn">6. A friend tells you: <i>“I got the job!”</i></p>
+<div class="rgroup" data-answer="a" data-radio="s6"><label class="choice"><input name="s6" type="radio" value="a"/>That's amazing! Congrats!</label><label class="choice"><input name="s6" type="radio" value="b"/>It's normal.</label><label class="choice"><input name="s6" type="radio" value="c"/>Good for job.</label></div></div>
+<div class="qitem"><p class="qn">7. Someone near you sneezes: <i>“Achoo!”</i></p>
+<div class="rgroup" data-answer="c" data-radio="s7"><label class="choice"><input name="s7" type="radio" value="a"/>Be healthy!</label><label class="choice"><input name="s7" type="radio" value="b"/>Good health to you.</label><label class="choice"><input name="s7" type="radio" value="c"/>Bless you!</label></div></div>
+<div class="qitem"><p class="qn">8. A friend asks: <i>“Fancy a drink tonight?”</i> — You're busy.</p>
+<div class="rgroup" data-answer="b" data-radio="s8"><label class="choice"><input name="s8" type="radio" value="a"/>No, I don't want.</label><label class="choice"><input name="s8" type="radio" value="b"/>I'd love to, but I can't tonight.</label><label class="choice"><input name="s8" type="radio" value="c"/>I'm not fancy.</label></div></div>
+<div class="qitem"><p class="qn">9. You want to finish a phone call politely.</p>
+<div class="rgroup" data-answer="a" data-radio="s9"><label class="choice"><input name="s9" type="radio" value="a"/>Anyway, I'd better go. Talk soon!</label><label class="choice"><input name="s9" type="radio" value="b"/>Goodbye, I go now.</label><label class="choice"><input name="s9" type="radio" value="c"/>Stop, I finish.</label></div></div>
+<div class="qitem"><p class="qn">10. You walk into someone in the street by accident.</p>
+<div class="rgroup" data-answer="c" data-radio="s10"><label class="choice"><input name="s10" type="radio" value="a"/>Excuse.</label><label class="choice"><input name="s10" type="radio" value="b"/>Careful!</label><label class="choice"><input name="s10" type="radio" value="c"/>Oops, sorry!</label></div></div>
+</div>
+<div class="ex-foot">
+<button class="btn" data-check="4">Check</button>
+<button class="btn ghost" data-reveal="4">Show answers</button>
+<button class="btn ghost" data-hide="4" hidden>Hide answers</button>
+<span class="verdict" data-verdict="4"></span>
+</div>
+<details><summary>Talk about it</summary>
+<p style="margin:0">Which answers sounded strange to you? What would you say in these situations in Ukrainian? Is it the same idea or different?</p>
+</details>
+</div>
+
+<!-- EX 5 · READING -->
+<div class="ex" data-ex="5" id="ex-5">
+<div class="ex-head"><span class="label">Exercise 5 · Reading</span><span class="pill">everyday phrases</span></div>
+<h2>Friday plans 🍕</h2>
+<p class="task"><b>Before you read:</b> Do you have group chats with friends? What do you usually write about? Now read the chat. Mia, Leo and Kate are planning their Friday evening.</p>
+<div class="chat" aria-label="Group chat">
+  <div class="chat-top"><span class="chat-ava">🍕</span><div><b>Friday crew</b><small>Mia, Leo, Kate</small></div></div>
+  <div class="msg m"><b>Mia</b>Hey guys! What's up?</div>
+  <div class="msg l"><b>Leo</b>Not much, just chilling at home. You?</div>
+  <div class="msg m"><b>Mia</b>Same. So… fancy doing something on Friday? 🙂</div>
+  <div class="msg k"><b>Kate</b>Yes!! I'm in. I really need a break — this week is crazy.</div>
+  <div class="msg l"><b>Leo</b>I'd love to, but I'm a bit broke this month 😅</div>
+  <div class="msg m"><b>Mia</b>No worries! We can just grab a pizza at Tony's. It's cheap and the pizza is amazing.</div>
+  <div class="msg l"><b>Leo</b>Sounds good. Count me in!</div>
+  <div class="msg k"><b>Kate</b>What time?</div>
+  <div class="msg m"><b>Mia</b>7? Or 8? It's up to you guys.</div>
+  <div class="msg k"><b>Kate</b>7 is perfect. I finish work at 6.</div>
+  <div class="msg l"><b>Leo</b>Hang on, I'll check… Yep, 7 works for me.</div>
+  <div class="msg m"><b>Mia</b>Great! See you at Tony's at 7 then 🍕</div>
+  <div class="chat-day">Friday · 7:10 pm</div>
+  <div class="msg k"><b>Kate</b>Guys, I'm so sorry, I'm running late! The bus didn't come 🙈</div>
+  <div class="msg m"><b>Mia</b>Never mind! We're here, we'll order. Pepperoni?</div>
+  <div class="msg k"><b>Kate</b>Yes please! Can't wait, I'm starving.</div>
+  <div class="msg l"><b>Leo</b>Hurry up then 😂 Oh, and Mia — cinema after pizza?</div>
+  <div class="msg m"><b>Mia</b>Hmm, I think I'll pass. I'm so tired. Maybe next time!</div>
+  <div class="msg l"><b>Leo</b>Fair enough 👍</div>
+</div>
+<p class="task" style="margin-top:16px"><b>A.</b> True or false?</p>
+<ul class="gap-list">
+<li><span class="sentence">Leo is very busy when Mia writes.</span><span class="tf" data-answer="false" data-tf="t1"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Kate has a difficult week.</span><span class="tf" data-answer="true" data-tf="t2"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Leo doesn't have much money this month.</span><span class="tf" data-answer="true" data-tf="t3"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">They decide to meet at 8.</span><span class="tf" data-answer="false" data-tf="t4"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Kate is late because of the bus.</span><span class="tf" data-answer="true" data-tf="t5"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Mia wants to go to the cinema after pizza.</span><span class="tf" data-answer="false" data-tf="t6"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="5">Check</button>
+<button class="btn ghost" data-reveal="5">Show answers</button>
+<button class="btn ghost" data-hide="5" hidden>Hide answers</button>
+<span class="verdict" data-verdict="5"></span>
+</div>
+</div>
+
+<!-- EX 6 · FIND THE PHRASE -->
+<div class="ex" data-ex="6" id="ex-6">
+<div class="ex-head"><span class="label">Exercise 6 · Vocabulary</span><span class="pill">from the chat</span></div>
+<h2>Find it in the chat</h2>
+<p class="task"><b>B.</b> Look at the chat again. Find a word or a short phrase that means…</p>
+<ul class="gap-list">
+<li><span class="sentence">relaxing, doing nothing special</span><input autocomplete="off" class="wide" data-answer="chilling|just chilling" id="f1" type="text"/></li>
+<li><span class="sentence">“Would you like to…?” (a friendly invitation, 1 word)</span><input autocomplete="off" data-answer="fancy" id="f2" type="text"/></li>
+<li><span class="sentence">“Yes, I'll come!” (Kate's answer, 2 words)</span><input autocomplete="off" data-answer="i'm in|i am in" id="f3" type="text"/></li>
+<li><span class="sentence">“Yes, I'll come!” (Leo's answer, 3 words)</span><input autocomplete="off" class="wide" data-answer="count me in" id="f4" type="text"/></li>
+<li><span class="sentence">having very little money</span><input autocomplete="off" data-answer="broke|a bit broke" id="f5" type="text"/></li>
+<li><span class="sentence">quickly get or buy (food)</span><input autocomplete="off" data-answer="grab" id="f6" type="text"/></li>
+<li><span class="sentence">“You can decide.”</span><input autocomplete="off" class="wide" data-answer="it's up to you|it's up to you guys|it is up to you|up to you" id="f7" type="text"/></li>
+<li><span class="sentence">“Wait a moment.”</span><input autocomplete="off" data-answer="hang on" id="f8" type="text"/></li>
+<li><span class="sentence">“It's a good time for me.” (3 words)</span><input autocomplete="off" class="wide" data-answer="works for me|7 works for me" id="f9" type="text"/></li>
+<li><span class="sentence">very, very hungry</span><input autocomplete="off" data-answer="starving|i'm starving" id="f10" type="text"/></li>
+<li><span class="sentence">“No, thanks — not for me.” (a friendly no)</span><input autocomplete="off" class="wide" data-answer="i'll pass|i will pass|i think i'll pass" id="f11" type="text"/></li>
+<li><span class="sentence">“OK, I understand — that's reasonable.”</span><input autocomplete="off" class="wide" data-answer="fair enough" id="f12" type="text"/></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="6">Check</button>
+<button class="btn ghost" data-reveal="6">Show answers</button>
+<button class="btn ghost" data-hide="6" hidden>Hide answers</button>
+<span class="verdict" data-verdict="6"></span>
+</div>
+<details><summary>Talk about it</summary>
+<p style="margin:0">Who in the chat is most like you — Mia, Leo or Kate? Why? What do <i>you</i> usually do on Friday evenings?</p>
+</details>
+</div>
+
+<!-- EX 7 · USE THE PHRASES -->
+<div class="ex" data-ex="7" id="ex-7">
+<div class="ex-head"><span class="label">Exercise 7 · Vocabulary</span></div>
+<h2>Complete the mini-dialogues</h2>
+<p class="task">One word in each gap: <i>in · up · never · broke · grab · hang · starving · sounds · pass · fancy</i></p>
+<div class="gref"><details class="gbox"><summary>Making plans: invite, say yes, say no</summary><div class="gbox-body"><p class="g-when" style="margin-top:0">Short, natural phrases to invite someone, agree, say no politely and suggest a time.</p><div class="g-rule"><h4>Inviting</h4><div class="g-form">Fancy + -ing?  ·  Do you want to + verb?  ·  Let&#x27;s + verb!  ·  How about + -ing?</div><p class="g-when">After Fancy and How about the verb takes -ing. After want to and Let&#x27;s — the base form.</p><p class="g-ex"><b>Fancy going out on Friday?</b></p><p class="g-ex"><b>Let&#x27;s grab a pizza!</b></p><p class="g-ex"><b>How about meeting at seven?</b></p></div><div class="g-rule"><h4>Saying yes</h4><div class="g-form">I&#x27;m in!  ·  Count me in!  ·  Sounds good!  ·  Sure, why not?</div><p class="g-when">Short and friendly. You can add a time: Sounds good — see you at 7!</p><p class="g-ex"><b>— Cinema tonight? — I&#x27;m in!</b></p></div><div class="g-rule"><h4>Saying no nicely</h4><div class="g-form">I&#x27;d love to, but…  ·  Sorry, I can&#x27;t.  ·  I think I&#x27;ll pass.  ·  Maybe next time!</div><p class="g-when">Give a short reason and, if you want, offer another day.</p><p class="g-ex"><b>I&#x27;d love to, but I&#x27;m working late.</b></p><p class="g-ex"><b>I think I&#x27;ll pass. Maybe next time!</b></p></div><div class="g-rule"><h4>Agreeing on a time</h4><div class="g-form">What time? · Does 7 work for you? · 7 works for me. · It&#x27;s up to you.</div><p class="g-when">work for me = it&#x27;s a good time for me.</p><p class="g-ex"><b>Does Saturday work for you?</b></p></div><h4 style="margin:14px 0 6px">Watch out</h4><div class="g-mis"><span class="g-bad">Fancy to go out?</span><span class="g-good">Fancy going out?</span></div><div class="g-mis"><span class="g-bad">Let&#x27;s to meet at 7.</span><span class="g-good">Let&#x27;s meet at 7.</span></div><div class="g-mis"><span class="g-bad">I&#x27;d love, but I can&#x27;t.</span><span class="g-good">I&#x27;d love to, but I can&#x27;t.</span></div><a class="g-more" href="../grammar.html#making-plans" target="_blank" rel="noopener">Open the full topic and practise →</a></div></details></div>
+<ul class="gap-list">
+<li><span class="sentence">— <input autocomplete="off" data-answer="fancy" id="u1" type="text"/> a coffee after work? — Yes! I'm <input autocomplete="off" data-answer="in" id="u2" type="text"/>.</span></li>
+<li><span class="sentence">— Pizza or sushi? — I don't mind. It's <input autocomplete="off" data-answer="up" id="u3" type="text"/> to you.</span></li>
+<li><span class="sentence">— Oh no, I forgot your book! — <input autocomplete="off" data-answer="never" id="u4" type="text"/> mind, bring it next time.</span></li>
+<li><span class="sentence">I can't buy new shoes this month — I'm completely <input autocomplete="off" data-answer="broke" id="u5" type="text"/>.</span></li>
+<li><span class="sentence">We have ten minutes. Let's <input autocomplete="off" data-answer="grab" id="u6" type="text"/> a sandwich before the film.</span></li>
+<li><span class="sentence"><input autocomplete="off" data-answer="hang" id="u7" type="text"/> on, someone's at the door — I'll call you back.</span></li>
+<li><span class="sentence">I didn't have breakfast or lunch. I'm <input autocomplete="off" data-answer="starving" id="u8" type="text"/>!</span></li>
+<li><span class="sentence">— Let's meet at the station at 6. — <input autocomplete="off" data-answer="sounds" id="u9" type="text"/> good!</span></li>
+<li><span class="sentence">— Karaoke tonight? — Thanks, but I think I'll <input autocomplete="off" data-answer="pass" id="u10" type="text"/>. I'm really tired.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="7">Check</button>
+<button class="btn ghost" data-reveal="7">Show answers</button>
+<button class="btn ghost" data-hide="7" hidden>Hide answers</button>
+<span class="verdict" data-verdict="7"></span>
+</div>
+</div>
+
+<!-- EX 8 · SPEAKING ROLE-PLAY -->
+<div class="ex" data-ex="8" id="ex-8">
+<div class="ex-head"><span class="label">Exercise 8 · Speaking</span><span class="pill">role-play</span></div>
+<h2>Let's make plans!</h2>
+<p class="task">Use the phrases from the chat. Don't read — just talk. It's OK to make mistakes.</p>
+<div class="cards3">
+  <div class="rcard"><span class="label">Card 1 · You invite</span>
+    <p>Invite your teacher to do something this weekend. Agree on <b>what</b>, <b>when</b> and <b>where</b>.</p>
+    <p class="hint">Fancy…? · Let's… · What time works for you? · See you at… then!</p></div>
+  <div class="rcard"><span class="label">Card 2 · You say yes</span>
+    <p>Your teacher invites you. Say yes, ask one question about the plan, and suggest a time.</p>
+    <p class="hint">I'm in! · Sounds good! · Where exactly? · Does 7 work for you?</p></div>
+  <div class="rcard"><span class="label">Card 3 · You say no nicely</span>
+    <p>Your teacher invites you, but you can't go. Say no politely, give a reason and suggest another day.</p>
+    <p class="hint">I'd love to, but… · I think I'll pass. · Maybe next time! · How about Sunday?</p></div>
+</div>
+<details><summary>Bonus: you're running late</summary>
+<p style="margin:0">You're meeting your teacher at 7, but it's 7:05 and you're still on the bus. “Call” your teacher: say sorry, explain why and say when you'll be there. Your teacher answers with <i>Never mind / No worries</i>.</p>
+</details>
+</div>
+
+<!-- EX 9 · WRITING (extra) -->
+<div class="ex extra" data-ex="9" id="ex-9">
+<div class="ex-head"><span class="label">Exercise 9 · Writing</span><span class="pill">extra · homework</span></div>
+<h2>Your message to the group chat</h2>
+<p class="task">Imagine Mia writes to you too: <i>“Hey! Fancy pizza at Tony's on Friday at 7?”</i> Write your answer — <b>30–50 words</b>. Say yes or no nicely, suggest a different time or place, and ask one question.</p>
+<p class="hint">Use at least <b>three</b> phrases from today: I'm in · Count me in · I'd love to, but… · I'll pass · It's up to you · works for me · Sounds good · I'm starving · I'm a bit broke</p>
+<textarea id="writing" placeholder="Hi Mia! …"></textarea>
+<div class="ex-foot"><span class="verdict" id="wcount">0 words</span></div>
+</div>
+
+<footer>Lesson 1 · Nice to Meet You · Friday Plans. See you next time! 👋</footer>
+</section>
+
+<!-- PHRASEBOOK -->
+<section aria-labelledby="tab-p" class="view" hidden="" id="view-p" role="tabpanel">
+<div class="intro">
+<h2>Phrasebook — everyday English</h2>
+<p class="lead">All the phrases from today in one place, grouped by what you want to do. Press the button to see the Ukrainian.</p>
+<button class="btn ghost" id="ua-toggle" type="button">Show Ukrainian</button>
+</div>
+<div class="pb">
+  <h3>👋 Starting a chat</h3>
+  <table><tbody>
+   <tr><td><b>What's up?</b></td><td>Hi, how are you? / What's new?</td><td class="ua">Як справи? Що нового?</td></tr>
+   <tr><td><b>How's it going?</b></td><td>How are you?</td><td class="ua">Як воно?</td></tr>
+   <tr><td><b>Not much, just chilling.</b></td><td>Nothing special, I'm relaxing.</td><td class="ua">Нічого особливого, відпочиваю.</td></tr>
+   <tr><td><b>Not bad, thanks. And you?</b></td><td>A normal, friendly answer.</td><td class="ua">Непогано, дякую. А ти?</td></tr>
+  </tbody></table>
+  <h3>📅 Making plans</h3>
+  <table><tbody>
+   <tr><td><b>Fancy + -ing…?</b></td><td>Would you like to…? (informal)</td><td class="ua">Хочеш…? Як щодо…?</td></tr>
+   <tr><td><b>Let's grab a pizza / a coffee.</b></td><td>Let's quickly get some food or a drink.</td><td class="ua">Давай перехопимо піци / кави.</td></tr>
+   <tr><td><b>What time works for you?</b></td><td>What time is good for you?</td><td class="ua">О котрій тобі зручно?</td></tr>
+   <tr><td><b>7 works for me.</b></td><td>7 is OK for me.</td><td class="ua">Мені підходить о 7.</td></tr>
+   <tr><td><b>It's up to you.</b></td><td>You decide, I don't mind.</td><td class="ua">Як хочеш / вирішуй сам(а).</td></tr>
+  </tbody></table>
+  <h3>✅ Saying yes</h3>
+  <table><tbody>
+   <tr><td><b>I'm in!</b></td><td>Yes, I'll come.</td><td class="ua">Я з вами!</td></tr>
+   <tr><td><b>Count me in!</b></td><td>Include me — I'll come.</td><td class="ua">Розраховуйте на мене!</td></tr>
+   <tr><td><b>Sounds good!</b></td><td>Good idea, I agree.</td><td class="ua">Звучить добре!</td></tr>
+   <tr><td><b>Can't wait!</b></td><td>I'm really excited about it.</td><td class="ua">Не можу дочекатися!</td></tr>
+  </tbody></table>
+  <h3>🙅 Saying no nicely</h3>
+  <table><tbody>
+   <tr><td><b>I'd love to, but…</b></td><td>I want to, but I can't.</td><td class="ua">Я б із радістю, але…</td></tr>
+   <tr><td><b>I think I'll pass.</b></td><td>No, thanks (friendly).</td><td class="ua">Я, мабуть, пас.</td></tr>
+   <tr><td><b>Maybe next time!</b></td><td>Not now, but another time.</td><td class="ua">Може, наступного разу!</td></tr>
+   <tr><td><b>I'm a bit broke.</b></td><td>I don't have much money.</td><td class="ua">У мене зараз туго з грошима.</td></tr>
+  </tbody></table>
+  <h3>💬 Reacting</h3>
+  <table><tbody>
+   <tr><td><b>No worries!</b></td><td>It's OK, don't worry.</td><td class="ua">Без проблем!</td></tr>
+   <tr><td><b>Never mind.</b></td><td>It's not important.</td><td class="ua">Нічого страшного.</td></tr>
+   <tr><td><b>Fair enough.</b></td><td>OK, I understand.</td><td class="ua">Справедливо / Зрозуміло.</td></tr>
+   <tr><td><b>That's amazing! Congrats!</b></td><td>Great news!</td><td class="ua">Це чудово! Вітаю!</td></tr>
+   <tr><td><b>Bless you!</b></td><td>What we say when someone sneezes.</td><td class="ua">Будь здоров(а)!</td></tr>
+  </tbody></table>
+  <h3>⏰ Small problems</h3>
+  <table><tbody>
+   <tr><td><b>Hang on!</b></td><td>Wait a moment.</td><td class="ua">Секунду! Зачекай!</td></tr>
+   <tr><td><b>I'm running late.</b></td><td>I'm going to be late.</td><td class="ua">Я запізнююсь.</td></tr>
+   <tr><td><b>I'm starving!</b></td><td>I'm very hungry.</td><td class="ua">Я помираю з голоду!</td></tr>
+   <tr><td><b>Sorry, could you say that again?</b></td><td>I didn't hear / understand.</td><td class="ua">Вибач, можеш повторити?</td></tr>
+  </tbody></table>
+</div>
+</section>
+
+<!-- GRAMMAR -->
+<section aria-labelledby="tab-g" class="view" hidden="" id="view-g" role="tabpanel">
+<div class="intro">
+<h2>Grammar for today</h2>
+<p class="lead">Two short topics we need for small talk. More practice is in the <a href="../grammar.html">Grammar</a> section.</p>
+</div>
+<div class="gref">
+<details class="gbox" open><summary>Asking questions: be or do?</summary><div class="gbox-body"><p class="g-when" style="margin-top:0">The two main ways to make a question in the present — the questions you need to get to know someone.</p><div class="g-rule"><h4>Questions with be</h4><div class="g-form">Am I / Are you / Is she + …?  ·  Where are you from?</div><p class="g-when">When the sentence has am / is / are, just move it to the front.</p><p class="g-ex"><b>Are you busy on Friday?</b></p><p class="g-ex"><b>Where is Kate from?</b></p></div><div class="g-rule"><h4>Questions with other verbs</h4><div class="g-form">Do I / you / we / they + verb?  ·  Does he / she / it + verb?</div><p class="g-when">With all other verbs we need do or does. After does the verb has no -s.</p><p class="g-ex"><b>Do you work or study?</b></p><p class="g-ex"><b>What does your sister do?</b></p></div><div class="g-rule"><h4>Question words</h4><div class="g-form">What · Where · When · What time · Who · Why · How · How often · How long</div><p class="g-when">The question word goes first, then are / is / do / does.</p><p class="g-ex"><b>What do you do in your free time?</b></p><p class="g-ex"><b>How often do you go out?</b></p></div><h4 style="margin:14px 0 6px">Watch out</h4><div class="g-mis"><span class="g-bad">Where you are from?</span><span class="g-good">Where are you from?</span></div><div class="g-mis"><span class="g-bad">Do you are tired?</span><span class="g-good">Are you tired?</span></div><div class="g-mis"><span class="g-bad">What does she likes?</span><span class="g-good">What does she like?</span></div><a class="g-more" href="../grammar.html#questions-be-do" target="_blank" rel="noopener">Open the full topic and practise →</a></div></details>
+<details class="gbox" open><summary>Making plans: invite, say yes, say no</summary><div class="gbox-body"><p class="g-when" style="margin-top:0">Short, natural phrases to invite someone, agree, say no politely and suggest a time.</p><div class="g-rule"><h4>Inviting</h4><div class="g-form">Fancy + -ing?  ·  Do you want to + verb?  ·  Let&#x27;s + verb!  ·  How about + -ing?</div><p class="g-when">After Fancy and How about the verb takes -ing. After want to and Let&#x27;s — the base form.</p><p class="g-ex"><b>Fancy going out on Friday?</b></p><p class="g-ex"><b>Let&#x27;s grab a pizza!</b></p><p class="g-ex"><b>How about meeting at seven?</b></p></div><div class="g-rule"><h4>Saying yes</h4><div class="g-form">I&#x27;m in!  ·  Count me in!  ·  Sounds good!  ·  Sure, why not?</div><p class="g-when">Short and friendly. You can add a time: Sounds good — see you at 7!</p><p class="g-ex"><b>— Cinema tonight? — I&#x27;m in!</b></p></div><div class="g-rule"><h4>Saying no nicely</h4><div class="g-form">I&#x27;d love to, but…  ·  Sorry, I can&#x27;t.  ·  I think I&#x27;ll pass.  ·  Maybe next time!</div><p class="g-when">Give a short reason and, if you want, offer another day.</p><p class="g-ex"><b>I&#x27;d love to, but I&#x27;m working late.</b></p><p class="g-ex"><b>I think I&#x27;ll pass. Maybe next time!</b></p></div><div class="g-rule"><h4>Agreeing on a time</h4><div class="g-form">What time? · Does 7 work for you? · 7 works for me. · It&#x27;s up to you.</div><p class="g-when">work for me = it&#x27;s a good time for me.</p><p class="g-ex"><b>Does Saturday work for you?</b></p></div><h4 style="margin:14px 0 6px">Watch out</h4><div class="g-mis"><span class="g-bad">Fancy to go out?</span><span class="g-good">Fancy going out?</span></div><div class="g-mis"><span class="g-bad">Let&#x27;s to meet at 7.</span><span class="g-good">Let&#x27;s meet at 7.</span></div><div class="g-mis"><span class="g-bad">I&#x27;d love, but I can&#x27;t.</span><span class="g-good">I&#x27;d love to, but I can&#x27;t.</span></div><a class="g-more" href="../grammar.html#making-plans" target="_blank" rel="noopener">Open the full topic and practise →</a></div></details>
+</div>
+</section>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var LS = "pol1a:";
+  function save(k,v){ try{ localStorage.setItem(LS+k, v); }catch(e){} }
+  function load(k){ try{ return localStorage.getItem(LS+k); }catch(e){ return null; } }
+
+  /* ---- tabs (built from whatever tabs this page has) ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var views = tabs.map(function(t){ return document.getElementById(t.getAttribute("aria-controls")); });
+  var PAGEKEY = "tab:" + (document.body ? document.title : "x") + ":" + tabs.length;
+  tabs.forEach(function(t,i){
+    t.addEventListener("click", function(){
+      tabs.forEach(function(x,j){
+        x.setAttribute("aria-selected", j===i ? "true":"false");
+        if(views[j]) views[j].hidden = j!==i;
+      });
+      save(PAGEKEY, String(i));
+      window.scrollTo(0,0);
+    });
+  });
+  var savedTab = Number(load(PAGEKEY));
+  var startTab = (savedTab > 0 && tabs[savedTab]) ? tabs[savedTab] : tabs[0];
+  if(startTab) startTab.click();
+  window.scrollTo(0,0);
+
+  /* ---- normalisation ---- */
+  function norm(s){
+    return String(s||"").toLowerCase().trim()
+      .replace(/[‘’ʼ`]/g,"'")
+      .replace(/[.,!?;:]+$/,"")
+      .replace(/\s+/g," ");
+  }
+  function matches(val, answer){
+    return answer.split("|").map(norm).indexOf(norm(val)) !== -1;
+  }
+
+  var sheet = document.getElementById("view-s");
+  if(!sheet) return;
+
+  var state = {};
+  var scoreEl = document.getElementById("score");
+  var fillEl = document.getElementById("fill");
+  var TOTAL = sheet.querySelectorAll("[data-answer]").length;
+  if(scoreEl) scoreEl.textContent = "0 / " + TOTAL;
+
+  function updateScore(){
+    var n = 0;
+    for(var k in state){ if(state[k]) n++; }
+    if(scoreEl) scoreEl.textContent = n + " / " + TOTAL;
+    if(fillEl) fillEl.style.width = (TOTAL ? (n/TOTAL*100) : 0) + "%";
+  }
+
+  sheet.querySelectorAll("input[type=text], select, textarea").forEach(function(el){
+    if(!el.id) return;
+    var v = load(el.id);
+    if(v !== null) el.value = v;
+    el.addEventListener("input", function(){ save(el.id, el.value); el.classList.remove("ok","bad"); });
+    el.addEventListener("change", function(){ save(el.id, el.value); el.classList.remove("ok","bad"); });
+  });
+
+  sheet.querySelectorAll(".tf").forEach(function(group){
+    var key = group.getAttribute("data-tf");
+    var stored = load(key);
+    group.querySelectorAll("button").forEach(function(b){
+      if(stored === b.value) b.setAttribute("aria-pressed","true");
+      b.addEventListener("click", function(){
+        group.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed","false"); x.classList.remove("ok","bad"); });
+        b.setAttribute("aria-pressed","true");
+        save(key, b.value);
+      });
+    });
+  });
+
+  sheet.querySelectorAll(".rgroup").forEach(function(g){
+    var key = g.getAttribute("data-radio");
+    var stored = load("r:"+key);
+    g.querySelectorAll("input[type=radio]").forEach(function(r){
+      if(stored === r.value) r.checked = true;
+      r.addEventListener("change", function(){
+        save("r:"+key, r.value);
+        g.querySelectorAll(".choice").forEach(function(c){ c.classList.remove("ok","bad"); });
+      });
+    });
+  });
+
+  function checkBox(box, reveal){
+    var n = 0, right = 0;
+
+    box.querySelectorAll("input[type=text][data-answer], select[data-answer]").forEach(function(el){
+      var ans = el.getAttribute("data-answer");
+      n++;
+      if(reveal){ el.value = ans.split("|")[0]; save(el.id, el.value); }
+      var good = matches(el.value, ans);
+      el.classList.toggle("ok", good);
+      el.classList.toggle("bad", !good);
+      state[el.id] = good;
+      if(good) right++;
+    });
+
+    box.querySelectorAll(".tf[data-answer]").forEach(function(g){
+      var ans = g.getAttribute("data-answer");
+      var key = g.getAttribute("data-tf");
+      n++;
+      g.querySelectorAll("button").forEach(function(b){
+        if(reveal){
+          b.setAttribute("aria-pressed", b.value===ans ? "true":"false");
+          if(b.value===ans) save(key, b.value);
+        }
+        b.classList.remove("ok","bad");
+        if(b.getAttribute("aria-pressed")==="true") b.classList.add(b.value===ans ? "ok" : "bad");
+      });
+      var chosen = g.querySelector('button[aria-pressed="true"]');
+      var good = !!chosen && chosen.value===ans;
+      state[key] = good;
+      if(good) right++;
+    });
+
+    box.querySelectorAll(".rgroup[data-answer]").forEach(function(g){
+      var ans = g.getAttribute("data-answer");
+      var key = g.getAttribute("data-radio");
+      n++;
+      g.querySelectorAll("input[type=radio]").forEach(function(r){
+        if(reveal && r.value===ans){ r.checked = true; save("r:"+key, r.value); }
+        r.parentElement.classList.remove("ok","bad");
+        if(r.checked) r.parentElement.classList.add(r.value===ans ? "ok":"bad");
+      });
+      var sel = g.querySelector("input[type=radio]:checked");
+      var good = !!sel && sel.value===ans;
+      state["r:"+key] = good;
+      if(good) right++;
+    });
+
+    return {n:n, right:right};
+  }
+
+  sheet.querySelectorAll("[data-check]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-check");
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      var r = checkBox(box, false);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = r.right + " / " + r.n + (r.right===r.n ? " — perfect!" : " correct");
+      v.className = "verdict " + (r.right===r.n ? "good" : (r.right >= r.n/2 ? "" : "poor"));
+      updateScore();
+    });
+  });
+
+  /* ---- Show answers / Hide answers ----
+     Before revealing, the student's own answers are saved as a snapshot
+     (also in localStorage, so Hide still works after a reload).
+     Hide puts that snapshot back — empty fields become empty again. */
+  function takeSnap(box){
+    var s = {i:{}, tf:{}, r:{}};
+    box.querySelectorAll("input[type=text][data-answer], select[data-answer]").forEach(function(el){ s.i[el.id] = el.value; });
+    box.querySelectorAll(".tf[data-answer]").forEach(function(g){ var b = g.querySelector('button[aria-pressed="true"]'); s.tf[g.getAttribute("data-tf")] = b ? b.value : null; });
+    box.querySelectorAll(".rgroup[data-answer]").forEach(function(g){ var r = g.querySelector("input[type=radio]:checked"); s.r[g.getAttribute("data-radio")] = r ? r.value : null; });
+    return s;
+  }
+  function unsave(k){ try{ localStorage.removeItem(LS+k); }catch(e){} }
+  function putSnap(box, s){
+    var forget = [];
+    Object.keys(s.i).forEach(function(id){
+      var el = document.getElementById(id); if(!el) return;
+      el.value = s.i[id]; el.classList.remove("ok","bad"); save(id, el.value); delete state[id];
+      el.dispatchEvent(new Event("input", {bubbles:true}));
+    });
+    Object.keys(s.tf).forEach(function(k){
+      var g = box.querySelector('.tf[data-tf="'+k+'"]'); if(!g) return;
+      g.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed", b.value===s.tf[k] ? "true":"false"); b.classList.remove("ok","bad"); });
+      if(s.tf[k] === null){ unsave(k); forget.push("tf:"+k); } else save(k, s.tf[k]);
+      delete state[k];
+    });
+    Object.keys(s.r).forEach(function(k){
+      var g = box.querySelector('.rgroup[data-radio="'+k+'"]'); if(!g) return;
+      g.querySelectorAll("input[type=radio]").forEach(function(r){ r.checked = r.value===s.r[k]; r.parentElement.classList.remove("ok","bad"); });
+      if(s.r[k] === null){ unsave("r:"+k); forget.push("radio:"+k); } else save("r:"+k, s.r[k]);
+      delete state["r:"+k];
+    });
+    document.dispatchEvent(new CustomEvent("ew:forget", {detail: forget}));
+  }
+  function hideBtn(id){ return sheet.querySelector('[data-hide="'+id+'"]'); }
+
+  sheet.querySelectorAll("[data-reveal]").forEach(function(btn){
+    var id = btn.getAttribute("data-reveal");
+    if(load("snap:"+id) && hideBtn(id)) hideBtn(id).hidden = false;
+    btn.addEventListener("click", function(){
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      if(!load("snap:"+id)) save("snap:"+id, JSON.stringify(takeSnap(box)));
+      checkBox(box, true);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = "answers shown";
+      v.className = "verdict";
+      if(hideBtn(id)) hideBtn(id).hidden = false;
+      updateScore();
+    });
+  });
+
+  sheet.querySelectorAll("[data-hide]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-hide");
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      var s = null; try{ s = JSON.parse(load("snap:"+id) || "null"); }catch(e){}
+      if(!s){ s = takeSnap(box); Object.keys(s.i).forEach(function(k){ s.i[k]=""; }); Object.keys(s.tf).forEach(function(k){ s.tf[k]=null; }); Object.keys(s.r).forEach(function(k){ s.r[k]=null; }); }
+      putSnap(box, s);
+      unsave("snap:"+id);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = ""; v.className = "verdict";
+      btn.hidden = true;
+      updateScore();
+    });
+  });
+
+  function counter(taId, outId, lo, hi){
+    var ta = document.getElementById(taId), out = document.getElementById(outId);
+    if(!ta || !out) return;
+    function count(){
+      var w = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
+      out.textContent = w + (w===1 ? " word" : " words") + (w>=lo && w<=hi ? " — good length" : "");
+      out.className = "verdict" + (w>=lo && w<=hi ? " good" : "");
+    }
+    ta.addEventListener("input", count);
+    count();
+  }
+  counter("writing","wcount",30,50);
+
+  updateScore();
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById("ua-toggle"); if(!b) return;
+  b.addEventListener("click",function(){
+    var on=document.body.classList.toggle("ua-on");
+    b.textContent=on?"Hide Ukrainian":"Show Ukrainian";
+  });
+})();
+</script>
+<script src="../assets/store.js?v=7"></script>
+<script src="../assets/wordgrab.js?v=7"></script>
+<script src="../assets/lesson-sync.js?v=7" data-lesson="lesson-01"></script>
+</body>
+</html>

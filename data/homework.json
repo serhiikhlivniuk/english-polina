@@ -1,0 +1,43 @@
+[
+  {
+    "id": "hw-01",
+    "lesson": "lesson-01",
+    "title": "Homework after Lesson 1",
+    "assigned": "2026-11-30",
+    "due": "",
+    "note": "The main task is Exercise 9 — your message to the group chat.",
+    "items": [
+      {
+        "id": "hw-01-1",
+        "text": "Exercise 9: write your message to the group chat — 30–50 words. Say yes or no nicely and suggest a time or a place.",
+        "type": "writing",
+        "auto": "lesson-01",
+        "only": [
+          "9"
+        ]
+      },
+      {
+        "id": "hw-01-2",
+        "text": "Lesson 1: finish any exercises you didn't do in class (Parts A–C don't count — that was the level check).",
+        "type": "grammar",
+        "auto": "lesson-01",
+        "only": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      },
+      {
+        "id": "hw-01-3",
+        "text": "Learn the 16 new phrases from Lesson 1 (I'm in, broke, It's up to you, I'll pass…). Do the New words quiz on the home page until each word has ●●●.",
+        "type": "vocab"
+      },
+      {
+        "id": "hw-01-4",
+        "text": "Optional: open ELLLO (in Links), choose any A2 conversation and listen to it twice — first without the text, then with it.",
+        "type": "listening"
+      }
+    ]
+  }
+]

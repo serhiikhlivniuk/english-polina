@@ -1,0 +1,44 @@
+[
+  {
+    "title": "BBC Learning English",
+    "url": "https://www.bbc.co.uk/learningenglish/",
+    "type": "video",
+    "level": "A2–B1",
+    "note": "Short videos about grammar, vocabulary and everyday English. Look for the courses for lower levels."
+  },
+  {
+    "title": "British Council — LearnEnglish: Speaking",
+    "url": "https://learnenglish.britishcouncil.org/skills/speaking",
+    "type": "practice",
+    "level": "A1–A2",
+    "note": "Real dialogues for everyday situations — with video, transcript and exercises."
+  },
+  {
+    "title": "ELLLO — real English conversations",
+    "url": "https://www.elllo.org/",
+    "type": "video",
+    "level": "A1–B1",
+    "note": "Short conversations between real people from all over the world. Choose your level and listen with the transcript."
+  },
+  {
+    "title": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/",
+    "type": "tool",
+    "level": "any",
+    "note": "Meanings, pronunciation and examples. Look at the labels: informal, UK, US."
+  },
+  {
+    "title": "YouGlish",
+    "url": "https://youglish.com/",
+    "type": "tool",
+    "level": "any",
+    "note": "Type a phrase — like 'I'm running late' — and hear how real people say it in YouTube videos."
+  },
+  {
+    "title": "Quizlet",
+    "url": "https://quizlet.com/",
+    "type": "tool",
+    "level": "any",
+    "note": "If you want extra flashcards, make a set from our vocabulary list."
+  }
+]

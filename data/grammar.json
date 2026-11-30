@@ -1,0 +1,443 @@
+[
+  {
+    "id": "questions-be-do",
+    "group": "Questions",
+    "title": "Asking questions: be or do?",
+    "uk": "питання з be і do / does",
+    "level": "A1 → A2",
+    "summary": "The two main ways to make a question in the present — the questions you need to get to know someone.",
+    "lessons": [
+      "lesson-01"
+    ],
+    "rules": [
+      {
+        "name": "Questions with be",
+        "form": "Am I / Are you / Is she + …?  ·  Where are you from?",
+        "when": "When the sentence has am / is / are, just move it to the front.",
+        "examples": [
+          {
+            "en": "Are you busy on Friday?",
+            "uk": "Ти зайнята в пʼятницю?"
+          },
+          {
+            "en": "Where is Kate from?",
+            "uk": "Звідки Кейт?"
+          }
+        ]
+      },
+      {
+        "name": "Questions with other verbs",
+        "form": "Do I / you / we / they + verb?  ·  Does he / she / it + verb?",
+        "when": "With all other verbs we need do or does. After does the verb has no -s.",
+        "examples": [
+          {
+            "en": "Do you work or study?",
+            "uk": "Ти працюєш чи навчаєшся?"
+          },
+          {
+            "en": "What does your sister do?",
+            "uk": "Ким працює твоя сестра?"
+          }
+        ]
+      },
+      {
+        "name": "Question words",
+        "form": "What · Where · When · What time · Who · Why · How · How often · How long",
+        "when": "The question word goes first, then are / is / do / does.",
+        "examples": [
+          {
+            "en": "What do you do in your free time?",
+            "uk": "Що ти робиш у вільний час?"
+          },
+          {
+            "en": "How often do you go out?",
+            "uk": "Як часто ти кудись ходиш?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Where you are from?",
+        "right": "Where are you from?",
+        "note": "are goes before you"
+      },
+      {
+        "wrong": "Do you are tired?",
+        "right": "Are you tired?",
+        "note": "no do with be"
+      },
+      {
+        "wrong": "What does she likes?",
+        "right": "What does she like?",
+        "note": "after does — no -s"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "___ you from Kyiv?",
+        "options": [
+          "Do",
+          "Are",
+          "Is"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "___ your brother work in IT?",
+        "options": [
+          "Do",
+          "Is",
+          "Does"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "What ___ you do at the weekend?",
+        "options": [
+          "are",
+          "do",
+          "does"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Choose the correct question.",
+        "options": [
+          "Where she lives?",
+          "Where does she live?",
+          "Where does she lives?"
+        ],
+        "answer": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "___ you a student?",
+        "options": [
+          "Do",
+          "Are",
+          "Does"
+        ],
+        "answer": 1,
+        "why": "The sentence has be (You are a student) → Are you…?"
+      },
+      {
+        "q": "___ you like coffee?",
+        "options": [
+          "Are",
+          "Do",
+          "Does"
+        ],
+        "answer": 1,
+        "why": "like is a normal verb → do; you → Do."
+      },
+      {
+        "q": "___ Leo live near you?",
+        "options": [
+          "Do",
+          "Is",
+          "Does"
+        ],
+        "answer": 2,
+        "why": "Leo = he → Does."
+      },
+      {
+        "q": "Where ___ your friends from?",
+        "options": [
+          "are",
+          "is",
+          "do"
+        ],
+        "answer": 0,
+        "why": "be + your friends (they) → are."
+      },
+      {
+        "q": "What time ___ you usually get up?",
+        "options": [
+          "are",
+          "do",
+          "does"
+        ],
+        "answer": 1,
+        "why": "get up is a normal verb → do."
+      },
+      {
+        "q": "Choose the correct question.",
+        "options": [
+          "Does she works at a bank?",
+          "Does she work at a bank?",
+          "Is she work at a bank?"
+        ],
+        "answer": 1,
+        "why": "After does the verb has no -s."
+      },
+      {
+        "q": "___ it far from here?",
+        "options": [
+          "Does",
+          "Is",
+          "Do"
+        ],
+        "answer": 1,
+        "why": "It is far → Is it far?"
+      },
+      {
+        "q": "How often ___ you go to the gym?",
+        "options": [
+          "do",
+          "are",
+          "is"
+        ],
+        "answer": 0,
+        "why": "go is a normal verb → do."
+      },
+      {
+        "q": "Choose the correct question.",
+        "options": [
+          "Are you tired?",
+          "Do you tired?",
+          "Do you are tired?"
+        ],
+        "answer": 0,
+        "why": "tired is an adjective — we use be, not do."
+      },
+      {
+        "q": "What ___ your sister do?",
+        "options": [
+          "do",
+          "is",
+          "does"
+        ],
+        "answer": 2,
+        "why": "your sister = she → does. The answer: She's a nurse."
+      }
+    ]
+  },
+  {
+    "id": "making-plans",
+    "group": "Everyday English",
+    "title": "Making plans: invite, say yes, say no",
+    "uk": "як запросити, погодитися і відмовити",
+    "level": "A2",
+    "summary": "Short, natural phrases to invite someone, agree, say no politely and suggest a time.",
+    "lessons": [
+      "lesson-01"
+    ],
+    "rules": [
+      {
+        "name": "Inviting",
+        "form": "Fancy + -ing?  ·  Do you want to + verb?  ·  Let's + verb!  ·  How about + -ing?",
+        "when": "After Fancy and How about the verb takes -ing. After want to and Let's — the base form.",
+        "examples": [
+          {
+            "en": "Fancy going out on Friday?",
+            "uk": "Хочеш кудись піти в пʼятницю?"
+          },
+          {
+            "en": "Let's grab a pizza!",
+            "uk": "Давай перехопимо піци!"
+          },
+          {
+            "en": "How about meeting at seven?",
+            "uk": "Як щодо зустрітися о сьомій?"
+          }
+        ]
+      },
+      {
+        "name": "Saying yes",
+        "form": "I'm in!  ·  Count me in!  ·  Sounds good!  ·  Sure, why not?",
+        "when": "Short and friendly. You can add a time: Sounds good — see you at 7!",
+        "examples": [
+          {
+            "en": "— Cinema tonight? — I'm in!",
+            "uk": "— Кіно сьогодні? — Я з вами!"
+          }
+        ]
+      },
+      {
+        "name": "Saying no nicely",
+        "form": "I'd love to, but…  ·  Sorry, I can't.  ·  I think I'll pass.  ·  Maybe next time!",
+        "when": "Give a short reason and, if you want, offer another day.",
+        "examples": [
+          {
+            "en": "I'd love to, but I'm working late.",
+            "uk": "Я б із радістю, але я працюю допізна."
+          },
+          {
+            "en": "I think I'll pass. Maybe next time!",
+            "uk": "Я, мабуть, пас. Може, наступного разу!"
+          }
+        ]
+      },
+      {
+        "name": "Agreeing on a time",
+        "form": "What time? · Does 7 work for you? · 7 works for me. · It's up to you.",
+        "when": "work for me = it's a good time for me.",
+        "examples": [
+          {
+            "en": "Does Saturday work for you?",
+            "uk": "Тобі підходить субота?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "Fancy to go out?",
+        "right": "Fancy going out?",
+        "note": "Fancy + -ing"
+      },
+      {
+        "wrong": "Let's to meet at 7.",
+        "right": "Let's meet at 7.",
+        "note": "Let's + verb, no to"
+      },
+      {
+        "wrong": "I'd love, but I can't.",
+        "right": "I'd love to, but I can't.",
+        "note": "I'd love to"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "Fancy ___ a coffee?",
+        "options": [
+          "to grab",
+          "grabbing",
+          "grab"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Let's ___ at the station.",
+        "options": [
+          "meet",
+          "to meet",
+          "meeting"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "— Pizza on Friday? — Yes! ___",
+        "options": [
+          "I'm in!",
+          "I'm on!",
+          "I'm at!"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "A polite way to say no:",
+        "options": [
+          "No. I don't want.",
+          "I'd love to, but I can't.",
+          "Not fancy."
+        ],
+        "answer": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "Fancy ___ to the cinema tonight?",
+        "options": [
+          "go",
+          "going",
+          "to go"
+        ],
+        "answer": 1,
+        "why": "Fancy + -ing: Fancy going…?"
+      },
+      {
+        "q": "Do you want ___ a walk?",
+        "options": [
+          "going for",
+          "go for",
+          "to go for"
+        ],
+        "answer": 2,
+        "why": "want + to + verb."
+      },
+      {
+        "q": "Let's ___ a pizza!",
+        "options": [
+          "grab",
+          "to grab",
+          "grabbing"
+        ],
+        "answer": 0,
+        "why": "Let's + base form, no to."
+      },
+      {
+        "q": "How about ___ on Saturday?",
+        "options": [
+          "meet",
+          "meeting",
+          "to meet"
+        ],
+        "answer": 1,
+        "why": "How about + -ing."
+      },
+      {
+        "q": "— Picnic on Sunday? — Count me ___!",
+        "options": [
+          "on",
+          "at",
+          "in"
+        ],
+        "answer": 2,
+        "why": "Count me in = include me."
+      },
+      {
+        "q": "— Let's meet at 6. — ___",
+        "options": [
+          "Sounds good!",
+          "It sounds goodly!",
+          "Good sound!"
+        ],
+        "answer": 0,
+        "why": "Sounds good! = that's a good idea."
+      },
+      {
+        "q": "— Does 8 work for you? — Yes, 8 ___ for me.",
+        "options": [
+          "works",
+          "is working",
+          "work"
+        ],
+        "answer": 0,
+        "why": "8 o'clock = it → works."
+      },
+      {
+        "q": "I'd love ___, but I'm busy.",
+        "options": [
+          "",
+          "to",
+          "it"
+        ],
+        "answer": 1,
+        "why": "The fixed phrase is I'd love to, but…"
+      },
+      {
+        "q": "— Karaoke? — Thanks, but I think I'll ___.",
+        "options": [
+          "pass",
+          "miss",
+          "skip it out"
+        ],
+        "answer": 0,
+        "why": "I'll pass = a friendly no."
+      },
+      {
+        "q": "— Pizza or sushi? — I don't mind. It's ___ to you.",
+        "options": [
+          "down",
+          "up",
+          "on"
+        ],
+        "answer": 1,
+        "why": "It's up to you = you decide."
+      }
+    ]
+  }
+]

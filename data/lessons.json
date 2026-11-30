@@ -1,0 +1,21 @@
+[
+  {
+    "id": "lesson-01",
+    "number": 1,
+    "title": "Nice to Meet You · Friday Plans",
+    "titleUk": "Знайомство, перевірка рівня і розмовні фрази",
+    "date": "2026-11-30",
+    "level": "A1+ → A2",
+    "duration": "60 min",
+    "file": "lessons/lesson-01.html",
+    "summary": "We get to know each other, check your level, and read a group chat full of real everyday phrases: how people make plans, say yes, say no nicely and react.",
+    "topics": [
+      "Speaking: getting to know you",
+      "Level check",
+      "Everyday phrases",
+      "Reading: a group chat",
+      "Making plans"
+    ],
+    "vocabCount": 16
+  }
+]

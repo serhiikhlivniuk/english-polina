@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sp-01",
+    "lesson": "lesson-01",
+    "title": "Nice to meet you",
+    "minutes": 12,
+    "level": "A1+ → A2",
+    "goal": "Introduce yourself, ask simple questions back, and make plans with everyday phrases.",
+    "grammar": [
+      "questions-be-do",
+      "making-plans"
+    ],
+    "warmup": [
+      "What's your name, and where are you from?",
+      "Do you work or study? What do you do?",
+      "What do you like doing in your free time?",
+      "Why do you want to speak better English?"
+    ],
+    "main": {
+      "task": "Make plans for Friday with your teacher: invite, agree on a time and place, or say no nicely.",
+      "howto": "Fancy…? · Let's… · I'm in! · Sounds good! · I'd love to, but… · Does 7 work for you? · It's up to you.",
+      "prompts": [
+        "Invite your teacher to grab a coffee after work.",
+        "Your teacher invites you to a party — but you're tired. Say no nicely.",
+        "Agree on a time and a place for a pizza night."
+      ]
+    },
+    "phrases": [
+      "What's up?",
+      "Fancy…?",
+      "I'm in!",
+      "Count me in!",
+      "Sounds good!",
+      "It's up to you.",
+      "I'd love to, but…",
+      "I'll pass.",
+      "works for me",
+      "Never mind."
+    ],
+    "followup": [
+      "What did you do last weekend?",
+      "What are your plans for the next holiday?",
+      "Have you ever used English abroad? Tell me about it."
+    ],
+    "teacher": "Level check by ear: if she answers the warm-up in full sentences with few pauses, try the follow-up questions (Past Simple, going to, Present Perfect). Note: question forms (do/does vs be), Past Simple of common verbs, and whether she reacts naturally (Really? / Nice! / Me too). Correct only what blocks understanding."
+  }
+]

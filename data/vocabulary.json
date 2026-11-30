@@ -1,0 +1,179 @@
+[
+  {
+    "word": "What's up?",
+    "pos": "phrase",
+    "def": "an informal way to say hello and ask how someone is",
+    "uk": "Як справи? Що нового?",
+    "example": "Hey Leo! What's up?",
+    "lesson": "lesson-01",
+    "tags": [
+      "greetings"
+    ]
+  },
+  {
+    "word": "chill / be chilling",
+    "pos": "verb",
+    "def": "to relax and do nothing special",
+    "uk": "відпочивати, нічого не робити",
+    "example": "I'm just chilling at home tonight.",
+    "lesson": "lesson-01",
+    "tags": [
+      "free time"
+    ]
+  },
+  {
+    "word": "Fancy (doing sth)?",
+    "pos": "phrase",
+    "def": "an informal way to ask if someone wants to do something",
+    "uk": "Хочеш…? Як щодо…?",
+    "example": "Fancy going to the cinema on Friday?",
+    "lesson": "lesson-01",
+    "tags": [
+      "making plans"
+    ]
+  },
+  {
+    "word": "I'm in!",
+    "pos": "phrase",
+    "def": "I want to join you; yes, I'll come",
+    "uk": "Я з вами! Я в ділі!",
+    "example": "Pizza on Friday? I'm in!",
+    "lesson": "lesson-01",
+    "tags": [
+      "saying yes"
+    ]
+  },
+  {
+    "word": "Count me in!",
+    "pos": "phrase",
+    "def": "please include me; I want to take part",
+    "uk": "Розраховуй(те) на мене!",
+    "example": "A picnic on Sunday? Count me in!",
+    "lesson": "lesson-01",
+    "tags": [
+      "saying yes"
+    ]
+  },
+  {
+    "word": "broke",
+    "pos": "adj",
+    "def": "having no money or very little money (informal)",
+    "uk": "без грошей, на мілі",
+    "example": "I can't go shopping — I'm broke this month.",
+    "lesson": "lesson-01",
+    "tags": [
+      "money"
+    ]
+  },
+  {
+    "word": "No worries!",
+    "pos": "phrase",
+    "def": "it's OK, don't worry about it",
+    "uk": "Без проблем! Не переймайся!",
+    "example": "— Sorry, I forgot! — No worries!",
+    "lesson": "lesson-01",
+    "tags": [
+      "reacting"
+    ]
+  },
+  {
+    "word": "grab (a pizza / a coffee)",
+    "pos": "verb",
+    "def": "to quickly get or buy something to eat or drink",
+    "uk": "швиденько перехопити, взяти",
+    "example": "Let's grab a coffee before work.",
+    "lesson": "lesson-01",
+    "tags": [
+      "food",
+      "making plans"
+    ]
+  },
+  {
+    "word": "Sounds good!",
+    "pos": "phrase",
+    "def": "that's a good idea; I agree",
+    "uk": "Звучить добре! Підходить!",
+    "example": "— Let's meet at 7. — Sounds good!",
+    "lesson": "lesson-01",
+    "tags": [
+      "saying yes"
+    ]
+  },
+  {
+    "word": "It's up to you.",
+    "pos": "phrase",
+    "def": "you can decide; I don't mind",
+    "uk": "Як хочеш. Вирішуй сам(а).",
+    "example": "Pizza or sushi? It's up to you.",
+    "lesson": "lesson-01",
+    "tags": [
+      "making plans"
+    ]
+  },
+  {
+    "word": "Hang on!",
+    "pos": "phrase",
+    "def": "wait a moment",
+    "uk": "Зачекай! Секунду!",
+    "example": "Hang on, I'll check my calendar.",
+    "lesson": "lesson-01",
+    "tags": [
+      "conversation"
+    ]
+  },
+  {
+    "word": "works for me",
+    "pos": "phrase",
+    "def": "is OK for me; is a good time for me",
+    "uk": "мені підходить",
+    "example": "Seven o'clock works for me.",
+    "lesson": "lesson-01",
+    "tags": [
+      "making plans"
+    ]
+  },
+  {
+    "word": "be running late",
+    "pos": "phrase",
+    "def": "to be late, or to know that you will be late",
+    "uk": "запізнюватися",
+    "example": "Sorry, I'm running late — the bus didn't come.",
+    "lesson": "lesson-01",
+    "tags": [
+      "small problems"
+    ]
+  },
+  {
+    "word": "Never mind.",
+    "pos": "phrase",
+    "def": "it's not important; don't worry",
+    "uk": "Нічого страшного. Не зважай.",
+    "example": "— I lost your pen! — Never mind.",
+    "lesson": "lesson-01",
+    "tags": [
+      "reacting"
+    ]
+  },
+  {
+    "word": "starving",
+    "pos": "adj",
+    "def": "very, very hungry (informal)",
+    "uk": "дуже голодний, помираю з голоду",
+    "example": "What's for dinner? I'm starving!",
+    "lesson": "lesson-01",
+    "tags": [
+      "food"
+    ]
+  },
+  {
+    "word": "I'll pass.",
+    "pos": "phrase",
+    "def": "a polite, informal way to say no to an invitation",
+    "uk": "Я, мабуть, пас. / Без мене.",
+    "example": "Karaoke? Thanks, but I think I'll pass.",
+    "lesson": "lesson-01",
+    "tags": [
+      "saying no"
+    ]
+  }
+]
