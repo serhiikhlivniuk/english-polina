@@ -175,5 +175,137 @@
     "tags": [
       "saying no"
     ]
+  },
+  {
+    "word": "wake up",
+    "pos": "phrase",
+    "def": "to stop sleeping",
+    "uk": "прокидатися",
+    "example": "I usually wake up at seven.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "get up",
+    "pos": "phrase",
+    "def": "to get out of bed",
+    "uk": "вставати",
+    "example": "She gets up at 6:30.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "have breakfast",
+    "pos": "phrase",
+    "def": "to eat the first meal of the day",
+    "uk": "снідати",
+    "example": "We have breakfast at home.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "get ready",
+    "pos": "phrase",
+    "def": "to wash, get dressed and prepare to go out",
+    "uk": "збиратися",
+    "example": "It takes me 20 minutes to get ready.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "commute",
+    "pos": "phrase",
+    "def": "to travel to work or university and back",
+    "uk": "добиратися на роботу",
+    "example": "He commutes by metro.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "start work",
+    "pos": "phrase",
+    "def": "to begin your working day",
+    "uk": "починати роботу",
+    "example": "I start work at nine.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "have a break",
+    "pos": "phrase",
+    "def": "to stop working for a short time",
+    "uk": "робити перерву",
+    "example": "We have a break at one.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "finish work",
+    "pos": "phrase",
+    "def": "to stop working at the end of the day",
+    "uk": "закінчувати роботу",
+    "example": "She finishes work at six.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "do the shopping",
+    "pos": "phrase",
+    "def": "to buy food and things for home",
+    "uk": "робити покупки",
+    "example": "I do the shopping on Sundays.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "cook dinner",
+    "pos": "phrase",
+    "def": "to make the evening meal",
+    "uk": "готувати вечерю",
+    "example": "My boyfriend cooks dinner.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "chill out",
+    "pos": "phrase",
+    "def": "to relax and do nothing special",
+    "uk": "відпочивати, розслаблятися",
+    "example": "In the evening I chill out on the sofa.",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
+  },
+  {
+    "word": "scroll through my phone",
+    "pos": "phrase",
+    "def": "to look at social media, news etc. on your phone",
+    "uk": "гортати телефон",
+    "example": "I scroll through my phone in bed — bad habit!",
+    "lesson": "lesson-02",
+    "tags": [
+      "daily routine"
+    ]
   }
 ]

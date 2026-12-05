@@ -1,5 +1,53 @@
 [
   {
+    "id": "hw-02",
+    "lesson": "lesson-02",
+    "title": "Homework after Lesson 2",
+    "assigned": "2026-12-05",
+    "due": "",
+    "note": "Every exercise has a short rule above it — read it first, then do the task.",
+    "items": [
+      {
+        "id": "hw-02-1",
+        "text": "Exercise 14: write 40–60 words about your typical weekday.",
+        "type": "writing",
+        "auto": "lesson-02",
+        "only": [
+          "15"
+        ]
+      },
+      {
+        "id": "hw-02-2",
+        "text": "Lesson 2: finish the exercises we didn't do in class.",
+        "type": "grammar",
+        "auto": "lesson-02",
+        "only": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "14"
+        ]
+      },
+      {
+        "id": "hw-02-3",
+        "text": "Learn the 12 «My day» phrases (Phrasebook tab). Do the New words quiz on the home page.",
+        "type": "vocab"
+      },
+      {
+        "id": "hw-02-4",
+        "text": "Grammar section: take the quizzes «to be», «Present Simple» and «-s, -es, -ies».",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
     "id": "hw-01",
     "lesson": "lesson-01",
     "title": "Homework after Lesson 1",

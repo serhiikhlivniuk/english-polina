@@ -43,5 +43,47 @@
       "Have you ever used English abroad? Tell me about it."
     ],
     "teacher": "Level check by ear: if she answers the warm-up in full sentences with few pauses, try the follow-up questions (Past Simple, going to, Present Perfect). Note: question forms (do/does vs be), Past Simple of common verbs, and whether she reacts naturally (Really? / Nice! / Me too). Correct only what blocks understanding."
+  },
+  {
+    "id": "sp-02",
+    "lesson": "lesson-02",
+    "title": "My day",
+    "minutes": 8,
+    "level": "A1+ → A2",
+    "goal": "Talk about your normal weekday and ask about someone else's — with am / is / are and the Present Simple.",
+    "grammar": [
+      "to-be",
+      "present-simple",
+      "s-es-ies"
+    ],
+    "warmup": [
+      "Are you a morning person?",
+      "Where do you live? Is it quiet?",
+      "What do you do?"
+    ],
+    "main": {
+      "task": "Tell me about your normal weekday — from morning to night.",
+      "howto": "One or two minutes. Use five phrases from the lesson and one sentence with don't. Then tell me about one person you know: what does he / she do every day?",
+      "prompts": [
+        "What time do you get up?",
+        "How do you commute?",
+        "What time do you start and finish work?",
+        "What do you do in the evening?",
+        "What does your friend / partner / mum do every day?"
+      ]
+    },
+    "phrases": [
+      "On weekdays I…",
+      "I usually…, but I never…",
+      "I don't…",
+      "My friend works… She doesn't…",
+      "Are you…? / Do you…?"
+    ],
+    "followup": [
+      "What is your favourite part of the day?",
+      "What is different at the weekend?",
+      "Do you have a bad habit in the evening?"
+    ],
+    "teacher": "Слухай -s після he / she (She work → works), doesn't + дієслово без -s, I am live, Do you tired. Не перебивай — запиши 3–4 помилки і розбери наприкінці."
   }
 ]

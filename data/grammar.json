@@ -439,5 +439,614 @@
         "why": "It's up to you = you decide."
       }
     ]
+  },
+  {
+    "id": "to-be",
+    "group": "Basics",
+    "title": "The verb to be: am · is · are",
+    "uk": "бути",
+    "level": "A1",
+    "summary": "Who you are, how you are, where you are. In Ukrainian we often skip this verb — in English never.",
+    "lessons": [
+      "lesson-02"
+    ],
+    "rules": [
+      {
+        "name": "Positive (+)",
+        "form": "I am (I'm) · he / she / it is ('s) · you / we / they are ('re)",
+        "when": "Name, age, job, feelings, places.",
+        "examples": [
+          {
+            "en": "I'm a designer.",
+            "uk": "Я дизайнерка."
+          },
+          {
+            "en": "My sister is 25.",
+            "uk": "Моїй сестрі 25."
+          }
+        ]
+      },
+      {
+        "name": "Negative (−)",
+        "form": "I'm not · he isn't · we aren't",
+        "when": "Add not after am / is / are.",
+        "examples": [
+          {
+            "en": "She isn't at home.",
+            "uk": "Її немає вдома."
+          }
+        ]
+      },
+      {
+        "name": "Question (?)",
+        "form": "Am I …? · Is she …? · Are you …?  —  Yes, I am. / No, she isn't.",
+        "when": "Put am / is / are before the person.",
+        "examples": [
+          {
+            "en": "Are you tired?",
+            "uk": "Ти втомилася?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "I 25 years.",
+        "right": "I'm 25.",
+        "note": "age → to be"
+      },
+      {
+        "wrong": "She not at work.",
+        "right": "She isn't at work.",
+        "note": "never skip the verb"
+      },
+      {
+        "wrong": "Do you tired?",
+        "right": "Are you tired?",
+        "note": "no do with to be"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "My parents ___ from Lviv.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "I ___ 22 years old.",
+        "options": [
+          "have",
+          "am",
+          "is"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "___ your brother at work now?",
+        "options": [
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "answer": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "My boss ___ very nice.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 1,
+        "why": "my boss = he / she → is."
+      },
+      {
+        "q": "We ___ friends from school.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 1,
+        "why": "we → are."
+      },
+      {
+        "q": "I ___ hungry.",
+        "options": [
+          "'m not",
+          "isn't",
+          "don't"
+        ],
+        "answer": 0,
+        "why": "I → am not (I'm not)."
+      },
+      {
+        "q": "___ they at the café?",
+        "options": [
+          "Is",
+          "Are",
+          "Do"
+        ],
+        "answer": 1,
+        "why": "Questions with to be: Are + they."
+      },
+      {
+        "q": "It ___ cold today.",
+        "options": [
+          "is",
+          "are",
+          "be"
+        ],
+        "answer": 0,
+        "why": "it → is."
+      },
+      {
+        "q": "Is she your colleague? — No, she ___.",
+        "options": [
+          "doesn't",
+          "isn't",
+          "not"
+        ],
+        "answer": 1,
+        "why": "Short answers repeat the verb: isn't."
+      },
+      {
+        "q": "You ___ late again!",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": 2,
+        "why": "you → are."
+      },
+      {
+        "q": "Where ___ my keys?",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 1,
+        "why": "keys = they → are."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "I have 25 years.",
+          "I'm 25.",
+          "I am have 25."
+        ],
+        "answer": 1,
+        "why": "Age → to be."
+      },
+      {
+        "q": "Choose the correct question.",
+        "options": [
+          "Do you ready?",
+          "Are you ready?",
+          "You are ready?"
+        ],
+        "answer": 1,
+        "why": "No do with to be — just swap the words."
+      }
+    ]
+  },
+  {
+    "id": "present-simple",
+    "group": "Present",
+    "title": "Present Simple: + − ?",
+    "uk": "I work · I don't work · Do you work?",
+    "level": "A1",
+    "summary": "Things you do regularly: habits, routine, work, facts.",
+    "lessons": [
+      "lesson-02"
+    ],
+    "rules": [
+      {
+        "name": "Positive (+)",
+        "form": "I / you / we / they + V · he / she / it + V-s",
+        "when": "Only he / she / it gets -s.",
+        "examples": [
+          {
+            "en": "I work in an office.",
+            "uk": "Я працюю в офісі."
+          },
+          {
+            "en": "She works from home.",
+            "uk": "Вона працює з дому."
+          }
+        ]
+      },
+      {
+        "name": "Negative (−)",
+        "form": "don't + V · he / she / it doesn't + V",
+        "when": "After doesn't — no -s on the verb.",
+        "examples": [
+          {
+            "en": "I don't drink coffee.",
+            "uk": "Я не п'ю каву."
+          },
+          {
+            "en": "He doesn't cook.",
+            "uk": "Він не готує."
+          }
+        ]
+      },
+      {
+        "name": "Question (?)",
+        "form": "Do + I / you / we / they + V? · Does + he / she / it + V?",
+        "when": "Short answers: Yes, I do. / No, she doesn't.",
+        "examples": [
+          {
+            "en": "Do you live in Kyiv?",
+            "uk": "Ти живеш у Києві?"
+          },
+          {
+            "en": "What time does she get up?",
+            "uk": "О котрій вона встає?"
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "She work.",
+        "right": "She works.",
+        "note": "he / she / it → -s"
+      },
+      {
+        "wrong": "He doesn't works.",
+        "right": "He doesn't work.",
+        "note": "doesn't + verb without -s"
+      },
+      {
+        "wrong": "I am work.",
+        "right": "I work.",
+        "note": "no am / is / are before a normal verb"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "My sister ___ in a bank.",
+        "options": [
+          "work",
+          "works",
+          "is work"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "I ___ meat.",
+        "options": [
+          "don't eat",
+          "doesn't eat",
+          "not eat"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "___ he like his job?",
+        "options": [
+          "Do",
+          "Does",
+          "Is"
+        ],
+        "answer": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "We ___ dinner at seven.",
+        "options": [
+          "have",
+          "has",
+          "are have"
+        ],
+        "answer": 0,
+        "why": "we → no -s."
+      },
+      {
+        "q": "My dad ___ the news every morning.",
+        "options": [
+          "watch",
+          "watches",
+          "watchs"
+        ],
+        "answer": 1,
+        "why": "-ch → -es: watches."
+      },
+      {
+        "q": "She ___ English at university.",
+        "options": [
+          "studys",
+          "studies",
+          "study"
+        ],
+        "answer": 1,
+        "why": "consonant + y → -ies."
+      },
+      {
+        "q": "They ___ live here.",
+        "options": [
+          "don't",
+          "doesn't",
+          "aren't"
+        ],
+        "answer": 0,
+        "why": "they → don't."
+      },
+      {
+        "q": "He ___ to the gym.",
+        "options": [
+          "don't go",
+          "doesn't go",
+          "doesn't goes"
+        ],
+        "answer": 1,
+        "why": "doesn't + go (no -s)."
+      },
+      {
+        "q": "___ you work on Saturdays?",
+        "options": [
+          "Do",
+          "Does",
+          "Are"
+        ],
+        "answer": 0,
+        "why": "you → Do."
+      },
+      {
+        "q": "Does she drink coffee? — Yes, she ___.",
+        "options": [
+          "does",
+          "do",
+          "is"
+        ],
+        "answer": 0,
+        "why": "Short answer: Yes, she does."
+      },
+      {
+        "q": "Where ___ your friend live?",
+        "options": [
+          "do",
+          "does",
+          "is"
+        ],
+        "answer": 1,
+        "why": "your friend = she / he → does."
+      },
+      {
+        "q": "My cat ___ all day.",
+        "options": [
+          "sleep",
+          "sleeps",
+          "is sleep"
+        ],
+        "answer": 1,
+        "why": "my cat = it → -s."
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "options": [
+          "I am live in Kyiv.",
+          "I live in Kyiv.",
+          "I lives in Kyiv."
+        ],
+        "answer": 1,
+        "why": "Normal verb — no am; I → no -s."
+      }
+    ]
+  },
+  {
+    "id": "s-es-ies",
+    "group": "Present",
+    "title": "he / she / it: -s, -es or -ies?",
+    "uk": "works · watches · studies",
+    "level": "A1",
+    "summary": "The spelling of the verb after he / she / it.",
+    "lessons": [
+      "lesson-02"
+    ],
+    "rules": [
+      {
+        "name": "Most verbs → -s",
+        "form": "work → works · play → plays · like → likes",
+        "when": "Just add -s.",
+        "examples": [
+          {
+            "en": "She plays tennis.",
+            "uk": ""
+          }
+        ]
+      },
+      {
+        "name": "-s, -ss, -sh, -ch, -x, -o → -es",
+        "form": "watch → watches · wash → washes · go → goes · do → does",
+        "when": "Add -es (you can hear an extra sound: watch-es).",
+        "examples": [
+          {
+            "en": "He goes to work by bus.",
+            "uk": ""
+          }
+        ]
+      },
+      {
+        "name": "consonant + y → -ies",
+        "form": "study → studies · try → tries · fly → flies",
+        "when": "But vowel + y → -s: play → plays, buy → buys.",
+        "examples": [
+          {
+            "en": "She studies at night.",
+            "uk": ""
+          }
+        ]
+      },
+      {
+        "name": "have → has",
+        "form": "I have → she has",
+        "when": "The only irregular one.",
+        "examples": [
+          {
+            "en": "He has a dog.",
+            "uk": ""
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "watchs",
+        "right": "watches",
+        "note": "-ch → -es"
+      },
+      {
+        "wrong": "studys",
+        "right": "studies",
+        "note": "y → ies"
+      },
+      {
+        "wrong": "haves",
+        "right": "has",
+        "note": "irregular"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "go → she ___",
+        "options": [
+          "gos",
+          "goes",
+          "goies"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "play → he ___",
+        "options": [
+          "plaies",
+          "plays",
+          "playes"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "study → she ___",
+        "options": [
+          "studies",
+          "studys",
+          "studyes"
+        ],
+        "answer": 0
+      }
+    ],
+    "practice": [
+      {
+        "q": "wash → he ___",
+        "options": [
+          "washs",
+          "washes",
+          "washies"
+        ],
+        "answer": 1,
+        "why": "-sh → -es."
+      },
+      {
+        "q": "try → she ___",
+        "options": [
+          "trys",
+          "tries",
+          "tryes"
+        ],
+        "answer": 1,
+        "why": "consonant + y → -ies."
+      },
+      {
+        "q": "buy → he ___",
+        "options": [
+          "buies",
+          "buys",
+          "buyes"
+        ],
+        "answer": 1,
+        "why": "vowel + y → just -s."
+      },
+      {
+        "q": "do → it ___",
+        "options": [
+          "dos",
+          "does",
+          "dose"
+        ],
+        "answer": 1,
+        "why": "-o → -es: does."
+      },
+      {
+        "q": "have → she ___",
+        "options": [
+          "haves",
+          "has",
+          "have"
+        ],
+        "answer": 1,
+        "why": "Irregular: has."
+      },
+      {
+        "q": "finish → he ___",
+        "options": [
+          "finishs",
+          "finishes",
+          "finishies"
+        ],
+        "answer": 1,
+        "why": "-sh → -es."
+      },
+      {
+        "q": "cook → she ___",
+        "options": [
+          "cooks",
+          "cookes",
+          "cookies"
+        ],
+        "answer": 0,
+        "why": "Most verbs → -s."
+      },
+      {
+        "q": "fix → he ___",
+        "options": [
+          "fixs",
+          "fixes",
+          "fixies"
+        ],
+        "answer": 1,
+        "why": "-x → -es."
+      },
+      {
+        "q": "carry → she ___",
+        "options": [
+          "carrys",
+          "carries",
+          "carryes"
+        ],
+        "answer": 1,
+        "why": "consonant + y → -ies."
+      },
+      {
+        "q": "relax → he ___",
+        "options": [
+          "relaxs",
+          "relaxes",
+          "relaxies"
+        ],
+        "answer": 1,
+        "why": "-x → -es."
+      }
+    ]
   }
 ]

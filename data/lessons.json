@@ -17,5 +17,25 @@
       "Making plans"
     ],
     "vocabCount": 16
+  },
+  {
+    "id": "lesson-02",
+    "number": 2,
+    "title": "My Day",
+    "titleUk": "to be і Present Simple з самого початку",
+    "date": "2026-12-05",
+    "level": "A1+ → A2",
+    "duration": "60 min",
+    "file": "lessons/lesson-02.html",
+    "summary": "How to talk about your normal day. We start from the very beginning: am / is / are, then the Present Simple — positive, negative and questions — and the -s, -es, -ies for he / she / it. Plus 12 phrases about your day, a sorting game and a speaking wheel.",
+    "topics": [
+      "Review: phrases from Lesson 1",
+      "am · is · are",
+      "Present Simple + − ?",
+      "-s / -es / -ies",
+      "My day: 12 phrases",
+      "Speaking wheel"
+    ],
+    "vocabCount": 12
   }
 ]

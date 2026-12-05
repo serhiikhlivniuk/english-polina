@@ -1,0 +1,1148 @@
+<!doctype html>
+<html lang="en" data-base="../">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="English lesson 2 - My Day: to be and Present Simple from the very beginning (A1+).">
+<style>html{color-scheme:light dark}img{max-width:100%}[hidden]{display:none !important}</style>
+<title>My Day · English Workspace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+  :root{
+    --paper:#F4F5F1; --surface:#FFFFFF; --surface-2:#EBEEE7;
+    --ink:#17233D; --ink-soft:#5B6479; --line:#D9DDD5;
+    --accent:#AD6A16; --accent-ink:#8A5310; --accent-soft:#F7E9D3;
+    --ok:#2C7A57; --ok-soft:#DEEDE4;
+    --bad:#AE372D; --bad-soft:#F7DFDB;
+    --shadow:0 1px 2px rgba(23,35,61,.06), 0 8px 24px -16px rgba(23,35,61,.28);
+    --display:"Fraunces", Georgia, "Times New Roman", serif;
+    --body:"Karla", "Helvetica Neue", Arial, sans-serif;
+    --mono:"IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#141A26; --surface:#1B2231; --surface-2:#232B3C;
+      --ink:#E9EBE5; --ink-soft:#9BA4B6; --line:#313B4E;
+      --accent:#E3A052; --accent-ink:#F0BB79; --accent-soft:#3A2D1B;
+      --ok:#74C79C; --ok-soft:#1D3A2B;
+      --bad:#E68678; --bad-soft:#3C221E;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.9);
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#141A26; --surface:#1B2231; --surface-2:#232B3C;
+    --ink:#E9EBE5; --ink-soft:#9BA4B6; --line:#313B4E;
+    --accent:#E3A052; --accent-ink:#F0BB79; --accent-soft:#3A2D1B;
+    --ok:#74C79C; --ok-soft:#1D3A2B;
+    --bad:#E68678; --bad-soft:#3C221E;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 28px -18px rgba(0,0,0,.9);
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:var(--body); font-size:16px; line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:900px; margin:0 auto; padding-inline:20px; padding-block:0 64px}
+
+  header.top{border-bottom:1px solid var(--line); background:var(--paper); position:sticky; top:0; z-index:20}
+  .top-inner{max-width:900px; margin:0 auto; padding-inline:20px; padding-block:20px 0}
+  .eyebrow{font-family:var(--mono); font-size:11.5px; letter-spacing:.13em; text-transform:uppercase; color:var(--accent); margin:0 0 6px}
+  h1{font-family:var(--display); font-weight:600; font-size:clamp(28px,5.4vw,40px); line-height:1.08; margin:0 0 8px; text-wrap:balance; letter-spacing:-.015em}
+  .meta{display:flex; flex-wrap:wrap; gap:6px 14px; margin:0 0 16px; font-family:var(--mono); font-size:12px; color:var(--ink-soft)}
+  .meta span::before{content:"· "; color:var(--line)}
+  .meta span:first-child::before{content:""}
+  .tabs{display:flex; gap:2px; flex-wrap:wrap}
+  .tab{appearance:none; border:1px solid var(--line); border-bottom:none; background:transparent; font-family:var(--body); font-weight:700; font-size:14px; color:var(--ink-soft); padding:9px 16px; border-radius:8px 8px 0 0; cursor:pointer; margin-bottom:-1px}
+  .tab[aria-selected="true"]{background:var(--surface); color:var(--ink); border-color:var(--line)}
+  .tab:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible, summary:focus-visible{outline:2px solid var(--accent); outline-offset:2px}
+
+  h2{font-family:var(--display); font-weight:600; font-size:22px; line-height:1.2; margin:0 0 4px; letter-spacing:-.01em; text-wrap:balance}
+  h3{font-family:var(--body); font-weight:700; font-size:15px; margin:20px 0 6px}
+  p{margin:0 0 12px}
+  .lead{color:var(--ink-soft)}
+  .label{font-family:var(--mono); font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft)}
+  section.view[hidden]{display:none}
+  .intro{padding-block:28px 8px; border-bottom:1px solid var(--line); margin-bottom:8px}
+
+  .blockhead{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:34px 0 0; padding:14px 18px; background:var(--ink); color:var(--paper); border-radius:10px}
+  .blockhead h2{color:var(--paper); margin:0}
+  .blockhead .label{color:var(--paper); opacity:.7}
+
+  .stage{display:grid; grid-template-columns:96px 1fr; gap:0 24px; padding-block:24px; border-bottom:1px solid var(--line)}
+  .clock{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); padding-top:4px}
+  .clock b{display:block; font-size:15px; font-weight:600; color:var(--accent); letter-spacing:-.02em}
+  .stage-num{font-family:var(--mono); font-size:11px; letter-spacing:.12em; color:var(--ink-soft); display:block; margin-bottom:2px}
+  ul,ol{margin:0 0 12px; padding-left:20px}
+  li{margin-bottom:5px}
+  li::marker{color:var(--ink-soft)}
+  .q{color:var(--accent-ink); font-style:italic}
+  .note{background:var(--surface-2); border-left:3px solid var(--accent); padding:12px 14px; margin:14px 0; font-size:14.5px; border-radius:0 6px 6px 0}
+  .note .label{display:block; margin-bottom:4px}
+  table{width:100%; border-collapse:collapse; font-size:14.5px; margin:8px 0 14px}
+  th,td{text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top}
+  th{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-soft); font-weight:500}
+  .tbl-scroll{overflow-x:auto}
+  .aims{background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin:20px 0}
+  .aims ul{margin-bottom:0}
+
+  .progress-bar{position:sticky; top:0; z-index:10; background:var(--paper); padding-block:14px 10px; border-bottom:1px solid var(--line); margin-bottom:4px; display:flex; align-items:center; gap:12px; flex-wrap:wrap}
+  .track{flex:1 1 160px; height:6px; background:var(--surface-2); border-radius:99px; overflow:hidden}
+  .fill{height:100%; width:0%; background:var(--accent); transition:width .35s ease}
+  .score{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft); white-space:nowrap}
+  .ex{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:18px 0; box-shadow:var(--shadow)}
+  .ex.extra{border-style:dashed; border-color:var(--accent); box-shadow:none}
+  .ex-head{display:flex; align-items:baseline; gap:10px; margin-bottom:10px; flex-wrap:wrap}
+  .pill{font-family:var(--mono); font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; background:var(--accent-soft); color:var(--accent-ink); border-radius:99px; padding:3px 9px; font-weight:600}
+  .task{font-size:14.5px; color:var(--ink-soft); margin-bottom:14px}
+  .sort-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:8px}
+  .sort-row{display:flex; align-items:center; gap:8px; background:var(--surface-2); border-radius:8px; padding:6px 8px 6px 12px}
+  .sort-row span{flex:1; font-size:14.5px}
+  .def-list{display:grid; gap:8px}
+  .def-row{display:flex; align-items:center; gap:10px; background:var(--surface-2); border-radius:8px; padding:8px 10px 8px 13px; flex-wrap:wrap}
+  .def-row span{flex:1 1 220px; font-size:14.5px}
+  select, input[type="text"], textarea{font-family:var(--body); font-size:15px; color:var(--ink); background:var(--paper); border:1px solid var(--line); border-radius:6px; padding:6px 8px}
+  select{font-family:var(--mono); font-size:13px; padding:5px 6px; max-width:100%}
+  input[type="text"]{width:9.5em; background:transparent; border:none; border-bottom:2px solid var(--line); border-radius:0; padding:2px 4px}
+  input[type="text"].wide{width:13em}
+  textarea{width:100%; min-height:120px; line-height:1.6; resize:vertical}
+  .gap-list{list-style:none; padding:0; counter-reset:g}
+  .gap-list li{counter-increment:g; display:flex; gap:10px; align-items:baseline; padding:7px 0; border-bottom:1px dashed var(--line); flex-wrap:wrap}
+  .gap-list li:last-child{border-bottom:none}
+  .gap-list li::before{content:counter(g); font-family:var(--mono); font-size:12px; color:var(--ink-soft); min-width:1.2em}
+  .sentence{flex:1 1 240px}
+  .cue{font-family:var(--mono); font-size:12.5px; color:var(--accent-ink)}
+  .ok{border-color:var(--ok) !important; background:var(--ok-soft) !important}
+  .bad{border-color:var(--bad) !important; background:var(--bad-soft) !important}
+  input.ok, input.bad{background:transparent !important}
+  input.ok{border-bottom-color:var(--ok) !important; color:var(--ok)}
+  input.bad{border-bottom-color:var(--bad) !important; color:var(--bad)}
+  .choice{display:block; padding:8px 12px; border:1px solid var(--line); border-radius:8px; margin-bottom:6px; cursor:pointer; font-size:15px; background:var(--paper)}
+  .choice input{margin-right:8px; accent-color:var(--accent)}
+  .tf{display:flex; gap:8px; flex:0 0 auto}
+  .tf button{font-family:var(--mono); font-size:12px; letter-spacing:.06em; padding:5px 12px; border:1px solid var(--line); background:var(--paper); color:var(--ink-soft); border-radius:6px; cursor:pointer}
+  .tf button[aria-pressed="true"]{background:var(--accent-soft); border-color:var(--accent); color:var(--accent-ink); font-weight:600}
+  .btn{font-family:var(--body); font-weight:700; font-size:14px; cursor:pointer; background:var(--ink); color:var(--paper); border:1px solid var(--ink); border-radius:8px; padding:9px 18px}
+  .btn.ghost{background:transparent; color:var(--ink-soft); border-color:var(--line); font-weight:500}
+  .ex-foot{display:flex; gap:10px; align-items:center; margin-top:16px; flex-wrap:wrap}
+  .verdict{font-family:var(--mono); font-size:12.5px; color:var(--ink-soft)}
+  .verdict.good{color:var(--ok)}
+  .verdict.poor{color:var(--bad)}
+
+  .reading{background:var(--surface-2); border-radius:10px; padding:18px 20px; margin-bottom:16px; font-size:16px; line-height:1.78}
+  .reading p{margin:0 0 10px}
+  .reading p:last-child{margin:0}
+  .reading .gloss{border-bottom:1px dotted var(--accent); cursor:help}
+
+  .videocard{display:flex; gap:16px; align-items:flex-start; flex-wrap:wrap; background:var(--accent-soft); border:1px solid var(--accent); border-radius:12px; padding:18px 20px; margin:16px 0}
+  .videocard div{flex:1 1 240px}
+  .videocard h3{margin-top:0}
+  a{color:var(--accent-ink); text-decoration-thickness:1px; text-underline-offset:2px}
+  .playbtn{display:inline-block; font-family:var(--body); font-weight:700; font-size:14px; background:var(--ink); color:var(--paper); text-decoration:none; border-radius:8px; padding:10px 18px; white-space:nowrap}
+  .freq-scale{display:grid; grid-template-columns:repeat(auto-fit,minmax(88px,1fr)); gap:6px; margin:10px 0 14px}
+  .freq-scale div{background:var(--surface-2); border-radius:8px; padding:8px 10px; text-align:center}
+  .freq-scale b{display:block; font-size:14.5px}
+  .freq-scale small{font-family:var(--mono); font-size:11px; color:var(--ink-soft)}
+  .rule{border:1px dashed var(--accent); border-radius:10px; padding:14px 16px; margin:12px 0; background:var(--paper)}
+  .rule code, code{font-family:var(--mono); font-size:13.5px; background:var(--surface-2); padding:1px 5px; border-radius:4px}
+  details{border-top:1px solid var(--line); padding-top:12px; margin-top:14px}
+  summary{cursor:pointer; font-family:var(--mono); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft)}
+  details[open] summary{margin-bottom:10px; color:var(--accent)}
+  footer{margin-top:40px; padding-top:20px; border-top:1px solid var(--line); font-size:13.5px; color:var(--ink-soft)}
+
+  .tense{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin:18px 0; box-shadow:var(--shadow)}
+  .tense .form{font-family:var(--mono); font-size:14px; background:var(--surface-2); border-radius:8px; padding:12px 14px; margin:10px 0; line-height:1.9; overflow-x:auto}
+  .tense .form b{color:var(--accent-ink)}
+  .signals{display:flex; flex-wrap:wrap; gap:6px; margin:10px 0 4px}
+  .signals span{font-family:var(--mono); font-size:12px; background:var(--accent-soft); color:var(--accent-ink); border-radius:99px; padding:4px 10px}
+  .vs{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0}
+  .vs div{background:var(--surface-2); border-radius:8px; padding:12px 14px; font-size:14.5px}
+  .wrong{color:var(--bad)}
+  .right{color:var(--ok)}
+  .irr{font-family:var(--mono); font-size:13px}
+
+  @media (max-width:620px){
+    .stage{grid-template-columns:1fr; gap:8px}
+    .clock{display:flex; gap:10px; align-items:baseline; padding-top:0}
+    .clock b{display:inline}
+    .ex,.tense{padding:16px 15px}
+    .vs{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion: reduce){*{transition:none !important; animation:none !important}}
+  @media print{header.top{position:static} .progress-bar{display:none} .btn{display:none} section.view[hidden]{display:block !important} details{display:block} details summary{display:none}}
+</style>
+
+<style>
+  .gref{display:grid;gap:10px;margin:12px 0 16px}
+  .gbox{border:1px solid var(--line,#D9DDD5);border-radius:14px;background:var(--surface-2,#EBEEE7);overflow:hidden}
+  .gbox>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    padding:9px 14px;font-family:var(--body,system-ui,sans-serif);font-size:13.5px;font-weight:700;
+    color:var(--accent,#AD6A16)}
+  .gbox>summary::-webkit-details-marker{display:none}
+  .gbox>summary::before{content:"\1F4D8"}
+  .gbox>summary::after{content:"show the rule";margin-left:auto;font-weight:500;opacity:.7;font-size:12.5px}
+  .gbox[open]>summary::after{content:"hide"}
+  .gbox>summary:hover{background:rgba(0,0,0,.03)}
+  .gbox-body{padding:2px 16px 16px;font-size:14.5px}
+  .gbox-body .g-rule{border-left:3px solid var(--accent,#AD6A16);padding:2px 0 2px 14px;margin:0 0 14px}
+  .gbox-body h4{margin:0 0 4px;font-size:14px}
+  .gbox-body .g-form{display:inline-block;font-family:var(--mono,monospace);font-size:13px;font-weight:600;
+    background:var(--accent-soft,#F7E9D3);color:var(--accent-ink,#8A5310);padding:4px 10px;border-radius:8px;
+    margin:2px 0 6px;white-space:pre-wrap}
+  .gbox-body .g-when{margin:0 0 6px;opacity:.78}
+  .gbox-body .g-ex{margin:3px 0}
+  .gbox-body .g-bad{color:#AE372D;text-decoration:line-through}
+  .gbox-body .g-good{color:#2C7A57;font-weight:600}
+  .gbox-body .g-mis{display:grid;gap:2px;margin:0 0 8px;font-size:13.5px}
+  .gbox-body .g-more{display:inline-block;margin-top:6px;font-size:13px;font-weight:600}
+  @media print{.gbox{break-inside:avoid} .gbox>summary::after{display:none}}
+  .ex-foot .btn{font-size:12.5px; font-weight:600; padding:5px 12px; border-radius:7px}
+  .ex-foot .btn.ghost{font-weight:500; color:var(--ink-soft); opacity:.85}
+  .ex-foot .btn.ghost:hover{opacity:1; border-color:var(--ink-soft)}
+</style>
+<style>
+  .levels{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin:4px 0 6px}
+  .lvl{border-radius:10px; padding:12px 14px 4px; background:var(--surface-2); border-top:4px solid var(--line)}
+  .lvl.l1{border-top-color:var(--ok)} .lvl.l2{border-top-color:var(--accent)} .lvl.l3{border-top-color:var(--bad)}
+  .lvl ul{margin:6px 0 8px; font-size:14.5px}
+  .qgrid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:4px 18px}
+  .qitem{padding-bottom:6px}
+  .qn{font-weight:700; margin:10px 0 6px; font-size:15px}
+  .qitem .choice{padding:6px 10px; font-size:14.5px; margin-bottom:5px}
+  .hint{font-family:var(--mono); font-size:12.5px; color:var(--accent-ink); margin:6px 0 10px}
+  .cards3{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px}
+  .rcard{background:var(--surface-2); border-radius:10px; padding:14px 16px}
+  .rcard p{margin:6px 0 0; font-size:14.5px}
+  /* group chat */
+  .chat{background:var(--surface-2); border-radius:14px; padding:0 14px 14px; max-width:560px; margin:6px auto 0; display:flex; flex-direction:column; gap:6px; overflow:hidden}
+  .chat-top{display:flex; gap:10px; align-items:center; margin:0 -14px 6px; padding:10px 14px; background:var(--ink); color:var(--paper)}
+  .chat-top b{display:block; font-size:15px; line-height:1.2} .chat-top small{opacity:.7; font-size:12px}
+  .chat-ava{width:34px; height:34px; border-radius:50%; display:grid; place-items:center; background:var(--accent-soft); font-size:18px}
+  .msg{max-width:82%; padding:7px 12px 8px; border-radius:14px; font-size:15px; line-height:1.45; background:var(--surface); box-shadow:var(--shadow); align-self:flex-start; border-top-left-radius:4px}
+  .msg b{display:block; font-size:11.5px; font-family:var(--mono); letter-spacing:.04em; margin-bottom:1px}
+  .msg.m{align-self:flex-end; background:var(--accent-soft); border-top-left-radius:14px; border-top-right-radius:4px}
+  .msg.m b{color:var(--accent-ink)} .msg.l b{color:#2F6FB5} .msg.k b{color:#B5376B}
+  .chat-day{align-self:center; font-family:var(--mono); font-size:11.5px; color:var(--ink-soft); background:var(--surface); border-radius:99px; padding:3px 10px; margin:8px 0 2px}
+  .gap-list li > input[type="text"]{flex:0 0 auto}
+  /* phrasebook */
+  .pb h3{font-size:16px; margin:26px 0 4px}
+  .pb td:first-child{width:38%}
+  .pb td:nth-child(2){color:var(--ink-soft)}
+  .pb .ua{display:none; color:var(--accent-ink)}
+  body.ua-on .pb .ua{display:table-cell}
+  body.ua-on .pb td:nth-child(2){display:none}
+  #ua-toggle{margin-top:4px}
+</style>
+
+<style>
+  .gref{display:grid;gap:10px;margin:12px 0 16px}
+  .gbox{border:1px solid var(--line,#D9DDD5);border-radius:14px;background:var(--surface-2,#EBEEE7);overflow:hidden}
+  .gbox>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    padding:9px 14px;font-family:var(--body,system-ui,sans-serif);font-size:13.5px;font-weight:700;
+    color:var(--accent,#AD6A16)}
+  .gbox>summary::-webkit-details-marker{display:none}
+  .gbox>summary::before{content:"\1F4D8"}
+  .gbox>summary::after{content:"show the rule";margin-left:auto;font-weight:500;opacity:.7;font-size:12.5px}
+  .gbox[open]>summary::after{content:"hide"}
+  .gbox>summary:hover{background:rgba(0,0,0,.03)}
+  .gbox-body{padding:2px 16px 16px;font-size:14.5px}
+  .gbox-body .g-rule{border-left:3px solid var(--accent,#AD6A16);padding:2px 0 2px 14px;margin:0 0 14px}
+  .gbox-body h4{margin:0 0 4px;font-size:14px}
+  .gbox-body .g-form{display:inline-block;font-family:var(--mono,monospace);font-size:13px;font-weight:600;
+    background:var(--accent-soft,#F7E9D3);color:var(--accent-ink,#8A5310);padding:4px 10px;border-radius:8px;
+    margin:2px 0 6px;white-space:pre-wrap}
+  .gbox-body .g-when{margin:0 0 6px;opacity:.78}
+  .gbox-body .g-ex{margin:3px 0}
+  .gbox-body .g-bad{color:#AE372D;text-decoration:line-through}
+  .gbox-body .g-good{color:#2C7A57;font-weight:600}
+  .gbox-body .g-mis{display:grid;gap:2px;margin:0 0 8px;font-size:13.5px}
+  .gbox-body .g-more{display:inline-block;margin-top:6px;font-size:13px;font-weight:600}
+  @media print{.gbox{break-inside:avoid} .gbox>summary::after{display:none}}
+  input[type="text"].xwide{width:100%;max-width:28em}
+  .tiles{display:flex;flex-wrap:wrap;gap:8px;padding:12px;background:var(--surface-2);border-radius:10px;margin:0 0 14px}
+  .tile{font-family:var(--mono);font-size:13px;padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:grab;user-select:none;touch-action:manipulation;transition:opacity .2s}
+  .tile:hover{border-color:var(--accent)}
+  .tile.picked{border-color:var(--accent);background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+  .tile.used{opacity:.28;text-decoration:line-through;cursor:default}
+  input.drop{width:12em;border-bottom-style:dashed !important}
+  input.drop.over{background:var(--accent-soft) !important;border-bottom-style:solid !important}
+  .dnd.picking input.drop:not([readonly]){cursor:copy;border-bottom-color:var(--accent)}
+  .ex-foot .btn{font-size:12.5px; font-weight:600; padding:5px 12px; border-radius:7px}
+  .ex-foot .btn.ghost{font-weight:500; color:var(--ink-soft); opacity:.85}
+  .ex-foot .btn.ghost:hover{opacity:1; border-color:var(--ink-soft)}
+  .gap-list .sentence{min-width:0}
+  .gap-list select{max-width:100%;min-width:0}
+  .pill.from{background:var(--surface-2);color:var(--ink-soft);margin-left:6px}
+  .ex-head .pill + .pill{margin-left:6px}
+  table.vb th{background:var(--accent-soft);color:var(--accent-ink);text-align:left;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:7px 10px}
+  table.vb td{padding:6px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.vb td:first-child{white-space:nowrap}
+  @media (max-width:620px){table.vb tr{display:grid;grid-template-columns:auto 1fr;border-bottom:1px solid var(--line)} table.vb td{border-bottom:0} table.vb td:last-child{grid-column:1/-1;padding-top:0;opacity:.85} table.vb th{display:block}}
+  input.own{margin-top:6px} input.own.ok{border-color:var(--ok);background:var(--ok-soft)} input.own.bad{border-color:var(--bad);background:var(--bad-soft)}
+  .own-mark{font-size:13px;color:var(--ink-soft)}
+  #facts{min-height:90px}
+  .wq{background:var(--surface-2);border-radius:12px;padding:16px 18px}
+  .wq-top{display:flex;justify-content:space-between;font-family:var(--mono);font-size:12.5px;color:var(--ink-soft)}
+  .wq-bar{height:6px;background:var(--line);border-radius:99px;margin:8px 0 14px;overflow:hidden}
+  .wq-bar i{display:block;height:100%;background:var(--accent);transition:width .3s}
+  .wq-q{font-size:19px;margin:0 0 14px;font-family:var(--display)}
+  .wq-gap{border-bottom:2px solid var(--accent);padding:0 4px}
+  .wq-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}
+  .wq-opt{font:inherit;font-size:15px;text-align:left;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+  .wq-opt:hover:not(:disabled){border-color:var(--accent)}
+  .wq-opt.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+  .wq-opt.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+  .wq-opt:disabled{cursor:default}
+  .wq-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;min-height:34px;flex-wrap:wrap}
+  .wq-end{text-align:center} .wq-score{font-family:var(--display);font-size:44px;font-weight:700;color:var(--accent)}
+  .wq-miss{text-align:left;display:inline-block;margin:6px 0 14px}
+  .players{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 16px}
+  .pcard{margin:0;background:var(--surface-2);border-radius:12px;overflow:hidden}
+  .pcard img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+  .pcard figcaption{padding:8px 10px;font-size:15px;display:flex;flex-direction:column;gap:2px}
+  .pcard .credit{font-size:11px;color:var(--ink-soft)} .pcard .credit a{color:inherit}
+  @media (max-width:620px){.players{grid-template-columns:repeat(3,1fr);gap:6px} .pcard figcaption{font-size:13px;padding:6px} .pcard .credit{font-size:9.5px}}
+  .mail-head{font-family:var(--mono);font-size:13px;background:var(--surface);padding:8px 12px;border-radius:8px}
+  .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;margin:6px 0 8px}
+  .pick{display:flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);cursor:pointer;font-size:15px}
+  .pick.on{border-color:var(--accent);background:var(--accent-soft);font-weight:600}
+  .pick input:disabled + *{opacity:.5}
+  .pick-count{font-family:var(--mono);font-size:13px;color:var(--ink-soft);margin:0 0 10px}
+  .review .rev-head{font-size:17px;border-bottom:1px solid var(--line);padding-bottom:8px}
+  .review .rev-head span{font-size:13.5px;color:var(--ink-soft)}
+
+  .ex.tone-sci{border-top:5px solid var(--c-sci)} .ex.tone-voc{border-top:5px solid var(--c-voc)} .ex.tone-gram{border-top:5px solid var(--c-gram)}
+  .ex.tone-story{border-top:5px solid var(--c-story)} .ex.tone-talk{border-top:5px solid var(--c-talk)} .ex.tone-extra{border-top:5px dashed var(--c-extra)}
+  .ex.tone-sci .ex-head .label{color:var(--c-sci)} .ex.tone-voc .ex-head .label{color:var(--c-voc)} .ex.tone-gram .ex-head .label{color:var(--c-gram)}
+  .ex.tone-story .ex-head .label{color:var(--c-story)} .ex.tone-talk .ex-head .label{color:var(--c-talk)}
+  .blockhead.bh-gram{background:linear-gradient(120deg,#E8590C,#F59F00)} .blockhead.bh-story{background:linear-gradient(120deg,#2F6BEB,#7C5CFF)}
+  .blockhead.bh-talk{background:linear-gradient(120deg,#D6336C,#F76707)} .blockhead.bh-extra{background:linear-gradient(120deg,#495057,#868E96)}
+  .blockhead.bh-gram h2,.blockhead.bh-story h2,.blockhead.bh-talk h2,.blockhead.bh-extra h2{color:#fff} .blockhead[class*="bh-"] .label{color:#fff;opacity:.85}
+  .ctable{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+  .cc{border-radius:14px;padding:14px 16px;color:#1d1d1f} .cc p{margin:6px 0}
+  .cc.c0{background:#D3F9D8} .cc.c1{background:#D0EBFF} .cc.c2{background:#FFE3E3}
+  .cc-h{font-weight:700;font-size:16px;display:flex;align-items:center;gap:8px}
+  .cc-n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;color:#fff;font-weight:700}
+  .c0 .cc-n{background:#2B8A3E} .c1 .cc-n{background:#1971C2} .c2 .cc-n{background:#C92A2A}
+  .cc-f{font-family:var(--mono);font-size:13px;font-weight:600;background:rgba(255,255,255,.65);border-radius:8px;padding:5px 8px}
+  .cc-w{font-size:14px} .cc-e{font-style:italic;font-size:14.5px}
+  @media (max-width:760px){ .ctable{grid-template-columns:1fr} }
+  .sm-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px} .sm-o{text-align:center;font-weight:700;font-size:16px}
+  .story{background:linear-gradient(180deg,#EDF2FF,#F8F0FC);border-radius:14px;padding:16px;color:#1d1d1f}
+  .st-img{height:220px;border-radius:12px;background-size:cover;background-position:center;margin-bottom:12px}
+  .st-text{font-size:17px;line-height:1.6;margin:0 0 12px}
+  .st-gate{background:#fff;border-radius:12px;padding:12px 14px;border:1px dashed #2F6BEB}
+  .st-q{margin:0 0 8px;font-weight:600} .st-opts{display:flex;gap:8px;flex-wrap:wrap} .st-opts .wq-opt{flex:0 1 auto;color:#1d1d1f;background:#fff}
+  .st-hint{margin:8px 0 0;font-size:14px;color:#495057;min-height:1em}
+  .st-choices{display:flex;flex-direction:column;gap:8px;margin-top:12px} .st-choices .btn{text-align:left;background:#2F6BEB;color:#fff;border-color:#2F6BEB}
+  .st-end{text-align:center;padding:10px} .st-end p{font-size:17px;line-height:1.6}
+  .st-badge{display:inline-block;background:#FFD43B;color:#1d1d1f;font-weight:700;border-radius:99px;padding:5px 14px}
+  .story-found{font-family:var(--mono);font-size:13px;color:var(--ink-soft);margin:10px 0 0}
+  .wheel{background:linear-gradient(135deg,#D6336C,#F76707);border-radius:16px;padding:18px;color:#fff}
+  .wheel-q{font-family:var(--display);font-size:22px;min-height:64px;display:flex;align-items:center} .wheel-q.rolling{opacity:.6}
+  .wheel-ctrl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:12px}
+  .wheel-ctrl .btn{background:#fff;color:#C2255C;border-color:#fff;font-weight:700}
+  .wheel-t{font-family:var(--mono);font-size:22px;font-weight:700;min-width:2.2em} .wheel-t.low{color:#FFE066}
+  .wheel-score{margin-left:auto;font-size:14px} .wheel-score .pt{font:inherit;font-weight:700;background:rgba(255,255,255,.25);color:#fff;border:0;border-radius:8px;padding:3px 10px;cursor:pointer}
+</style>
+<style>
+  :root{ --c-quiz:#0E9F8E; --c-voc:#7C5CFF; --c-be:#1C7ED6; --c-ps:#E8590C; --c-neg:#E03131; --c-q:#7048E8; --c-mix:#D9480F; --c-sort:#2F9E44; --c-read:#1971C2; --c-talk:#D6336C; --c-extra:#8A8F98; }
+  .ex[class*="tone-"]{border-top:5px solid var(--tc,#ccc)} .ex[class*="tone-"] .ex-head .label{color:var(--tc)}
+  .tone-quiz{--tc:var(--c-quiz)} .tone-voc{--tc:var(--c-voc)} .tone-be{--tc:var(--c-be)} .tone-ps{--tc:var(--c-ps)} .tone-neg{--tc:var(--c-neg)} .tone-q{--tc:var(--c-q)}
+  .tone-mix{--tc:var(--c-mix)} .tone-sort{--tc:var(--c-sort)} .tone-read{--tc:var(--c-read)} .tone-talk{--tc:var(--c-talk)} .ex.tone-extra{border-top:5px dashed var(--c-extra)}
+  .hero2{display:grid;grid-template-columns:210px 1fr;padding:0;overflow:hidden;background:linear-gradient(135deg,#1864ab,#7048e8 55%,#e8590c);color:#fff;border:0}
+  .hero2 .hero-img{background-size:cover;background-position:center;min-height:190px}
+  .hero2 .hero-text{padding:20px 22px} .hero2 h2{color:#fff} .hero2 .lead{color:rgba(255,255,255,.93)} .hero2 .lead b{color:#FFE066}
+  @media (max-width:620px){ .hero2{grid-template-columns:1fr} .hero2 .hero-img{min-height:150px} }
+  .blockhead[class*="bh-"]{border-radius:14px;padding:14px 18px;margin:28px 0 14px} .blockhead[class*="bh-"] h2{color:#fff} .blockhead[class*="bh-"] .label{color:#fff;opacity:.85}
+  .blockhead.bh-be{background:linear-gradient(120deg,#1C7ED6,#22B8CF)} .blockhead.bh-ps{background:linear-gradient(120deg,#E8590C,#F59F00)}
+  .blockhead.bh-read{background:linear-gradient(120deg,#1971C2,#D6336C)} .blockhead.bh-extra{background:linear-gradient(120deg,#495057,#868E96)}
+  .rulecard{background:var(--surface-2);border-radius:12px;padding:12px 14px;margin:6px 0 16px;border-left:4px solid var(--tc,#888)}
+  .rc-h{font-weight:700;font-size:14px;margin:0 0 8px;color:var(--tc)}
+  .rr{display:grid;grid-template-columns:28px minmax(0,1.2fr) minmax(0,1fr);gap:10px;align-items:baseline;padding:5px 0;border-top:1px dashed var(--line)} .rr:first-of-type{border-top:0}
+  .rs{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;background:#2B8A3E}
+  .r-neg .rs{background:#E03131} .r-q .rs{background:#7048E8}
+  .rf{font-family:var(--mono);font-size:13.5px} .re{font-style:italic;font-size:14px;opacity:.85} .rc-note{margin:8px 0 0;font-size:14px}
+  @media (max-width:620px){ .rr{grid-template-columns:28px 1fr} .re{grid-column:2} }
+  .cue3{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#2B8A3E;color:#fff;font-weight:700;font-size:13px;margin-right:6px}
+  .cue3.n{background:#E03131} .cue3.qq{background:#7048E8}
+  .gap-list.cols{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px} .gap-list.cols input{width:7.5em}
+  .g-uk{opacity:.7;font-size:13px}
+  .buckets{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0 12px} @media (max-width:620px){ .buckets{grid-template-columns:1fr} }
+  .bucket{border:2px dashed var(--line);border-radius:12px;min-height:110px;padding:8px;cursor:copy} .bucket.over{background:rgba(47,158,68,.08);border-color:var(--c-sort)}
+  .bucket-h{font-family:var(--mono);font-weight:700;font-size:15px;margin:0 0 8px} .bucket:nth-child(1) .bucket-h{color:#2B8A3E} .bucket:nth-child(2) .bucket-h{color:#1971C2} .bucket:nth-child(3) .bucket-h{color:#C92A2A}
+  .bucket-in{display:flex;flex-wrap:wrap;gap:6px}
+  .stile.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)} .stile.bad{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+  .pb-ex{font-size:13px;opacity:.75}
+</style>
+</head>
+<body>
+<style>
+.ew-back{position:sticky;top:0;z-index:99;display:flex;gap:12px;align-items:center;flex-wrap:wrap;
+  padding:10px 20px;background:linear-gradient(135deg,#6C4CF1,#FF4D8D);color:#fff;
+  font-family:"Inter",system-ui,sans-serif;font-size:14px;font-weight:600}
+.ew-back a{color:#fff;text-decoration:none;background:rgba(255,255,255,.2);padding:6px 13px;border-radius:999px}
+.ew-back a:hover{background:rgba(255,255,255,.34)}
+@media print{.ew-back{display:none}}
+</style>
+<div class="ew-back">
+  <a href="../index.html">&larr; English Workspace</a>
+  <span>Lesson 2 &middot; My Day</span>
+  <a href="../vocabulary.html" style="margin-left:auto">Vocabulary</a>
+  <a href="../grammar.html">Grammar</a>
+  <a href="../speaking.html">Speaking</a>
+  <a href="../homework.html">Homework</a>
+</div>
+
+<header class="top">
+  <div class="top-inner">
+    <p class="eyebrow">Lesson 2 · Student worksheet</p>
+    <h1>My Day</h1>
+    <p class="meta"><span>A1+ → A2</span><span>60 min</span><span>16 tasks</span><span>am · is · are · Present Simple</span></p>
+    <div class="tabs" role="tablist">
+      <button class="tab" id="tab-s" role="tab" aria-selected="true" aria-controls="view-s">Worksheet</button>
+      <button class="tab" id="tab-p" role="tab" aria-selected="false" aria-controls="view-p">Phrasebook</button>
+      <button class="tab" id="tab-g" role="tab" aria-selected="false" aria-controls="view-g">Grammar</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+<section aria-labelledby="tab-s" class="view" id="view-s" role="tabpanel">
+<div class="progress-bar">
+<span class="label">Progress</span>
+<span class="track"><span class="fill" id="fill"></span></span>
+<span class="score" id="score">0 / 0</span>
+</div>
+<div class="intro hero2">
+<div class="hero-img" style="background-image:url(https://images.pexels.com/photos/11956648/pexels-photo-11956648.jpeg?auto=compress&cs=tinysrgb&w=800)"></div>
+<div class="hero-text">
+<h2>Lesson 2 — My Day</h2>
+<p class="lead">How do you talk about your normal day in English? Today we start from the very beginning: <b>am · is · are</b>, then the <b>Present Simple</b> — positive, negative and questions, and the famous <b>-s</b> for he / she / it. Every exercise has a short rule above it. Plus 12 phrases for talking about your day.</p>
+</div>
+</div>
+<div class="ex tone-quiz" data-ex="0" id="ex-0">
+<div class="ex-head"><span class="label">Warm-up A · Phrases from Lesson 1</span></div>
+<h2>Do you remember?</h2>
+<p class="task">Ten phrases from our group chat in Lesson 1. Choose the right one — then say a sentence with it.</p>
+
+<div id="wq" class="wq" data-quiz="wq-data" data-area="Lesson 2 · phrases from lesson 1" aria-live="polite"></div>
+<script type="application/json" id="wq-data">[{"q": "Which phrase means: «it's not important; don't worry»?", "opts": ["Never mind.", "What's up?", "No worries!"], "a": "Never mind.", "why": "Never mind. — Нічого страшного. Не зважай.. — I lost your pen! — Never mind."}, {"q": "Which phrase means: «very, very hungry (informal)»?", "opts": ["starving", "Hang on!", "broke"], "a": "starving", "why": "starving — дуже голодний, помираю з голоду. What's for dinner? I'm starving!"}, {"q": "Which phrase means: «to relax and do nothing special»?", "opts": ["chill / be chilling", "Never mind.", "What's up?"], "a": "chill / be chilling", "why": "chill / be chilling — відпочивати, нічого не робити. I'm just chilling at home tonight."}, {"q": "Which phrase means: «is OK for me; is a good time for me»?", "opts": ["works for me", "Count me in!", "Hang on!"], "a": "works for me", "why": "works for me — мені підходить. Seven o'clock works for me."}, {"q": "Which phrase means: «you can decide; I don't mind»?", "opts": ["It's up to you.", "Sounds good!", "broke"], "a": "It's up to you.", "why": "It's up to you. — Як хочеш. Вирішуй сам(а).. Pizza or sushi? It's up to you."}, {"q": "Which phrase means: «that's a good idea; I agree»?", "opts": ["Sounds good!", "I'm in!", "No worries!"], "a": "Sounds good!", "why": "Sounds good! — Звучить добре! Підходить!. — Let's meet at 7. — Sounds good!"}, {"q": "Which phrase means: «to quickly get or buy something to eat or drink»?", "opts": ["grab (a pizza / a coffee)", "Hang on!", "No worries!"], "a": "grab (a pizza / a coffee)", "why": "grab (a pizza / a coffee) — швиденько перехопити, взяти. Let's grab a coffee before work."}, {"q": "Which phrase means: «an informal way to say hello and ask how someone is»?", "opts": ["What's up?", "I'm in!", "Fancy (doing sth)?"], "a": "What's up?", "why": "What's up? — Як справи? Що нового?. Hey Leo! What's up?"}, {"q": "Which phrase means: «it's OK, don't worry about it»?", "opts": ["No worries!", "starving", "Count me in!"], "a": "No worries!", "why": "No worries! — Без проблем! Не переймайся!. — Sorry, I forgot! — No worries!"}, {"q": "Which phrase means: «a polite, informal way to say no to an invitation»?", "opts": ["I'll pass.", "Never mind.", "grab (a pizza / a coffee)"], "a": "I'll pass.", "why": "I'll pass. — Я, мабуть, пас. / Без мене.. Karaoke? Thanks, but I think I'll pass."}]</script>
+</div>
+<div class="ex tone-talk" data-ex="1" id="ex-1">
+<div class="ex-head"><span class="label">Warm-up B · Speaking</span></div>
+<h2>About you — in 2 minutes</h2>
+<p class="task">Answer in full sentences. Notice: <b>are you / is it</b> (to be) and <b>do you / does it</b> (normal verbs). Today we learn the difference.</p>
+
+<div class="levels"><div class="lvl l1"><span class="label">Questions</span><ul><li>Are you tired today? Is it cold in your flat?</li><li>Where are you from? Where do you live now?</li><li>Do you work or study? What do you do?</li><li>What time do you usually get up?</li><li>Do you like mornings or evenings?</li></ul></div></div>
+</div>
+<div class="blockhead bh-be"><span class="label">Part 1 · am · is · are</span><h2>The verb to be</h2></div>
+<div class="ex tone-be" data-ex="2" id="ex-2">
+<div class="ex-head"><span class="label">Exercise 1 · Grammar</span><span class="pill">Today&#x27;s grammar</span></div>
+<h2>am, is or are? (+)</h2>
+<p class="task">Choose the right form. Short forms (<i>I'm, she's, we're</i>) are fine too.</p>
+
+<div class="rulecard"><div class="rc-h">📘 to be — positive</div><div class="rr r-pos"><span class="rs">+</span><span class="rf">I <b>am</b> (I'm)</span><span class="re">I'm a manager.</span></div><div class="rr r-pos"><span class="rs">+</span><span class="rf">he / she / it <b>is</b> ('s)</span><span class="re">She's from Lviv. It's cold.</span></div><div class="rr r-pos"><span class="rs">+</span><span class="rf">you / we / they <b>are</b> ('re)</span><span class="re">We're friends.</span></div><p class="rc-note">In Ukrainian we say «Я менеджер» — in English the verb is <b>always</b> there: <i>I <b>am</b> a manager.</i></p></div><ul class="gap-list">
+<li><span class="sentence">I <input autocomplete="off" class="wide" data-answer="am|&#x27;m" id="b1" type="text"/> a bit tired today.</span></li>
+<li><span class="sentence">My sister <input autocomplete="off" class="wide" data-answer="is|&#x27;s" id="b2" type="text"/> 25 years old.</span></li>
+<li><span class="sentence">We <input autocomplete="off" class="wide" data-answer="are|&#x27;re" id="b3" type="text"/> in the same English group.</span></li>
+<li><span class="sentence">The coffee here <input autocomplete="off" class="wide" data-answer="is|&#x27;s" id="b4" type="text"/> really good.</span></li>
+<li><span class="sentence">My parents <input autocomplete="off" class="wide" data-answer="are|&#x27;re" id="b5" type="text"/> on holiday.</span></li>
+<li><span class="sentence">You <input autocomplete="off" class="wide" data-answer="are|&#x27;re" id="b6" type="text"/> late again!</span></li>
+<li><span class="sentence">It <input autocomplete="off" class="wide" data-answer="is|&#x27;s" id="b7" type="text"/> Friday — finally!</span></li>
+<li><span class="sentence">Kyiv <input autocomplete="off" class="wide" data-answer="is|&#x27;s" id="b8" type="text"/> a big city.</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="2">Check</button>
+<button class="btn ghost" data-reveal="2">Show answers</button>
+<button class="btn ghost" data-hide="2" hidden>Hide answers</button>
+<span class="verdict" data-verdict="2"></span>
+</div>
+</div>
+<div class="ex tone-be" data-ex="3" id="ex-3">
+<div class="ex-head"><span class="label">Exercise 2 · Grammar</span></div>
+<h2>Not … and questions (− ?)</h2>
+<p class="task">Write one or two words: <i>'m not, isn't, aren't, Am, Is, Are</i>.</p>
+
+<div class="rulecard"><div class="rc-h">📘 to be — negative and questions</div><div class="rr r-neg"><span class="rs">−</span><span class="rf">I<b>'m not</b> · he <b>isn't</b> · they <b>aren't</b></span><span class="re">She isn't at work today.</span></div><div class="rr r-q"><span class="rs">?</span><span class="rf"><b>Am</b> I…? · <b>Is</b> she…? · <b>Are</b> you…?</span><span class="re">Are you hungry?</span></div><div class="rr r-q"><span class="rs">?</span><span class="rf">Short answers</span><span class="re">Yes, I am. / No, she isn't.</span></div><p class="rc-note">No <b>do</b> with to be: <i>Are you tired?</i> — not <s>Do you tired?</s></p></div><ul class="gap-list">
+<li><span class="sentence">I <input autocomplete="off" class="wide" data-answer="&#x27;m not|am not" id="n1" type="text"/> a morning person. <span class="cue">(not)</span></span></li>
+<li><span class="sentence">My boss <input autocomplete="off" class="wide" data-answer="isn&#x27;t|is not" id="n2" type="text"/> in the office today. <span class="cue">(not)</span></span></li>
+<li><span class="sentence">They <input autocomplete="off" class="wide" data-answer="aren&#x27;t|are not" id="n3" type="text"/> married. <span class="cue">(not)</span></span></li>
+<li><span class="sentence"> <input autocomplete="off" class="wide" data-answer="Are" id="n4" type="text"/> you from Kyiv?</span></li>
+<li><span class="sentence"> <input autocomplete="off" class="wide" data-answer="Is" id="n5" type="text"/> the café open now?</span></li>
+<li><span class="sentence">Where <input autocomplete="off" class="wide" data-answer="are" id="n6" type="text"/> you right now?</span></li>
+<li><span class="sentence">Is she your colleague? — No, she <input autocomplete="off" class="wide" data-answer="isn&#x27;t|is not" id="n7" type="text"/> .</span></li>
+<li><span class="sentence">Are you busy? — Yes, I <input autocomplete="off" class="wide" data-answer="am" id="n8" type="text"/> .</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="3">Check</button>
+<button class="btn ghost" data-reveal="3">Show answers</button>
+<button class="btn ghost" data-hide="3" hidden>Hide answers</button>
+<span class="verdict" data-verdict="3"></span>
+</div>
+</div>
+<div class="blockhead bh-ps"><span class="label">Part 2 · Present Simple</span><h2>What you do every day</h2></div>
+<div class="ex tone-voc" data-ex="4" id="ex-4">
+<div class="ex-head"><span class="label">Exercise 3 · Vocabulary</span></div>
+<h2>My day: 12 phrases</h2>
+<p class="task">Drag a phrase onto each meaning — or tap a phrase, then tap the box, or just type.</p>
+
+<div class="dnd">
+<div class="tiles" aria-label="Word bank"><span class="tile" draggable="true" role="button" tabindex="0" data-w="wake up">wake up</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="get up">get up</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="have breakfast">have breakfast</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="get ready">get ready</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="commute">commute</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="start work">start work</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="have a break">have a break</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="finish work">finish work</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="do the shopping">do the shopping</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="cook dinner">cook dinner</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="chill out">chill out</span><span class="tile" draggable="true" role="button" tabindex="0" data-w="scroll through my phone">scroll through my phone</span></div>
+<ul class="gap-list">
+<li><span class="sentence">to stop sleeping → <input autocomplete="off" class="drop" data-answer="wake up" id="v1" type="text"/></span></li>
+<li><span class="sentence">to get out of bed → <input autocomplete="off" class="drop" data-answer="get up" id="v2" type="text"/></span></li>
+<li><span class="sentence">to eat the first meal of the day → <input autocomplete="off" class="drop" data-answer="have breakfast" id="v3" type="text"/></span></li>
+<li><span class="sentence">to wash, get dressed and prepare to go out → <input autocomplete="off" class="drop" data-answer="get ready" id="v4" type="text"/></span></li>
+<li><span class="sentence">to travel to work or university and back → <input autocomplete="off" class="drop" data-answer="commute" id="v5" type="text"/></span></li>
+<li><span class="sentence">to begin your working day → <input autocomplete="off" class="drop" data-answer="start work" id="v6" type="text"/></span></li>
+<li><span class="sentence">to stop working for a short time → <input autocomplete="off" class="drop" data-answer="have a break" id="v7" type="text"/></span></li>
+<li><span class="sentence">to stop working at the end of the day → <input autocomplete="off" class="drop" data-answer="finish work" id="v8" type="text"/></span></li>
+<li><span class="sentence">to buy food and things for home → <input autocomplete="off" class="drop" data-answer="do the shopping" id="v9" type="text"/></span></li>
+<li><span class="sentence">to make the evening meal → <input autocomplete="off" class="drop" data-answer="cook dinner" id="v10" type="text"/></span></li>
+<li><span class="sentence">to relax and do nothing special → <input autocomplete="off" class="drop" data-answer="chill out" id="v11" type="text"/></span></li>
+<li><span class="sentence">to look at social media, news etc. on your phone → <input autocomplete="off" class="drop" data-answer="scroll through my phone" id="v12" type="text"/></span></li>
+</ul>
+</div>
+<div class="ex-foot">
+<button class="btn" data-check="4">Check</button>
+<button class="btn ghost" data-reveal="4">Show answers</button>
+<button class="btn ghost" data-hide="4" hidden>Hide answers</button>
+<span class="verdict" data-verdict="4"></span>
+</div>
+</div>
+<div class="ex tone-ps" data-ex="5" id="ex-5">
+<div class="ex-head"><span class="label">Exercise 4 · Grammar</span></div>
+<h2>I, you, we, they (+)</h2>
+<p class="task">Put the verb in the Present Simple. With <b>I / you / we / they</b> the verb doesn't change.</p>
+
+<div class="rulecard"><div class="rc-h">📘 Present Simple — positive (1)</div><div class="rr r-pos"><span class="rs">+</span><span class="rf">I / you / we / they + <b>verb</b></span><span class="re">I <b>work</b> from home. We <b>have</b> dinner at 7.</span></div><p class="rc-note">Present Simple = things you do <b>regularly</b>: every day, usually, on Mondays, at the weekend.</p></div><ul class="gap-list">
+<li><span class="sentence">I usually <input autocomplete="off" class="wide" data-answer="wake up" id="p1" type="text"/> at seven. <span class="cue">(wake up)</span></span></li>
+<li><span class="sentence">We <input autocomplete="off" class="wide" data-answer="have" id="p2" type="text"/> breakfast at home. <span class="cue">(have)</span></span></li>
+<li><span class="sentence">My parents <input autocomplete="off" class="wide" data-answer="live" id="p3" type="text"/> in Zhytomyr. <span class="cue">(live)</span></span></li>
+<li><span class="sentence">You <input autocomplete="off" class="wide" data-answer="speak" id="p4" type="text"/> English very well! <span class="cue">(speak)</span></span></li>
+<li><span class="sentence">They <input autocomplete="off" class="wide" data-answer="commute" id="p5" type="text"/> by metro every day. <span class="cue">(commute)</span></span></li>
+<li><span class="sentence">I <input autocomplete="off" class="wide" data-answer="chill out" id="p6" type="text"/> on Friday evenings. <span class="cue">(chill out)</span></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="5">Check</button>
+<button class="btn ghost" data-reveal="5">Show answers</button>
+<button class="btn ghost" data-hide="5" hidden>Hide answers</button>
+<span class="verdict" data-verdict="5"></span>
+</div>
+</div>
+<div class="ex tone-ps" data-ex="6" id="ex-6">
+<div class="ex-head"><span class="label">Exercise 5 · Grammar</span><span class="pill">Today&#x27;s grammar</span></div>
+<h2>he, she, it: -s, -es or -ies?</h2>
+<p class="task">Write the form for <b>he / she / it</b>.</p>
+
+<div class="rulecard"><div class="rc-h">📘 Present Simple — positive (2): he / she / it</div><div class="rr r-pos"><span class="rs">+</span><span class="rf">most verbs → <b>-s</b></span><span class="re">work → works · play → plays</span></div><div class="rr r-pos"><span class="rs">+</span><span class="rf">-s, -sh, -ch, -x, -o → <b>-es</b></span><span class="re">watch → watches · go → goes · do → does</span></div><div class="rr r-pos"><span class="rs">+</span><span class="rf">consonant + y → <b>-ies</b></span><span class="re">study → studies · (but play → plays)</span></div><div class="rr r-pos"><span class="rs">+</span><span class="rf">have → <b>has</b></span><span class="re">She has a cat.</span></div></div><ul class="gap-list cols">
+<li><span class="sentence">work → she <input autocomplete="off" class="wide" data-answer="works" id="s1" type="text"/></span></li>
+<li><span class="sentence">watch → she <input autocomplete="off" class="wide" data-answer="watches" id="s2" type="text"/></span></li>
+<li><span class="sentence">study → she <input autocomplete="off" class="wide" data-answer="studies" id="s3" type="text"/></span></li>
+<li><span class="sentence">go → she <input autocomplete="off" class="wide" data-answer="goes" id="s4" type="text"/></span></li>
+<li><span class="sentence">play → she <input autocomplete="off" class="wide" data-answer="plays" id="s5" type="text"/></span></li>
+<li><span class="sentence">have → she <input autocomplete="off" class="wide" data-answer="has" id="s6" type="text"/></span></li>
+<li><span class="sentence">wash → she <input autocomplete="off" class="wide" data-answer="washes" id="s7" type="text"/></span></li>
+<li><span class="sentence">do → she <input autocomplete="off" class="wide" data-answer="does" id="s8" type="text"/></span></li>
+<li><span class="sentence">try → she <input autocomplete="off" class="wide" data-answer="tries" id="s9" type="text"/></span></li>
+<li><span class="sentence">finish → she <input autocomplete="off" class="wide" data-answer="finishes" id="s10" type="text"/></span></li>
+<li><span class="sentence">relax → she <input autocomplete="off" class="wide" data-answer="relaxes" id="s11" type="text"/></span></li>
+<li><span class="sentence">buy → she <input autocomplete="off" class="wide" data-answer="buys" id="s12" type="text"/></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="6">Check</button>
+<button class="btn ghost" data-reveal="6">Show answers</button>
+<button class="btn ghost" data-hide="6" hidden>Hide answers</button>
+<span class="verdict" data-verdict="6"></span>
+</div>
+</div>
+<div class="ex tone-sort" data-ex="7" id="ex-7">
+<div class="ex-head"><span class="label">Exercise 6 · Sorting game</span></div>
+<h2>Three baskets: -s, -es, -ies</h2>
+<p class="task">Tap a verb, then tap a basket (or drag it). Say the verb out loud — can you hear the extra sound in <i>watch-es</i>?</p>
+
+<div class="sort" id="sort">
+<div class="tiles sort-pool"><span class="tile stile" role="button" tabindex="0" data-w="studies" data-b="-ies">studies</span><span class="tile stile" role="button" tabindex="0" data-w="tries" data-b="-ies">tries</span><span class="tile stile" role="button" tabindex="0" data-w="buys" data-b="-s">buys</span><span class="tile stile" role="button" tabindex="0" data-w="likes" data-b="-s">likes</span><span class="tile stile" role="button" tabindex="0" data-w="carries" data-b="-ies">carries</span><span class="tile stile" role="button" tabindex="0" data-w="sleeps" data-b="-s">sleeps</span><span class="tile stile" role="button" tabindex="0" data-w="finishes" data-b="-es">finishes</span><span class="tile stile" role="button" tabindex="0" data-w="goes" data-b="-es">goes</span><span class="tile stile" role="button" tabindex="0" data-w="drinks" data-b="-s">drinks</span><span class="tile stile" role="button" tabindex="0" data-w="flies" data-b="-ies">flies</span><span class="tile stile" role="button" tabindex="0" data-w="plays" data-b="-s">plays</span><span class="tile stile" role="button" tabindex="0" data-w="watches" data-b="-es">watches</span><span class="tile stile" role="button" tabindex="0" data-w="does" data-b="-es">does</span><span class="tile stile" role="button" tabindex="0" data-w="washes" data-b="-es">washes</span><span class="tile stile" role="button" tabindex="0" data-w="works" data-b="-s">works</span><span class="tile stile" role="button" tabindex="0" data-w="relaxes" data-b="-es">relaxes</span><span class="tile stile" role="button" tabindex="0" data-w="reads" data-b="-s">reads</span></div>
+<div class="buckets"><div class="bucket" data-b="-s"><div class="bucket-h">-s</div><div class="bucket-in"></div></div><div class="bucket" data-b="-es"><div class="bucket-h">-es</div><div class="bucket-in"></div></div><div class="bucket" data-b="-ies"><div class="bucket-h">-ies</div><div class="bucket-in"></div></div></div>
+<div class="ex-foot"><button type="button" class="btn sort-check">Check</button><button type="button" class="btn ghost sort-reset">Start again</button><span class="verdict sort-v"></span></div>
+</div>
+</div>
+<div class="ex tone-ps" data-ex="8" id="ex-8">
+<div class="ex-head"><span class="label">Exercise 7 · Grammar</span></div>
+<h2>Anna&#x27;s day (+)</h2>
+<p class="task">Anna is 26 and works in Kyiv. Put the verbs in the correct form — think: <b>she → -s</b>.</p>
+
+<div class="rulecard"><div class="rc-h">📘 Present Simple — he / she / it</div><div class="rr r-pos"><span class="rs">+</span><span class="rf">she / he / it + <b>verb-s</b></span><span class="re">Anna <b>gets</b> up at 7. She <b>goes</b> to work by bus.</span></div></div><ul class="gap-list">
+<li><span class="sentence">Anna <input autocomplete="off" class="wide" data-answer="gets up" id="a1" type="text"/> at seven. <span class="cue">(get up)</span></span></li>
+<li><span class="sentence">She <input autocomplete="off" class="wide" data-answer="has" id="a2" type="text"/> a quick breakfast — just coffee and a sandwich. <span class="cue">(have)</span></span></li>
+<li><span class="sentence">She <input autocomplete="off" class="wide" data-answer="commutes" id="a3" type="text"/> to work by metro. <span class="cue">(commute)</span></span></li>
+<li><span class="sentence">She <input autocomplete="off" class="wide" data-answer="starts" id="a4" type="text"/> work at nine. <span class="cue">(start)</span></span></li>
+<li><span class="sentence">Her boss <input autocomplete="off" class="wide" data-answer="is|&#x27;s" id="a5" type="text"/> really nice. <span class="cue">(be)</span></span></li>
+<li><span class="sentence">She <input autocomplete="off" class="wide" data-answer="finishes" id="a6" type="text"/> work at six. <span class="cue">(finish)</span></span></li>
+<li><span class="sentence">Her boyfriend <input autocomplete="off" class="wide" data-answer="cooks" id="a7" type="text"/> dinner. <span class="cue">(cook)</span></span></li>
+<li><span class="sentence">In the evening Anna <input autocomplete="off" class="wide" data-answer="watches" id="a8" type="text"/> series and <span class="cue">(watch)</span></span></li>
+<li><span class="sentence">then she <input autocomplete="off" class="wide" data-answer="goes" id="a9" type="text"/> to bed at midnight. <span class="cue">(go)</span></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="8">Check</button>
+<button class="btn ghost" data-reveal="8">Show answers</button>
+<button class="btn ghost" data-hide="8" hidden>Hide answers</button>
+<span class="verdict" data-verdict="8"></span>
+</div>
+</div>
+<div class="ex tone-neg" data-ex="9" id="ex-9">
+<div class="ex-head"><span class="label">Exercise 8 · Grammar</span></div>
+<h2>don&#x27;t or doesn&#x27;t? (−)</h2>
+<p class="task">Make the sentences negative.</p>
+
+<div class="rulecard"><div class="rc-h">📘 Present Simple — negative</div><div class="rr r-neg"><span class="rs">−</span><span class="rf">I / you / we / they + <b>don't</b> + verb</span><span class="re">I <b>don't</b> drink coffee.</span></div><div class="rr r-neg"><span class="rs">−</span><span class="rf">he / she / it + <b>doesn't</b> + verb</span><span class="re">She <b>doesn't</b> cook. (not <s>doesn't cooks</s>)</span></div><p class="rc-note">The -s «moves» into <b>doesn't</b> — the verb loses it.</p></div><ul class="gap-list">
+<li><span class="sentence">I <input autocomplete="off" class="wide" data-answer="don&#x27;t like|do not like" id="d1" type="text"/> Mondays. <span class="cue">(not / like)</span></span></li>
+<li><span class="sentence">Anna <input autocomplete="off" class="wide" data-answer="doesn&#x27;t cook|does not cook" id="d2" type="text"/> — her boyfriend does. <span class="cue">(not / cook)</span></span></li>
+<li><span class="sentence">We <input autocomplete="off" class="wide" data-answer="don&#x27;t work|do not work" id="d3" type="text"/> on Sundays. <span class="cue">(not / work)</span></span></li>
+<li><span class="sentence">My brother <input autocomplete="off" class="wide" data-answer="doesn&#x27;t drink|does not drink" id="d4" type="text"/> coffee. <span class="cue">(not / drink)</span></span></li>
+<li><span class="sentence">They <input autocomplete="off" class="wide" data-answer="don&#x27;t live|do not live" id="d5" type="text"/> in Kyiv. <span class="cue">(not / live)</span></span></li>
+<li><span class="sentence">The shop <input autocomplete="off" class="wide" data-answer="doesn&#x27;t open|does not open" id="d6" type="text"/> on Sundays. <span class="cue">(not / open)</span></span></li>
+<li><span class="sentence">You <input autocomplete="off" class="wide" data-answer="don&#x27;t need|do not need" id="d7" type="text"/> a car here. <span class="cue">(not / need)</span></span></li>
+<li><span class="sentence">She <input autocomplete="off" class="wide" data-answer="doesn&#x27;t watch|does not watch" id="d8" type="text"/> TV. <span class="cue">(not / watch)</span></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="9">Check</button>
+<button class="btn ghost" data-reveal="9">Show answers</button>
+<button class="btn ghost" data-hide="9" hidden>Hide answers</button>
+<span class="verdict" data-verdict="9"></span>
+</div>
+</div>
+<div class="ex tone-q" data-ex="10" id="ex-10">
+<div class="ex-head"><span class="label">Exercise 9 · Grammar</span></div>
+<h2>Do or Does? (?)</h2>
+<p class="task">Write <b>Do / Does</b> or the short answer.</p>
+
+<div class="rulecard"><div class="rc-h">📘 Present Simple — questions</div><div class="rr r-q"><span class="rs">?</span><span class="rf"><b>Do</b> + I / you / we / they + verb?</span><span class="re"><b>Do</b> you work on Saturdays?</span></div><div class="rr r-q"><span class="rs">?</span><span class="rf"><b>Does</b> + he / she / it + verb?</span><span class="re"><b>Does</b> Anna like her job? (not <s>likes</s>)</span></div><div class="rr r-q"><span class="rs">?</span><span class="rf">with a question word</span><span class="re">Where <b>do</b> you live? What time <b>does</b> she get up?</span></div><div class="rr r-q"><span class="rs">?</span><span class="rf">Short answers</span><span class="re">Yes, I <b>do</b>. / No, she <b>doesn't</b>.</span></div></div><ul class="gap-list">
+<li><span class="sentence"> <input autocomplete="off" class="wide" data-answer="Do" id="q1" type="text"/> you live in Kyiv?</span></li>
+<li><span class="sentence"> <input autocomplete="off" class="wide" data-answer="Does" id="q2" type="text"/> Anna work in an office?</span></li>
+<li><span class="sentence"> <input autocomplete="off" class="wide" data-answer="Do" id="q3" type="text"/> your parents speak English?</span></li>
+<li><span class="sentence">What time <input autocomplete="off" class="wide" data-answer="does" id="q4" type="text"/> your boss start work?</span></li>
+<li><span class="sentence">Where <input autocomplete="off" class="wide" data-answer="do" id="q5" type="text"/> you usually have lunch?</span></li>
+<li><span class="sentence"> <input autocomplete="off" class="wide" data-answer="Does" id="q6" type="text"/> the café open at eight?</span></li>
+<li><span class="sentence">Do you like coffee? — Yes, I <input autocomplete="off" class="wide" data-answer="do" id="q7" type="text"/> .</span></li>
+<li><span class="sentence">Does she cook? — No, she <input autocomplete="off" class="wide" data-answer="doesn&#x27;t|does not" id="q8" type="text"/> .</span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="10">Check</button>
+<button class="btn ghost" data-reveal="10">Show answers</button>
+<button class="btn ghost" data-hide="10" hidden>Hide answers</button>
+<span class="verdict" data-verdict="10"></span>
+</div>
+</div>
+<div class="ex tone-mix" data-ex="11" id="ex-11">
+<div class="ex-head"><span class="label">Exercise 10 · Grammar</span></div>
+<h2>One sentence — three ways</h2>
+<p class="task">Make the sentence <b>negative (−)</b> and then a <b>question (?)</b>. Write without the full stop / question mark.</p>
+
+<div class="threeways"><div class="rulecard"><div class="rc-h">📘 + → − → ?</div><div class="rr r-pos"><span class="rs">+</span><span class="rf">She works on Fridays.</span><span class="re"></span></div><div class="rr r-neg"><span class="rs">−</span><span class="rf">She <b>doesn't work</b> on Fridays.</span><span class="re"></span></div><div class="rr r-q"><span class="rs">?</span><span class="rf"><b>Does</b> she <b>work</b> on Fridays?</span><span class="re"></span></div></div></div><ul class="gap-list">
+<li><span class="sentence"><span class="cue3">+</span> I like my job.<br/><span class="cue3 n">−</span> <input autocomplete="off" class="xwide" data-answer="I don&#x27;t like my job|I do not like my job" id="t1a" type="text"/><br/><span class="cue3 qq">?</span> <input autocomplete="off" class="xwide" data-answer="Do you like your job|Do I like my job" id="t1b" type="text"/></span></li>
+<li><span class="sentence"><span class="cue3">+</span> He lives near the metro.<br/><span class="cue3 n">−</span> <input autocomplete="off" class="xwide" data-answer="He doesn&#x27;t live near the metro|He does not live near the metro" id="t2a" type="text"/><br/><span class="cue3 qq">?</span> <input autocomplete="off" class="xwide" data-answer="Does he live near the metro" id="t2b" type="text"/></span></li>
+<li><span class="sentence"><span class="cue3">+</span> They have breakfast at home.<br/><span class="cue3 n">−</span> <input autocomplete="off" class="xwide" data-answer="They don&#x27;t have breakfast at home|They do not have breakfast at home" id="t3a" type="text"/><br/><span class="cue3 qq">?</span> <input autocomplete="off" class="xwide" data-answer="Do they have breakfast at home" id="t3b" type="text"/></span></li>
+<li><span class="sentence"><span class="cue3">+</span> She is at work.<br/><span class="cue3 n">−</span> <input autocomplete="off" class="xwide" data-answer="She isn&#x27;t at work|She is not at work|She&#x27;s not at work" id="t4a" type="text"/><br/><span class="cue3 qq">?</span> <input autocomplete="off" class="xwide" data-answer="Is she at work" id="t4b" type="text"/></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="11">Check</button>
+<button class="btn ghost" data-reveal="11">Show answers</button>
+<button class="btn ghost" data-hide="11" hidden>Hide answers</button>
+<span class="verdict" data-verdict="11"></span>
+</div>
+<details><summary>Look at number 4!</summary>
+<p style="margin:0">«She <b>is</b> at work» has <b>to be</b> — so no do / does: <i>She isn't at work. Is she at work?</i></p>
+</details>
+</div>
+<div class="blockhead bh-read"><span class="label">Part 3 · reading and speaking</span><h2>Marta, Olia and Bublyk</h2></div>
+<div class="ex tone-read" data-ex="12" id="ex-12">
+<div class="ex-head"><span class="label">Exercise 11 · Reading</span></div>
+<h2>A normal week</h2>
+<p class="task">Read Marta's text. True or false? Then find three verbs with <b>-s / -es</b> and one with <b>doesn't</b>.</p>
+
+<div class="reading">
+<p>Hi! I&#x27;m Marta. I&#x27;m 24 and I&#x27;m a graphic designer. I live in Kyiv with my friend Olia and our cat, Bublyk.</p>
+<p>On weekdays I get up at 7:30. I don&#x27;t have breakfast at home — I buy a coffee and a croissant near the metro. I commute by metro, and it takes about 30 minutes. I start work at nine and finish at six.</p>
+<p>Olia is a nurse, so her timetable is different. She works at night three times a week, and she sleeps in the day. She doesn&#x27;t like it, but the money is good.</p>
+<p>In the evening we usually cook dinner together and chill out. Bublyk doesn&#x27;t do much — he sleeps, eats and watches the birds from the window. At the weekend I do the shopping and meet up with friends. Do I scroll through my phone in bed? Yes, I do. Every night!</p>
+</div>
+<ul class="gap-list">
+<li><span class="sentence">Marta has breakfast at home.</span><span class="tf" data-answer="false" data-tf="r1"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">She goes to work by metro.</span><span class="tf" data-answer="true" data-tf="r2"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Olia works at night every day.</span><span class="tf" data-answer="false" data-tf="r3"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Olia likes her timetable.</span><span class="tf" data-answer="false" data-tf="r4"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">The cat watches birds.</span><span class="tf" data-answer="true" data-tf="r5"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+<li><span class="sentence">Marta scrolls through her phone in bed.</span><span class="tf" data-answer="true" data-tf="r6"><button type="button" value="true">True</button><button type="button" value="false">False</button></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="12">Check</button>
+<button class="btn ghost" data-reveal="12">Show answers</button>
+<button class="btn ghost" data-hide="12" hidden>Hide answers</button>
+<span class="verdict" data-verdict="12"></span>
+</div>
+</div>
+<div class="ex tone-talk" data-ex="13" id="ex-13">
+<div class="ex-head"><span class="label">Exercise 12 · Speaking game</span></div>
+<h2>Spin the wheel</h2>
+<p class="task">Press <b>Spin</b> and answer in 2–3 sentences. Then ask your teacher the same question! Points for a good answer and for correct grammar (-s, do / does, am / is / are).</p>
+
+<div class="wheel">
+<div class="wheel-q" id="wheel-q">Press «Spin» to get a question…</div>
+<div class="wheel-ctrl"><button type="button" class="btn" id="wheel-spin">🎡 Spin</button><span class="wheel-t" id="wheel-t">60</span>
+<span class="wheel-score">You <button type="button" class="pt" data-p="me">0</button> · Teacher <button type="button" class="pt" data-p="t">0</button></span></div>
+</div>
+<script type="application/json" id="wheel-data">["What time do you get up on weekdays?", "Do you have breakfast at home? What do you eat?", "How do you get to work or university?", "What time do you start and finish work?", "What do you do in your lunch break?", "Who cooks dinner in your family?", "What do you do to chill out?", "Do you scroll through your phone in bed?", "What does your best friend do? Where does she work?", "Are you a morning person or an evening person?", "What do you usually do at the weekend?", "Does your mum or dad work? What do they do?", "Is your street quiet or noisy?", "Where are you right now? Is it cosy?", "What do you never do on Sundays?", "Do you do the shopping? Where?"]</script>
+</div>
+<div class="blockhead bh-extra"><span class="label">Part 4 · extra</span><h2>If we still have time</h2></div>
+<div class="ex extra tone-extra" data-ex="14" id="ex-14">
+<div class="ex-head"><span class="label">Exercise 13 · Review</span><span class="pill">Extra</span></div>
+<h2>Find the mistake</h2>
+<p class="task">Every sentence has one mistake. Write the correct sentence.</p>
+
+<ul class="gap-list">
+<li><span class="sentence"><span class="wrong">She work in a bank.</span><br/><input autocomplete="off" class="xwide" data-answer="She works in a bank" id="f1" type="text"/></span></li>
+<li><span class="sentence"><span class="wrong">I am live in Kyiv.</span><br/><input autocomplete="off" class="xwide" data-answer="I live in Kyiv" id="f2" type="text"/></span></li>
+<li><span class="sentence"><span class="wrong">He doesn&#x27;t likes coffee.</span><br/><input autocomplete="off" class="xwide" data-answer="He doesn&#x27;t like coffee|He does not like coffee" id="f3" type="text"/></span></li>
+<li><span class="sentence"><span class="wrong">Do she speak English?</span><br/><input autocomplete="off" class="xwide" data-answer="Does she speak English" id="f4" type="text"/></span></li>
+<li><span class="sentence"><span class="wrong">My sister 25 years old.</span><br/><input autocomplete="off" class="xwide" data-answer="My sister is 25 years old|My sister is 25|My sister&#x27;s 25" id="f5" type="text"/></span></li>
+<li><span class="sentence"><span class="wrong">Are you work today?</span><br/><input autocomplete="off" class="xwide" data-answer="Do you work today|Are you working today" id="f6" type="text"/></span></li>
+</ul>
+<div class="ex-foot">
+<button class="btn" data-check="14">Check</button>
+<button class="btn ghost" data-reveal="14">Show answers</button>
+<button class="btn ghost" data-hide="14" hidden>Hide answers</button>
+<span class="verdict" data-verdict="14"></span>
+</div>
+</div>
+<div class="ex extra tone-extra" data-ex="15" id="ex-15">
+<div class="ex-head"><span class="label">Exercise 14 · Writing</span><span class="pill">Homework</span></div>
+<h2>My typical weekday</h2>
+<p class="task">Write 40–60 words.</p>
+
+<p>Write about your normal weekday: at least <b>five</b> phrases from Exercise 3, <b>one</b> negative sentence (<i>I don't…</i>), <b>one</b> sentence with <b>am / is / are</b> and <b>two</b> sentences about another person (<i>My mum works… She doesn't…</i>).</p>
+<textarea id="writing" placeholder="On weekdays I get up at…"></textarea>
+<div class="ex-foot"><span class="verdict" id="wcount">0 words</span></div>
+<details><summary>Model answer — open only after you write your own</summary>
+<p style="margin:0">On weekdays I get up at seven. I don't have breakfast — I'm never hungry in the morning. I commute by bus and start work at nine. I have a break at one. I finish work at six and do the shopping. My boyfriend cooks dinner, and then we chill out. He doesn't like series, so he plays games.</p>
+</details>
+</div>
+<div class="ex" style="background:var(--surface-2); box-shadow:none">
+<div class="ex-head"><span class="label">Homework</span></div>
+<ol style="margin-bottom:0">
+<li>Exercise 14 — your text about a typical weekday (40–60 words).</li>
+<li>Finish the exercises we didn't do in class.</li>
+<li>Learn the 12 «My day» phrases (Phrasebook tab, or the New words quiz on the home page).</li>
+<li>Grammar section: the quizzes <i>to be</i>, <i>Present Simple</i> and <i>-s, -es, -ies</i>.</li>
+</ol>
+</div></section>
+<section aria-labelledby="tab-p" class="view" hidden="" id="view-p" role="tabpanel">
+<div class="intro"><h2>Phrasebook · My day</h2><p class="lead">Twelve phrases to talk about your day. Press the button to see the Ukrainian.</p>
+<button class="btn ghost" id="ua-toggle" type="button">Show Ukrainian</button></div>
+<div class="tbl-scroll"><table class="pb"><tr><th>phrase</th><th>meaning</th><th class="ua">українською</th></tr><tr><td><b>wake up</b><br/><i class="pb-ex">I usually wake up at seven.</i></td><td>to stop sleeping</td><td class="ua">прокидатися</td></tr><tr><td><b>get up</b><br/><i class="pb-ex">She gets up at 6:30.</i></td><td>to get out of bed</td><td class="ua">вставати</td></tr><tr><td><b>have breakfast</b><br/><i class="pb-ex">We have breakfast at home.</i></td><td>to eat the first meal of the day</td><td class="ua">снідати</td></tr><tr><td><b>get ready</b><br/><i class="pb-ex">It takes me 20 minutes to get ready.</i></td><td>to wash, get dressed and prepare to go out</td><td class="ua">збиратися</td></tr><tr><td><b>commute</b><br/><i class="pb-ex">He commutes by metro.</i></td><td>to travel to work or university and back</td><td class="ua">добиратися на роботу</td></tr><tr><td><b>start work</b><br/><i class="pb-ex">I start work at nine.</i></td><td>to begin your working day</td><td class="ua">починати роботу</td></tr><tr><td><b>have a break</b><br/><i class="pb-ex">We have a break at one.</i></td><td>to stop working for a short time</td><td class="ua">робити перерву</td></tr><tr><td><b>finish work</b><br/><i class="pb-ex">She finishes work at six.</i></td><td>to stop working at the end of the day</td><td class="ua">закінчувати роботу</td></tr><tr><td><b>do the shopping</b><br/><i class="pb-ex">I do the shopping on Sundays.</i></td><td>to buy food and things for home</td><td class="ua">робити покупки</td></tr><tr><td><b>cook dinner</b><br/><i class="pb-ex">My boyfriend cooks dinner.</i></td><td>to make the evening meal</td><td class="ua">готувати вечерю</td></tr><tr><td><b>chill out</b><br/><i class="pb-ex">In the evening I chill out on the sofa.</i></td><td>to relax and do nothing special</td><td class="ua">відпочивати, розслаблятися</td></tr><tr><td><b>scroll through my phone</b><br/><i class="pb-ex">I scroll through my phone in bed — bad habit!</i></td><td>to look at social media, news etc. on your phone</td><td class="ua">гортати телефон</td></tr></table></div></section>
+<section aria-labelledby="tab-g" class="view" hidden="" id="view-g" role="tabpanel">
+<div class="intro"><h2>Present Simple — з самого початку</h2>
+<p class="lead">В англійській два «типи» дієслів: <b>to be</b> (am / is / are — бути) і <b>звичайні дієслова</b> (work, live, like…). Вони по-різному роблять заперечення і питання. Це головне, що треба запамʼятати сьогодні.</p></div>
+<div class="ctable">
+<div class="cc c0"><div class="cc-h"><span class="cc-n">+</span>Стверджувальне</div><p class="cc-f">I am · she is · they are<br/>I work · she works</p><p class="cc-w">Факт про себе, звичка, розпорядок.</p><p class="cc-e">She works from home.</p></div>
+<div class="cc c2"><div class="cc-h"><span class="cc-n">−</span>Заперечне</div><p class="cc-f">I'm not · she isn't · they aren't<br/>I don't work · she doesn't work</p><p class="cc-w">to be + not · don't / doesn't + дієслово.</p><p class="cc-e">She doesn't work on Fridays.</p></div>
+<div class="cc c1"><div class="cc-h"><span class="cc-n">?</span>Питальне</div><p class="cc-f">Are you…? · Is she…?<br/>Do you work? · Does she work?</p><p class="cc-w">to be на початок · Do / Does на початок.</p><p class="cc-e">Does she work on Fridays?</p></div>
+</div>
+<div class="tense"><span class="label">01 · to be</span><h2>am / is / are</h2>
+<div class="tbl-scroll"><table>
+<tr><th></th><th>+</th><th>−</th><th>?</th></tr>
+<tr><td>I</td><td>I <b>am</b> (I'm)</td><td>I<b>'m not</b></td><td><b>Am</b> I…?</td></tr>
+<tr><td>he / she / it</td><td>she <b>is</b> (she's)</td><td>she <b>isn't</b></td><td><b>Is</b> she…?</td></tr>
+<tr><td>you / we / they</td><td>we <b>are</b> (we're)</td><td>we <b>aren't</b></td><td><b>Are</b> we…?</td></tr>
+</table></div>
+<div class="note"><span class="label">Пастка</span>Українською «Я втомлена», «Їй 25» — без дієслова. Англійською <b>завжди</b>: <span class="right">I'm tired. She's 25.</span> <span class="wrong">✗ I tired. She 25 years.</span></div></div>
+<div class="tense"><span class="label">02 · present simple</span><h2>Звичайні дієслова</h2>
+<div class="tbl-scroll"><table>
+<tr><th></th><th>+</th><th>−</th><th>?</th></tr>
+<tr><td>I / you / we / they</td><td>I <b>work</b></td><td>I <b>don't</b> work</td><td><b>Do</b> you work?</td></tr>
+<tr><td>he / she / it</td><td>she <b>works</b></td><td>she <b>doesn't</b> work</td><td><b>Does</b> she work?</td></tr>
+</table></div>
+<p><b>Коли:</b> те, що ти робиш регулярно — звички, робота, розпорядок, факти. Слова-підказки: <i>every day, usually, always, often, never, on Mondays, at the weekend</i>.</p>
+<p>Короткі відповіді: <i>Do you like it? — Yes, I <b>do</b>. / No, I <b>don't</b>.</i> · <i>Does she work? — Yes, she <b>does</b>. / No, she <b>doesn't</b>.</i></p></div>
+<div class="tense"><span class="label">03 · -s / -es / -ies</span><h2>Правопис для he / she / it</h2>
+<div class="tbl-scroll"><table>
+<tr><th>дієслово закінчується на</th><th>що додаємо</th><th>приклади</th></tr>
+<tr><td>більшість</td><td><b>-s</b></td><td>work → works · like → likes · play → plays</td></tr>
+<tr><td>-s, -ss, -sh, -ch, -x, -o</td><td><b>-es</b></td><td>watch → watches · wash → washes · relax → relaxes · go → goes · do → does</td></tr>
+<tr><td>приголосна + y</td><td><b>y → -ies</b></td><td>study → studies · try → tries</td></tr>
+<tr><td>голосна + y</td><td><b>-s</b></td><td>play → plays · buy → buys</td></tr>
+<tr><td>have</td><td>—</td><td>have → <b>has</b></td></tr>
+</table></div></div>
+<div class="tense"><span class="label">04 · не плутай</span><h2>to be чи do?</h2>
+<div class="vs">
+<div><b>to be</b> — стан, вік, де ти, хто ти<br/><span class="right">Are you tired? She isn't at home.</span></div>
+<div><b>звичайне дієслово</b> — дія, звичка<br/><span class="right">Do you work? She doesn't cook.</span></div>
+</div>
+<div class="note"><span class="label">Ніколи разом</span><span class="wrong">✗ I am work.</span> <span class="wrong">✗ Are you like coffee?</span> <span class="wrong">✗ Do you tired?</span> → <span class="right">I work. Do you like coffee? Are you tired?</span></div></div>
+<div class="tense"><span class="label">05 · помилки</span><h2>Найчастіші помилки</h2>
+<div class="tbl-scroll"><table>
+<tr><th>неправильно</th><th>правильно</th><th>чому</th></tr>
+<tr><td class="wrong">She work.</td><td class="right">She works.</td><td>she → -s</td></tr>
+<tr><td class="wrong">He doesn't likes it.</td><td class="right">He doesn't like it.</td><td>після doesn't — без -s</td></tr>
+<tr><td class="wrong">Do she speak English?</td><td class="right">Does she speak English?</td><td>she → does</td></tr>
+<tr><td class="wrong">I am live in Kyiv.</td><td class="right">I live in Kyiv.</td><td>без am перед звичайним дієсловом</td></tr>
+</table></div></div>
+</section>
+<footer>Lesson 2 · My Day</footer>
+</main>
+
+<script>
+(function(){
+  "use strict";
+  var LS = "pol2a:";
+  function save(k,v){ try{ localStorage.setItem(LS+k, v); }catch(e){} }
+  function load(k){ try{ return localStorage.getItem(LS+k); }catch(e){ return null; } }
+
+  /* ---- tabs (built from whatever tabs this page has) ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var views = tabs.map(function(t){ return document.getElementById(t.getAttribute("aria-controls")); });
+  var PAGEKEY = "tab:" + (document.body ? document.title : "x") + ":" + tabs.length;
+  tabs.forEach(function(t,i){
+    t.addEventListener("click", function(){
+      tabs.forEach(function(x,j){
+        x.setAttribute("aria-selected", j===i ? "true":"false");
+        if(views[j]) views[j].hidden = j!==i;
+      });
+      save(PAGEKEY, String(i));
+      window.scrollTo(0,0);
+    });
+  });
+  var savedTab = Number(load(PAGEKEY));
+  var startTab = (savedTab > 0 && tabs[savedTab]) ? tabs[savedTab] : tabs[0];
+  if(startTab) startTab.click();
+  window.scrollTo(0,0);
+
+  /* ---- normalisation ---- */
+  function norm(s){
+    return String(s||"").toLowerCase().trim()
+      .replace(/[‘’ʼ`]/g,"'")
+      .replace(/[.,!?;:]+$/,"")
+      .replace(/\s+/g," ");
+  }
+  function matches(val, answer){
+    return answer.split("|").map(norm).indexOf(norm(val)) !== -1;
+  }
+
+  var sheet = document.getElementById("view-s");
+  if(!sheet) return;
+
+  var state = {};
+  var scoreEl = document.getElementById("score");
+  var fillEl = document.getElementById("fill");
+  var TOTAL = sheet.querySelectorAll("[data-answer]").length;
+  if(scoreEl) scoreEl.textContent = "0 / " + TOTAL;
+
+  function updateScore(){
+    var n = 0;
+    for(var k in state){ if(state[k]) n++; }
+    if(scoreEl) scoreEl.textContent = n + " / " + TOTAL;
+    if(fillEl) fillEl.style.width = (TOTAL ? (n/TOTAL*100) : 0) + "%";
+  }
+
+  sheet.querySelectorAll("input[type=text], select, textarea").forEach(function(el){
+    if(!el.id) return;
+    var v = load(el.id);
+    if(v !== null) el.value = v;
+    el.addEventListener("input", function(){ save(el.id, el.value); el.classList.remove("ok","bad"); });
+    el.addEventListener("change", function(){ save(el.id, el.value); el.classList.remove("ok","bad"); });
+  });
+
+  sheet.querySelectorAll(".tf").forEach(function(group){
+    var key = group.getAttribute("data-tf");
+    var stored = load(key);
+    group.querySelectorAll("button").forEach(function(b){
+      if(stored === b.value) b.setAttribute("aria-pressed","true");
+      b.addEventListener("click", function(){
+        group.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed","false"); x.classList.remove("ok","bad"); });
+        b.setAttribute("aria-pressed","true");
+        save(key, b.value);
+      });
+    });
+  });
+
+  sheet.querySelectorAll(".rgroup").forEach(function(g){
+    var key = g.getAttribute("data-radio");
+    var stored = load("r:"+key);
+    g.querySelectorAll("input[type=radio]").forEach(function(r){
+      if(stored === r.value) r.checked = true;
+      r.addEventListener("change", function(){
+        save("r:"+key, r.value);
+        g.querySelectorAll(".choice").forEach(function(c){ c.classList.remove("ok","bad"); });
+      });
+    });
+  });
+
+  function checkBox(box, reveal){
+    var n = 0, right = 0;
+
+    box.querySelectorAll("input[type=text][data-answer], select[data-answer]").forEach(function(el){
+      var ans = el.getAttribute("data-answer");
+      n++;
+      if(reveal){ el.value = ans.split("|")[0]; save(el.id, el.value); }
+      var good = matches(el.value, ans);
+      el.classList.toggle("ok", good);
+      el.classList.toggle("bad", !good);
+      state[el.id] = good;
+      if(good) right++;
+    });
+
+    box.querySelectorAll(".tf[data-answer]").forEach(function(g){
+      var ans = g.getAttribute("data-answer");
+      var key = g.getAttribute("data-tf");
+      n++;
+      g.querySelectorAll("button").forEach(function(b){
+        if(reveal){
+          b.setAttribute("aria-pressed", b.value===ans ? "true":"false");
+          if(b.value===ans) save(key, b.value);
+        }
+        b.classList.remove("ok","bad");
+        if(b.getAttribute("aria-pressed")==="true") b.classList.add(b.value===ans ? "ok" : "bad");
+      });
+      var chosen = g.querySelector('button[aria-pressed="true"]');
+      var good = !!chosen && chosen.value===ans;
+      state[key] = good;
+      if(good) right++;
+    });
+
+    box.querySelectorAll(".rgroup[data-answer]").forEach(function(g){
+      var ans = g.getAttribute("data-answer");
+      var key = g.getAttribute("data-radio");
+      n++;
+      g.querySelectorAll("input[type=radio]").forEach(function(r){
+        if(reveal && r.value===ans){ r.checked = true; save("r:"+key, r.value); }
+        r.parentElement.classList.remove("ok","bad");
+        if(r.checked) r.parentElement.classList.add(r.value===ans ? "ok":"bad");
+      });
+      var sel = g.querySelector("input[type=radio]:checked");
+      var good = !!sel && sel.value===ans;
+      state["r:"+key] = good;
+      if(good) right++;
+    });
+
+    return {n:n, right:right};
+  }
+
+  sheet.querySelectorAll("[data-check]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-check");
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      var r = checkBox(box, false);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = r.right + " / " + r.n + (r.right===r.n ? " — perfect!" : " correct");
+      v.className = "verdict " + (r.right===r.n ? "good" : (r.right >= r.n/2 ? "" : "poor"));
+      updateScore();
+    });
+  });
+
+  /* ---- Show answers / Hide answers ----
+     Before revealing, the student's own answers are saved as a snapshot
+     (also in localStorage, so Hide still works after a reload).
+     Hide puts that snapshot back — empty fields become empty again. */
+  function takeSnap(box){
+    var s = {i:{}, tf:{}, r:{}};
+    box.querySelectorAll("input[type=text][data-answer], select[data-answer]").forEach(function(el){ s.i[el.id] = el.value; });
+    box.querySelectorAll(".tf[data-answer]").forEach(function(g){ var b = g.querySelector('button[aria-pressed="true"]'); s.tf[g.getAttribute("data-tf")] = b ? b.value : null; });
+    box.querySelectorAll(".rgroup[data-answer]").forEach(function(g){ var r = g.querySelector("input[type=radio]:checked"); s.r[g.getAttribute("data-radio")] = r ? r.value : null; });
+    return s;
+  }
+  function unsave(k){ try{ localStorage.removeItem(LS+k); }catch(e){} }
+  function putSnap(box, s){
+    var forget = [];
+    Object.keys(s.i).forEach(function(id){
+      var el = document.getElementById(id); if(!el) return;
+      el.value = s.i[id]; el.classList.remove("ok","bad"); save(id, el.value); delete state[id];
+      el.dispatchEvent(new Event("input", {bubbles:true}));
+    });
+    Object.keys(s.tf).forEach(function(k){
+      var g = box.querySelector('.tf[data-tf="'+k+'"]'); if(!g) return;
+      g.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed", b.value===s.tf[k] ? "true":"false"); b.classList.remove("ok","bad"); });
+      if(s.tf[k] === null){ unsave(k); forget.push("tf:"+k); } else save(k, s.tf[k]);
+      delete state[k];
+    });
+    Object.keys(s.r).forEach(function(k){
+      var g = box.querySelector('.rgroup[data-radio="'+k+'"]'); if(!g) return;
+      g.querySelectorAll("input[type=radio]").forEach(function(r){ r.checked = r.value===s.r[k]; r.parentElement.classList.remove("ok","bad"); });
+      if(s.r[k] === null){ unsave("r:"+k); forget.push("radio:"+k); } else save("r:"+k, s.r[k]);
+      delete state["r:"+k];
+    });
+    document.dispatchEvent(new CustomEvent("ew:forget", {detail: forget}));
+  }
+  function hideBtn(id){ return sheet.querySelector('[data-hide="'+id+'"]'); }
+
+  sheet.querySelectorAll("[data-reveal]").forEach(function(btn){
+    var id = btn.getAttribute("data-reveal");
+    if(load("snap:"+id) && hideBtn(id)) hideBtn(id).hidden = false;
+    btn.addEventListener("click", function(){
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      if(!load("snap:"+id)) save("snap:"+id, JSON.stringify(takeSnap(box)));
+      checkBox(box, true);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = "answers shown";
+      v.className = "verdict";
+      if(hideBtn(id)) hideBtn(id).hidden = false;
+      updateScore();
+    });
+  });
+
+  sheet.querySelectorAll("[data-hide]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var id = btn.getAttribute("data-hide");
+      var box = sheet.querySelector('.ex[data-ex="'+id+'"]');
+      var s = null; try{ s = JSON.parse(load("snap:"+id) || "null"); }catch(e){}
+      if(!s){ s = takeSnap(box); Object.keys(s.i).forEach(function(k){ s.i[k]=""; }); Object.keys(s.tf).forEach(function(k){ s.tf[k]=null; }); Object.keys(s.r).forEach(function(k){ s.r[k]=null; }); }
+      putSnap(box, s);
+      unsave("snap:"+id);
+      var v = box.querySelector('[data-verdict="'+id+'"]');
+      v.textContent = ""; v.className = "verdict";
+      btn.hidden = true;
+      updateScore();
+    });
+  });
+
+  function counter(taId, outId, lo, hi){
+    var ta = document.getElementById(taId), out = document.getElementById(outId);
+    if(!ta || !out) return;
+    function count(){
+      var w = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
+      out.textContent = w + (w===1 ? " word" : " words") + (w>=lo && w<=hi ? " — good length" : "");
+      out.className = "verdict" + (w>=lo && w<=hi ? " good" : "");
+    }
+    ta.addEventListener("input", count);
+    count();
+  }
+  counter("writing","wcount",40,60);
+
+  updateScore();
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById("ua-toggle"); if(!b) return;
+  b.addEventListener("click",function(){
+    var on=document.body.classList.toggle("ua-on");
+    b.textContent=on?"Hide Ukrainian":"Show Ukrainian";
+  });
+})();
+</script>
+<script>
+/* word bank: drag a tile onto a box, or tap a tile then tap a box; typing works too */
+(function(){
+  document.querySelectorAll(".dnd").forEach(function(box){
+    var tiles=[].slice.call(box.querySelectorAll(".tile")), slots=[].slice.call(box.querySelectorAll("input.drop")), picked=null;
+    function refresh(){
+      var used=slots.map(function(s){return s.value.trim().toLowerCase();});
+      tiles.forEach(function(t){ t.classList.toggle("used", used.indexOf(t.dataset.w.toLowerCase())!==-1); });
+      if(picked && picked.classList.contains("used")) pick(null);
+    }
+    function pick(t){ picked=t; tiles.forEach(function(x){x.classList.toggle("picked", x===t);}); box.classList.toggle("picking", !!t); }
+    function fill(s,w){
+      if(s.readOnly) return;
+      s.value=w; s.classList.remove("ok","bad");
+      s.dispatchEvent(new Event("input",{bubbles:true})); s.dispatchEvent(new Event("change",{bubbles:true}));
+      refresh();
+    }
+    tiles.forEach(function(t){
+      t.addEventListener("dragstart",function(e){ e.dataTransfer.setData("text/plain",t.dataset.w); e.dataTransfer.effectAllowed="copy"; });
+      t.addEventListener("click",function(){ if(t.classList.contains("used")) return; pick(picked===t?null:t); });
+      t.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); t.click(); } });
+    });
+    slots.forEach(function(s){
+      s.addEventListener("dragover",function(e){ e.preventDefault(); s.classList.add("over"); });
+      s.addEventListener("dragleave",function(){ s.classList.remove("over"); });
+      s.addEventListener("drop",function(e){ e.preventDefault(); s.classList.remove("over"); var w=e.dataTransfer.getData("text/plain"); if(w) fill(s,w); });
+      s.addEventListener("click",function(){ if(picked){ fill(s,picked.dataset.w); pick(null); } });
+      s.addEventListener("input",refresh);
+    });
+    refresh(); setInterval(refresh,1000);
+  });
+})();
+</script>
+<script>
+(function(){
+  function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function hasEW(){ return typeof EW!=='undefined'; }
+  /* one-at-a-time quiz */
+  function quiz(box, items, area){
+    var order, i, score, wrong;
+    function start(){ order=shuffle(items); i=0; score=0; wrong=[]; draw(); }
+    function draw(){
+      if(i>=order.length) return finish();
+      var q=order[i], opts=shuffle(q.opts);
+      box.innerHTML='<div class="wq-top"><span>Question '+(i+1)+' of '+order.length+'</span><span>Score: '+score+'</span></div><div class="wq-bar"><i style="width:'+(i/order.length*100)+'%"></i></div>'
+        +'<p class="wq-q">'+esc(q.q)+'</p><div class="wq-opts">'+opts.map(function(o){return '<button type="button" class="wq-opt" data-o="'+esc(o)+'">'+esc(o)+'</button>';}).join('')+'</div>'
+        +'<div class="wq-foot"><span class="wq-msg"></span><button type="button" class="btn wq-next" hidden>Next →</button></div>';
+      var done=false;
+      box.querySelector('.wq-opts').onclick=function(e){
+        var b=e.target.closest('.wq-opt'); if(!b||done) return; done=true;
+        var ok=b.getAttribute('data-o')===q.a; if(ok) score++; else wrong.push(q);
+        box.querySelectorAll('.wq-opt').forEach(function(x){ x.disabled=true; if(x.getAttribute('data-o')===q.a) x.classList.add('ok'); else if(x===b) x.classList.add('bad'); });
+        box.querySelector('.wq-msg').innerHTML=(ok?'✓ ':'✗ ')+esc(q.why||q.a);
+        var n=box.querySelector('.wq-next'); n.hidden=false; n.textContent=i+1<order.length?'Next →':'See my score'; n.onclick=function(){ i++; draw(); };
+      };
+    }
+    function finish(){
+      try{ if(hasEW() && EW.push) EW.push('quiz',{area:area, score:score, total:order.length}); }catch(e){}
+      box.innerHTML='<div class="wq-end"><div class="wq-score">'+score+' / '+order.length+'</div><p>'+(score===order.length?'Perfect! 🏆':'Look at the ones you missed:')+'</p>'
+        +(wrong.length?'<ul class="wq-miss">'+wrong.map(function(q){return '<li>'+esc(q.why||q.a)+'</li>';}).join('')+'</ul>':'')+'<button type="button" class="btn wq-again">Try again</button></div>';
+      box.querySelector('.wq-again').onclick=start;
+    }
+    start();
+  }
+  document.querySelectorAll('.wq[data-quiz]').forEach(function(b){ var d=document.getElementById(b.getAttribute('data-quiz')); if(d) quiz(b, JSON.parse(d.textContent), b.getAttribute('data-area')); });
+
+  /* wheel */
+  var q=document.getElementById('wheel-q'), wRaw=document.getElementById('wheel-data'), spin=document.getElementById('wheel-spin'), wt=document.getElementById('wheel-t');
+  if(q && wRaw && spin){
+    var W=JSON.parse(wRaw.textContent), deck=shuffle(W), timer=null;
+    spin.onclick=function(){ if(!deck.length) deck=shuffle(W); clearInterval(timer); spin.disabled=true; var k=0, fin=deck.pop();
+      var roll=setInterval(function(){ q.textContent=W[Math.floor(Math.random()*W.length)]; q.classList.add('rolling'); if(++k>14){ clearInterval(roll); q.classList.remove('rolling'); q.textContent=fin; spin.disabled=false; tick(); } },70); };
+    function tick(){ var s=60; wt.textContent=s; wt.className='wheel-t'; timer=setInterval(function(){ s--; wt.textContent=s; if(s<=15) wt.className='wheel-t low'; if(s<=0){ clearInterval(timer); wt.textContent='⏰'; } },1000); }
+    document.querySelectorAll('.wheel-score .pt').forEach(function(b){ b.onclick=function(){ b.textContent=String(+b.textContent+1); }; b.oncontextmenu=function(e){ e.preventDefault(); b.textContent=String(Math.max(0,+b.textContent-1)); }; });
+  }
+
+  /* three baskets */
+  var box=document.getElementById('sort');
+  if(box){
+    var pool=box.querySelector('.sort-pool'), tiles=[].slice.call(box.querySelectorAll('.stile')), picked=null, KEY='sort:l02';
+    function save(){ var m={}; tiles.forEach(function(t){ var b=t.closest('.bucket'); if(b) m[t.dataset.w]=b.dataset.b; }); try{ if(hasEW()) EW.set(KEY,m); }catch(e){} }
+    function pick(t){ picked=t; tiles.forEach(function(x){ x.classList.toggle('picked', x===t); }); }
+    function put(t,b){ (b ? b.querySelector('.bucket-in') : pool).appendChild(t); t.classList.remove('ok','bad'); box.querySelector('.sort-v').textContent=''; save(); }
+    tiles.forEach(function(t){
+      t.draggable=true;
+      t.addEventListener('dragstart',function(e){ e.dataTransfer.setData('text/plain',t.dataset.w); });
+      t.addEventListener('click',function(e){ e.stopPropagation(); var inB=t.closest('.bucket'); if(picked && picked!==t && inB){ put(picked,inB); pick(null); return; } if(inB && !picked){ put(t,null); return; } pick(picked===t?null:t); });
+    });
+    box.querySelectorAll('.bucket').forEach(function(b){
+      b.addEventListener('click',function(){ if(picked){ put(picked,b); pick(null); } });
+      b.addEventListener('dragover',function(e){ e.preventDefault(); b.classList.add('over'); });
+      b.addEventListener('dragleave',function(){ b.classList.remove('over'); });
+      b.addEventListener('drop',function(e){ e.preventDefault(); b.classList.remove('over'); var w=e.dataTransfer.getData('text/plain'); var t=tiles.filter(function(x){return x.dataset.w===w;})[0]; if(t) put(t,b); });
+    });
+    box.querySelector('.sort-check').onclick=function(){
+      var ok=0, placed=0;
+      tiles.forEach(function(t){ var b=t.closest('.bucket'); t.classList.remove('ok','bad'); if(!b) return; placed++; if(b.dataset.b===t.dataset.b){ ok++; t.classList.add('ok'); } else t.classList.add('bad'); });
+      var v=box.querySelector('.sort-v'); v.textContent=ok+' / '+tiles.length+(ok===tiles.length?' — perfect!':placed<tiles.length?' (some verbs are still in the box)':' correct'); v.className='verdict sort-v '+(ok===tiles.length?'good':'');
+      try{ if(hasEW()) EW.push('quiz',{area:'Lesson 2 · -s / -es / -ies baskets', score:ok, total:tiles.length}); }catch(e){}
+    };
+    box.querySelector('.sort-reset').onclick=function(){ tiles.forEach(function(t){ pool.appendChild(t); t.classList.remove('ok','bad'); }); pick(null); box.querySelector('.sort-v').textContent=''; save(); };
+    function restore(){ var m={}; try{ if(hasEW()) m=EW.get(KEY,{})||{}; }catch(e){} tiles.forEach(function(t){ var b=m[t.dataset.w] && box.querySelector('.bucket[data-b="'+m[t.dataset.w]+'"]'); if(b && !t.closest('.bucket')) b.querySelector('.bucket-in').appendChild(t); }); }
+    restore(); setTimeout(restore, 2500);
+  }
+})();
+</script>
+<script src="../assets/store.js?v=7"></script>
+<script src="../assets/wordgrab.js?v=7"></script>
+<script src="../assets/lesson-sync.js?v=7" data-lesson="lesson-02"></script>
+</body>
+</html>
