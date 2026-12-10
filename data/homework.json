@@ -1,5 +1,52 @@
 [
   {
+    "id": "hw-03",
+    "lesson": "lesson-03",
+    "title": "Homework after Lesson 3",
+    "assigned": "2026-12-10",
+    "due": "",
+    "note": "The main task is Exercise 13 — your message to Sofia.",
+    "items": [
+      {
+        "id": "hw-03-1",
+        "text": "Exercise 13: write a message to Sofia about you as a flatmate — 40–60 words, with three new words, two negatives and one question.",
+        "type": "writing",
+        "auto": "lesson-03",
+        "only": [
+          "14"
+        ]
+      },
+      {
+        "id": "hw-03-2",
+        "text": "Lesson 3: finish the exercises we didn't do in class.",
+        "type": "grammar",
+        "auto": "lesson-03",
+        "only": [
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "9",
+          "10",
+          "11",
+          "13"
+        ]
+      },
+      {
+        "id": "hw-03-3",
+        "text": "Learn the 10 new words from Lesson 3 (flatmate, rent, night owl, have friends over…). Do the New words quiz on the home page.",
+        "type": "vocab"
+      },
+      {
+        "id": "hw-03-4",
+        "text": "Grammar section: take the quiz «Questions and short answers».",
+        "type": "grammar"
+      }
+    ]
+  },
+  {
     "id": "hw-02",
     "lesson": "lesson-02",
     "title": "Homework after Lesson 2",

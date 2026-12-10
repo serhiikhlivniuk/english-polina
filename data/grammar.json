@@ -7,7 +7,8 @@
     "level": "A1 → A2",
     "summary": "The two main ways to make a question in the present — the questions you need to get to know someone.",
     "lessons": [
-      "lesson-01"
+      "lesson-01",
+      "lesson-03"
     ],
     "rules": [
       {
@@ -646,7 +647,8 @@
     "level": "A1",
     "summary": "Things you do regularly: habits, routine, work, facts.",
     "lessons": [
-      "lesson-02"
+      "lesson-02",
+      "lesson-03"
     ],
     "rules": [
       {
@@ -1046,6 +1048,235 @@
         ],
         "answer": 1,
         "why": "-x → -es."
+      }
+    ]
+  },
+  {
+    "id": "questions-short-answers",
+    "group": "Questions",
+    "title": "Questions and short answers",
+    "uk": "don't / doesn't, Do / Does і короткі відповіді",
+    "level": "A1+ → A2",
+    "summary": "Negatives and questions in the Present Simple, the word order in questions, and how to answer short and natural.",
+    "lessons": [
+      "lesson-03"
+    ],
+    "rules": [
+      {
+        "name": "Negative",
+        "form": "I / you / we / they + don't + verb  ·  he / she / it + doesn't + verb",
+        "when": "After doesn't the verb has no -s.",
+        "examples": [
+          {
+            "en": "We don't have a car.",
+            "uk": "У нас немає машини."
+          },
+          {
+            "en": "Dan doesn't work at night.",
+            "uk": "Ден не працює вночі."
+          }
+        ]
+      },
+      {
+        "name": "Question word order",
+        "form": "(question word) + do / does + person + verb?",
+        "when": "Where do you live? — the order never changes.",
+        "examples": [
+          {
+            "en": "What time does he get up?",
+            "uk": "О котрій він встає?"
+          },
+          {
+            "en": "Do you have friends over a lot?",
+            "uk": "Ти часто запрошуєш друзів?"
+          }
+        ]
+      },
+      {
+        "name": "Short answers",
+        "form": "Yes, I do. / No, she doesn't.  ·  Yes, I am. / No, it isn't.",
+        "when": "Answer with the same verb the question starts with.",
+        "examples": [
+          {
+            "en": "— Does your cat like people? — Yes, he does.",
+            "uk": "— Твій кіт любить людей? — Так."
+          },
+          {
+            "en": "— Are you tidy? — No, I'm not.",
+            "uk": "— Ти охайна? — Ні."
+          }
+        ]
+      }
+    ],
+    "mistakes": [
+      {
+        "wrong": "He doesn't likes cats.",
+        "right": "He doesn't like cats.",
+        "note": "no -s after doesn't"
+      },
+      {
+        "wrong": "Where you live?",
+        "right": "Where do you live?",
+        "note": "you need do"
+      },
+      {
+        "wrong": "Yes, I like.",
+        "right": "Yes, I do.",
+        "note": "short answer = the same verb as the question"
+      },
+      {
+        "wrong": "Is he work at night?",
+        "right": "Does he work at night?",
+        "note": "work is a normal verb → does"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "My sister ___ eat meat.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "___ your flatmate cook?",
+        "options": [
+          "Do",
+          "Is",
+          "Does"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "— Do you like cats? — Yes, I ___.",
+        "options": [
+          "like",
+          "do",
+          "am"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Choose the correct question.",
+        "options": [
+          "What time you get up?",
+          "What time do you get up?",
+          "What time you do get up?"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "— Is the rent expensive? — No, it ___.",
+        "options": [
+          "doesn't",
+          "isn't",
+          "don't"
+        ],
+        "answer": 1
+      }
+    ],
+    "practice": [
+      {
+        "q": "They ___ live in Kyiv.",
+        "options": [
+          "doesn't",
+          "don't",
+          "aren't"
+        ],
+        "answer": 1,
+        "why": "they → don't + verb."
+      },
+      {
+        "q": "He ___ like early mornings.",
+        "options": [
+          "don't",
+          "doesn't",
+          "isn't"
+        ],
+        "answer": 1,
+        "why": "he → doesn't."
+      },
+      {
+        "q": "She doesn't ___ TV.",
+        "options": [
+          "watches",
+          "watch",
+          "watching"
+        ],
+        "answer": 1,
+        "why": "After doesn't, the verb has no -s / -es."
+      },
+      {
+        "q": "___ you share the bills?",
+        "options": [
+          "Are",
+          "Does",
+          "Do"
+        ],
+        "answer": 2,
+        "why": "you + a normal verb (share) → Do."
+      },
+      {
+        "q": "Where ___ Dan work?",
+        "options": [
+          "does",
+          "do",
+          "is"
+        ],
+        "answer": 0,
+        "why": "Dan = he → does."
+      },
+      {
+        "q": "— Does she have friends over? — No, she ___.",
+        "options": [
+          "hasn't",
+          "doesn't",
+          "isn't"
+        ],
+        "answer": 1,
+        "why": "The question starts with Does → No, she doesn't."
+      },
+      {
+        "q": "— Are you a night owl? — Yes, I ___.",
+        "options": [
+          "do",
+          "am",
+          "'m"
+        ],
+        "answer": 1,
+        "why": "The question starts with Are → Yes, I am. (We never say 'Yes, I'm.')"
+      },
+      {
+        "q": "___ the flat near the metro?",
+        "options": [
+          "Does",
+          "Do",
+          "Is"
+        ],
+        "answer": 2,
+        "why": "near the metro is a place — use to be."
+      },
+      {
+        "q": "Choose the correct question.",
+        "options": [
+          "Does he works from home?",
+          "Does he work from home?",
+          "Is he work from home?"
+        ],
+        "answer": 1,
+        "why": "Does + verb without -s."
+      },
+      {
+        "q": "Choose the correct question.",
+        "options": [
+          "How much the rent is?",
+          "How much is the rent?",
+          "How much does the rent?"
+        ],
+        "answer": 1,
+        "why": "to be: question word + is + the rent."
       }
     ]
   }

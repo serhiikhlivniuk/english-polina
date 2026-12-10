@@ -85,5 +85,45 @@
       "Do you have a bad habit in the evening?"
     ],
     "teacher": "Слухай -s після he / she (She work → works), doesn't + дієслово без -s, I am live, Do you tired. Не перебивай — запиши 3–4 помилки і розбери наприкінці."
+  },
+  {
+    "id": "sp-03",
+    "lesson": "lesson-03",
+    "title": "The flatmate interview",
+    "minutes": 12,
+    "level": "A1+ → A2",
+    "goal": "Ask and answer Do / Does and Is / Are questions; talk about habits at home.",
+    "grammar": [
+      "questions-short-answers",
+      "questions-be-do"
+    ],
+    "warmup": [
+      "Do you live alone, with family or with flatmates?",
+      "Are you an early bird or a night owl?",
+      "What don't you like doing at home?"
+    ],
+    "main": {
+      "task": "You have a free room. Interview your teacher as a possible flatmate, then swap.",
+      "howto": "Can I ask you a few questions? · Do you…? · Are you…? · How much is the rent? · Sounds good! · I think we'll get on well.",
+      "prompts": [
+        "Do you cook? What do you cook best?",
+        "Are you tidy or a bit messy?",
+        "Do you have friends over a lot?",
+        "Do you work from home?"
+      ]
+    },
+    "phrases": [
+      "Can I ask you a few questions?",
+      "Go ahead.",
+      "Is that a problem?",
+      "We share the bills.",
+      "I'm an early bird / a night owl.",
+      "I think we'll get on well."
+    ],
+    "followup": [
+      "What's the perfect flatmate like?",
+      "Tell me about a funny or strange flatmate or neighbour you know."
+    ],
+    "teacher": "Listen for: Do/Does vs Is/Are at the start (Do you are…? / Is he work…?), no -s after does/doesn't, and full short answers (Yes, I do — not Yes, I like). Recast gently and let her repeat the question."
   }
 ]

@@ -307,5 +307,120 @@
     "tags": [
       "daily routine"
     ]
+  },
+  {
+    "word": "flatmate",
+    "pos": "noun",
+    "def": "a person you share a flat with",
+    "uk": "сусід(ка) по квартирі",
+    "example": "My flatmate is from Lviv.",
+    "lesson": "lesson-03",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "word": "rent",
+    "pos": "noun",
+    "def": "the money you pay every month to live in a flat",
+    "uk": "орендна плата",
+    "example": "The rent is 9,000 hryvnias a month.",
+    "lesson": "lesson-03",
+    "tags": [
+      "home",
+      "money"
+    ]
+  },
+  {
+    "word": "bills",
+    "pos": "noun",
+    "def": "money for electricity, water, internet etc.",
+    "uk": "комунальні платежі, рахунки",
+    "example": "We share the bills.",
+    "lesson": "lesson-03",
+    "tags": [
+      "home",
+      "money"
+    ]
+  },
+  {
+    "word": "share",
+    "pos": "verb",
+    "def": "to use or pay for something together with another person",
+    "uk": "ділити, мати спільне",
+    "example": "We share a kitchen and a bathroom.",
+    "lesson": "lesson-03",
+    "tags": [
+      "home"
+    ]
+  },
+  {
+    "word": "tidy",
+    "pos": "adj",
+    "def": "everything is clean and in the right place",
+    "uk": "охайний, прибраний",
+    "example": "Her room is always tidy.",
+    "lesson": "lesson-03",
+    "tags": [
+      "home",
+      "people"
+    ]
+  },
+  {
+    "word": "messy",
+    "pos": "adj",
+    "def": "not tidy; things are everywhere",
+    "uk": "неохайний, безладний",
+    "example": "My desk is so messy!",
+    "lesson": "lesson-03",
+    "tags": [
+      "home",
+      "people"
+    ]
+  },
+  {
+    "word": "early bird",
+    "pos": "noun",
+    "def": "a person who gets up early and likes mornings",
+    "uk": "жайворонок (рано встає)",
+    "example": "I'm an early bird — I get up at six.",
+    "lesson": "lesson-03",
+    "tags": [
+      "people"
+    ]
+  },
+  {
+    "word": "night owl",
+    "pos": "noun",
+    "def": "a person who goes to bed late and likes evenings",
+    "uk": "сова (пізно лягає)",
+    "example": "He's a night owl. He goes to bed at two.",
+    "lesson": "lesson-03",
+    "tags": [
+      "people"
+    ]
+  },
+  {
+    "word": "have friends over",
+    "pos": "phrase",
+    "def": "to invite friends to your home",
+    "uk": "запрошувати друзів до себе",
+    "example": "Do you have friends over a lot?",
+    "lesson": "lesson-03",
+    "tags": [
+      "home",
+      "free time"
+    ]
+  },
+  {
+    "word": "get on well (with sb)",
+    "pos": "phrase",
+    "def": "to like each other and be friendly",
+    "uk": "ладнати, добре порозумітися",
+    "example": "I think we'll get on well.",
+    "lesson": "lesson-03",
+    "tags": [
+      "people"
+    ]
   }
 ]

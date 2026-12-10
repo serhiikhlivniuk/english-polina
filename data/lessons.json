@@ -37,5 +37,26 @@
       "Speaking wheel"
     ],
     "vocabCount": 12
+  },
+  {
+    "id": "lesson-03",
+    "number": 3,
+    "title": "Looking for a Flatmate",
+    "titleUk": "don't / doesn't, питання з Do / Does, короткі відповіді",
+    "date": "2026-12-10",
+    "level": "A1+ → A2",
+    "duration": "60 min",
+    "file": "lessons/lesson-03.html",
+    "summary": "We finish what we started in Lesson 2: negatives with don't / doesn't and questions with Do / Does, word order and short answers. Then a video call between Sofia and Dan, who wants to rent her room, 10 words about living together, and a flatmate interview game.",
+    "topics": [
+      "Review: My day phrases",
+      "don't / doesn't",
+      "Do / Does questions",
+      "Short answers",
+      "be or do?",
+      "Reading: a flatmate interview",
+      "Living together: 10 words"
+    ],
+    "vocabCount": 10
   }
 ]
